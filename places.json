@@ -1,0 +1,5809 @@
+[
+{
+"name": "কুমিল্লা",
+"alt": [
+"কুমিল্লা",
+"Cumilla",
+"Comilla"
+],
+"district": "কুমিল্লা",
+"level": "district",
+"lat": 23.4683,
+"lon": 91.1788
+},
+{
+"name": "ফেনী",
+"alt": [
+"ফেনি",
+"Feni"
+],
+"district": "ফেনী",
+"level": "district",
+"lat": 23.0232,
+"lon": 91.3841
+},
+{
+"name": "ব্রাহ্মণবাড়িয়া",
+"alt": [
+"Brahmanbaria"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "district",
+"lat": 23.9571,
+"lon": 91.1119
+},
+{
+"name": "রাঙ্গামাটি",
+"alt": [
+"রাঙামাটি",
+"Rangamati"
+],
+"district": "রাঙ্গামাটি",
+"level": "district",
+"lat": 22.6556,
+"lon": 92.1754
+},
+{
+"name": "নোয়াখালী",
+"alt": [
+"নোয়াখালি",
+"Noakhali"
+],
+"district": "নোয়াখালী",
+"level": "district",
+"lat": 22.8696,
+"lon": 91.0994
+},
+{
+"name": "চাঁদপুর",
+"alt": [
+"Chandpur"
+],
+"district": "চাঁদপুর",
+"level": "district",
+"lat": 23.2333,
+"lon": 90.6713
+},
+{
+"name": "লক্ষ্মীপুর",
+"alt": [
+"লক্ষীপুর",
+"লক্ষিপুর",
+"Lakshmipur"
+],
+"district": "লক্ষ্মীপুর",
+"level": "district",
+"lat": 22.9425,
+"lon": 90.8412
+},
+{
+"name": "চট্টগ্রাম",
+"alt": [
+"চট্রগ্রাম",
+"চিটাগাং",
+"Chattogram",
+"Chittagong"
+],
+"district": "চট্টগ্রাম",
+"level": "district",
+"lat": 22.3351,
+"lon": 91.8341
+},
+{
+"name": "কক্সবাজার",
+"alt": [
+"কক্স বাজার",
+"Cox's Bazar",
+"Coxsbazar",
+"Coxs Bazar"
+],
+"district": "কক্সবাজার",
+"level": "district",
+"lat": 21.4432,
+"lon": 91.9738
+},
+{
+"name": "খাগড়াছড়ি",
+"alt": [
+"Khagrachhari"
+],
+"district": "খাগড়াছড়ি",
+"level": "district",
+"lat": 23.1193,
+"lon": 91.9847
+},
+{
+"name": "বান্দরবান",
+"alt": [
+"Bandarban"
+],
+"district": "বান্দরবান",
+"level": "district",
+"lat": 22.1953,
+"lon": 92.2184
+},
+{
+"name": "সিরাজগঞ্জ",
+"alt": [
+"Sirajganj"
+],
+"district": "সিরাজগঞ্জ",
+"level": "district",
+"lat": 24.4534,
+"lon": 89.7007
+},
+{
+"name": "পাবনা",
+"alt": [
+"Pabna"
+],
+"district": "পাবনা",
+"level": "district",
+"lat": 23.9985,
+"lon": 89.2336
+},
+{
+"name": "বগুড়া",
+"alt": [
+"Bogura",
+"Bogra"
+],
+"district": "বগুড়া",
+"level": "district",
+"lat": 24.8465,
+"lon": 89.3778
+},
+{
+"name": "রাজশাহী",
+"alt": [
+"Rajshahi"
+],
+"district": "রাজশাহী",
+"level": "district",
+"lat": 24.3723,
+"lon": 88.5631
+},
+{
+"name": "নাটোর",
+"alt": [
+"Natore"
+],
+"district": "নাটোর",
+"level": "district",
+"lat": 24.4206,
+"lon": 89.0003
+},
+{
+"name": "জয়পুরহাট",
+"alt": [
+"Joypurhat"
+],
+"district": "জয়পুরহাট",
+"level": "district",
+"lat": 25.0964,
+"lon": 89.04
+},
+{
+"name": "চাঁপাইনবাবগঞ্জ",
+"alt": [
+"Chapainababganj"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "district",
+"lat": 24.5965,
+"lon": 88.2775
+},
+{
+"name": "নওগাঁ",
+"alt": [
+"Naogaon"
+],
+"district": "নওগাঁ",
+"level": "district",
+"lat": 24.8326,
+"lon": 88.9249
+},
+{
+"name": "যশোর",
+"alt": [
+"Jashore",
+"Jessore"
+],
+"district": "যশোর",
+"level": "district",
+"lat": 23.1664,
+"lon": 89.2081
+},
+{
+"name": "সাতক্ষীরা",
+"alt": [
+"Satkhira"
+],
+"district": "সাতক্ষীরা",
+"level": "district",
+"lat": 22.7181,
+"lon": 89.0687
+},
+{
+"name": "মেহেরপুর",
+"alt": [
+"Meherpur"
+],
+"district": "মেহেরপুর",
+"level": "district",
+"lat": 23.7622,
+"lon": 88.6318
+},
+{
+"name": "নড়াইল",
+"alt": [
+"Narail"
+],
+"district": "নড়াইল",
+"level": "district",
+"lat": 23.1725,
+"lon": 89.5127
+},
+{
+"name": "চুয়াডাঙ্গা",
+"alt": [
+"Chuadanga"
+],
+"district": "চুয়াডাঙ্গা",
+"level": "district",
+"lat": 23.6402,
+"lon": 88.8418
+},
+{
+"name": "কুষ্টিয়া",
+"alt": [
+"Kushtia"
+],
+"district": "কুষ্টিয়া",
+"level": "district",
+"lat": 23.9013,
+"lon": 89.1205
+},
+{
+"name": "মাগুরা",
+"alt": [
+"Magura"
+],
+"district": "মাগুরা",
+"level": "district",
+"lat": 23.4873,
+"lon": 89.42
+},
+{
+"name": "খুলনা",
+"alt": [
+"Khulna"
+],
+"district": "খুলনা",
+"level": "district",
+"lat": 22.8158,
+"lon": 89.5687
+},
+{
+"name": "বাগেরহাট",
+"alt": [
+"Bagerhat"
+],
+"district": "বাগেরহাট",
+"level": "district",
+"lat": 22.6516,
+"lon": 89.7859
+},
+{
+"name": "ঝিনাইদহ",
+"alt": [
+"Jhenaidah"
+],
+"district": "ঝিনাইদহ",
+"level": "district",
+"lat": 23.5448,
+"lon": 89.1539
+},
+{
+"name": "ঝালকাঠি",
+"alt": [
+"Jhalokati"
+],
+"district": "ঝালকাঠি",
+"level": "district",
+"lat": 22.6423,
+"lon": 90.2004
+},
+{
+"name": "পটুয়াখালী",
+"alt": [
+"Patuakhali"
+],
+"district": "পটুয়াখালী",
+"level": "district",
+"lat": 22.3596,
+"lon": 90.3299
+},
+{
+"name": "পিরোজপুর",
+"alt": [
+"Pirojpur"
+],
+"district": "পিরোজপুর",
+"level": "district",
+"lat": 22.5781,
+"lon": 89.9984
+},
+{
+"name": "বরিশাল",
+"alt": [
+"Barishal",
+"Barisal"
+],
+"district": "বরিশাল",
+"level": "district",
+"lat": 22.7004,
+"lon": 90.3732
+},
+{
+"name": "ভোলা",
+"alt": [
+"Bhola"
+],
+"district": "ভোলা",
+"level": "district",
+"lat": 22.6859,
+"lon": 90.6482
+},
+{
+"name": "বরগুনা",
+"alt": [
+"Barguna"
+],
+"district": "বরগুনা",
+"level": "district",
+"lat": 22.1592,
+"lon": 90.1256
+},
+{
+"name": "সিলেট",
+"alt": [
+"Sylhet"
+],
+"district": "সিলেট",
+"level": "district",
+"lat": 24.8898,
+"lon": 91.8698
+},
+{
+"name": "মৌলভীবাজার",
+"alt": [
+"মৌলভিবাজার",
+"Moulvibazar"
+],
+"district": "মৌলভীবাজার",
+"level": "district",
+"lat": 24.4829,
+"lon": 91.7774
+},
+{
+"name": "হবিগঞ্জ",
+"alt": [
+"Habiganj"
+],
+"district": "হবিগঞ্জ",
+"level": "district",
+"lat": 24.3749,
+"lon": 91.4155
+},
+{
+"name": "সুনামগঞ্জ",
+"alt": [
+"Sunamganj"
+],
+"district": "সুনামগঞ্জ",
+"level": "district",
+"lat": 25.0658,
+"lon": 91.395
+},
+{
+"name": "নরসিংদী",
+"alt": [
+"Narsingdi"
+],
+"district": "নরসিংদী",
+"level": "district",
+"lat": 23.9322,
+"lon": 90.7154
+},
+{
+"name": "গাজীপুর",
+"alt": [
+"Gazipur"
+],
+"district": "গাজীপুর",
+"level": "district",
+"lat": 24.0023,
+"lon": 90.4264
+},
+{
+"name": "শরীয়তপুর",
+"alt": [
+"Shariatpur"
+],
+"district": "শরীয়তপুর",
+"level": "district",
+"lat": 23.206,
+"lon": 90.3478
+},
+{
+"name": "নারায়ণগঞ্জ",
+"alt": [
+"Narayanganj"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "district",
+"lat": 23.6337,
+"lon": 90.4965
+},
+{
+"name": "টাঙ্গাইল",
+"alt": [
+"Tangail"
+],
+"district": "টাঙ্গাইল",
+"level": "district",
+"lat": 24.2641,
+"lon": 89.918
+},
+{
+"name": "কিশোরগঞ্জ",
+"alt": [
+"Kishoreganj"
+],
+"district": "কিশোরগঞ্জ",
+"level": "district",
+"lat": 24.4449,
+"lon": 90.7766
+},
+{
+"name": "মানিকগঞ্জ",
+"alt": [
+"Manikganj"
+],
+"district": "মানিকগঞ্জ",
+"level": "district",
+"lat": 23.8602,
+"lon": 90.0018
+},
+{
+"name": "ঢাকা",
+"alt": [
+"Dhaka"
+],
+"district": "ঢাকা",
+"level": "district",
+"lat": 23.7115,
+"lon": 90.4111
+},
+{
+"name": "মুন্সিগঞ্জ",
+"alt": [
+"Munshiganj"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "district",
+"lat": 23.5436,
+"lon": 90.5354
+},
+{
+"name": "রাজবাড়ী",
+"alt": [
+"Rajbari"
+],
+"district": "রাজবাড়ী",
+"level": "district",
+"lat": 23.7574,
+"lon": 89.6445
+},
+{
+"name": "মাদারীপুর",
+"alt": [
+"Madaripur"
+],
+"district": "মাদারীপুর",
+"level": "district",
+"lat": 23.1641,
+"lon": 90.1897
+},
+{
+"name": "গোপালগঞ্জ",
+"alt": [
+"Gopalganj"
+],
+"district": "গোপালগঞ্জ",
+"level": "district",
+"lat": 23.0051,
+"lon": 89.8266
+},
+{
+"name": "ফরিদপুর",
+"alt": [
+"Faridpur"
+],
+"district": "ফরিদপুর",
+"level": "district",
+"lat": 23.6071,
+"lon": 89.8429
+},
+{
+"name": "পঞ্চগড়",
+"alt": [
+"Panchagarh"
+],
+"district": "পঞ্চগড়",
+"level": "district",
+"lat": 26.3411,
+"lon": 88.5542
+},
+{
+"name": "দিনাজপুর",
+"alt": [
+"Dinajpur"
+],
+"district": "দিনাজপুর",
+"level": "district",
+"lat": 25.6217,
+"lon": 88.6355
+},
+{
+"name": "লালমনিরহাট",
+"alt": [
+"Lalmonirhat"
+],
+"district": "লালমনিরহাট",
+"level": "district",
+"lat": 25.9165,
+"lon": 89.4532
+},
+{
+"name": "নীলফামারী",
+"alt": [
+"Nilphamari"
+],
+"district": "নীলফামারী",
+"level": "district",
+"lat": 25.9318,
+"lon": 88.856
+},
+{
+"name": "গাইবান্ধা",
+"alt": [
+"Gaibandha"
+],
+"district": "গাইবান্ধা",
+"level": "district",
+"lat": 25.3288,
+"lon": 89.5281
+},
+{
+"name": "ঠাকুরগাঁও",
+"alt": [
+"Thakurgaon"
+],
+"district": "ঠাকুরগাঁও",
+"level": "district",
+"lat": 26.0337,
+"lon": 88.4617
+},
+{
+"name": "রংপুর",
+"alt": [
+"Rangpur"
+],
+"district": "রংপুর",
+"level": "district",
+"lat": 25.7558,
+"lon": 89.2445
+},
+{
+"name": "কুড়িগ্রাম",
+"alt": [
+"Kurigram"
+],
+"district": "কুড়িগ্রাম",
+"level": "district",
+"lat": 25.8054,
+"lon": 89.6362
+},
+{
+"name": "শেরপুর",
+"alt": [
+"Sherpur"
+],
+"district": "শেরপুর",
+"level": "district",
+"lat": 25.0205,
+"lon": 90.0153
+},
+{
+"name": "ময়মনসিংহ",
+"alt": [
+"Mymensingh"
+],
+"district": "ময়মনসিংহ",
+"level": "district",
+"lat": 24.7466,
+"lon": 90.4072
+},
+{
+"name": "জামালপুর",
+"alt": [
+"Jamalpur"
+],
+"district": "জামালপুর",
+"level": "district",
+"lat": 24.9375,
+"lon": 89.9378
+},
+{
+"name": "নেত্রকোণা",
+"alt": [
+"Netrakona"
+],
+"district": "নেত্রকোণা",
+"level": "district",
+"lat": 24.871,
+"lon": 90.7279
+},
+{
+"name": "দেবিদ্বার",
+"alt": [
+"Debidwar"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.5797,
+"lon": 90.9981
+},
+{
+"name": "বরুড়া",
+"alt": [
+"Barura"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.3569,
+"lon": 91.04
+},
+{
+"name": "ব্রাহ্মণপাড়া",
+"alt": [
+"Brahmanpara"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.647,
+"lon": 91.096
+},
+{
+"name": "চান্দিনা",
+"alt": [
+"Chandina"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.4463,
+"lon": 90.9448
+},
+{
+"name": "চৌদ্দগ্রাম",
+"alt": [
+"Chauddagram"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.2218,
+"lon": 91.2797
+},
+{
+"name": "দাউদকান্দি",
+"alt": [
+"Daudkandi"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.5029,
+"lon": 90.7731
+},
+{
+"name": "হোমনা",
+"alt": [
+"Homna"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.68,
+"lon": 90.8115
+},
+{
+"name": "লাকসাম",
+"alt": [
+"Laksam"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.2314,
+"lon": 91.1049
+},
+{
+"name": "মুরাদনগর",
+"alt": [
+"Muradnagar"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.6781,
+"lon": 90.9428
+},
+{
+"name": "নাঙ্গলকোট",
+"alt": [
+"Nangalkot"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.1403,
+"lon": 91.2091
+},
+{
+"name": "কুমিল্লা আদর্শ সদর",
+"alt": [
+"Adarsha Sadar"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.4798,
+"lon": 91.1567
+},
+{
+"name": "মেঘনা",
+"alt": [
+"Meghna"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.6258,
+"lon": 90.6902
+},
+{
+"name": "মনোহরগঞ্জ",
+"alt": [
+"Manoharganj"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.1385,
+"lon": 91.0667
+},
+{
+"name": "সদর দক্ষিণ",
+"alt": [
+"Sadar Dakkhin"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.3883,
+"lon": 91.2022
+},
+{
+"name": "তিতাস",
+"alt": [
+"Titas"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.5909,
+"lon": 90.7955
+},
+{
+"name": "বুড়িচং",
+"alt": [
+"Burichang"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.5352,
+"lon": 91.1169
+},
+{
+"name": "লালমাই",
+"alt": [
+"Lalmai"
+],
+"district": "কুমিল্লা",
+"level": "upazila",
+"lat": 23.2977,
+"lon": 91.1594
+},
+{
+"name": "ছাগলনাইয়া",
+"alt": [
+"Chhagalnaiya"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 23.0202,
+"lon": 91.5065
+},
+{
+"name": "ফেনী সদর",
+"alt": [
+"Feni Sadar"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 22.9907,
+"lon": 91.4159
+},
+{
+"name": "সোনাগাজী",
+"alt": [
+"Sonagazi"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 22.8538,
+"lon": 91.3969
+},
+{
+"name": "ফুলগাজী",
+"alt": [
+"Fulgazi"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 23.1185,
+"lon": 91.4416
+},
+{
+"name": "পরশুরাম",
+"alt": [
+"Parashuram"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 23.2024,
+"lon": 91.4385
+},
+{
+"name": "দাগনভূঞা",
+"alt": [
+"Daganbhuiyan"
+],
+"district": "ফেনী",
+"level": "upazila",
+"lat": 22.972,
+"lon": 91.3
+},
+{
+"name": "ব্রাহ্মণবাড়িয়া সদর",
+"alt": [
+"Brahmanbaria Sadar"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.9499,
+"lon": 91.1159
+},
+{
+"name": "কসবা",
+"alt": [
+"Kasba"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.7609,
+"lon": 91.1313
+},
+{
+"name": "নাসিরনগর",
+"alt": [
+"Nasirnagar"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 24.1823,
+"lon": 91.1871
+},
+{
+"name": "সরাইল",
+"alt": [
+"Sarail"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 24.1025,
+"lon": 91.1132
+},
+{
+"name": "আশুগঞ্জ",
+"alt": [
+"Ashuganj"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 24.0181,
+"lon": 91.0183
+},
+{
+"name": "আখাউড়া",
+"alt": [
+"Akhaura"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.8407,
+"lon": 91.1902
+},
+{
+"name": "নবীনগর",
+"alt": [
+"Nabinagar"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.8633,
+"lon": 90.9797
+},
+{
+"name": "বাঞ্ছারামপুর",
+"alt": [
+"Banchharampur"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.7805,
+"lon": 90.8073
+},
+{
+"name": "বিজয়নগর",
+"alt": [
+"Bijoynagar"
+],
+"district": "ব্রাহ্মণবাড়িয়া",
+"level": "upazila",
+"lat": 23.9915,
+"lon": 91.2274
+},
+{
+"name": "রাঙ্গামাটি সদর",
+"alt": [
+"Rangamati Sadar"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.6451,
+"lon": 92.2014
+},
+{
+"name": "কাপ্তাই",
+"alt": [
+"Kaptai"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.4624,
+"lon": 92.2017
+},
+{
+"name": "কাউখালী",
+"alt": [
+"Kawkhali"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.6235,
+"lon": 92.0123
+},
+{
+"name": "বাঘাইছড়ি",
+"alt": [
+"Baghaichhari"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 23.3828,
+"lon": 92.2371
+},
+{
+"name": "বরকল",
+"alt": [
+"Barkal"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.831,
+"lon": 92.3461
+},
+{
+"name": "লংগদু",
+"alt": [
+"Langadu"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.9701,
+"lon": 92.2167
+},
+{
+"name": "রাজস্থলী",
+"alt": [
+"Rajasthali"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.3716,
+"lon": 92.2446
+},
+{
+"name": "বিলাইছড়ি",
+"alt": [
+"Belaichhari"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.2574,
+"lon": 92.4831
+},
+{
+"name": "জুরাছড়ি",
+"alt": [
+"Jurachhari"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.5593,
+"lon": 92.4555
+},
+{
+"name": "নানিয়ারচর",
+"alt": [
+"Naniarchar"
+],
+"district": "রাঙ্গামাটি",
+"level": "upazila",
+"lat": 22.8337,
+"lon": 92.0726
+},
+{
+"name": "নোয়াখালী সদর",
+"alt": [
+"Noakhali Sadar"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.8083,
+"lon": 91.0487
+},
+{
+"name": "কোম্পানীগঞ্জ",
+"alt": [
+"Companiganj"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.7587,
+"lon": 91.3008
+},
+{
+"name": "বেগমগঞ্জ",
+"alt": [
+"Begumganj"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.9309,
+"lon": 91.0943
+},
+{
+"name": "হাতিয়া",
+"alt": [
+"Hatiya"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.3482,
+"lon": 91.0914
+},
+{
+"name": "সুবর্ণচর",
+"alt": [
+"Subarnachar"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.6192,
+"lon": 91.1564
+},
+{
+"name": "কবিরহাট",
+"alt": [
+"Kabirhat"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.8109,
+"lon": 91.1993
+},
+{
+"name": "সেনবাগ",
+"alt": [
+"Senbag"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 22.9906,
+"lon": 91.2127
+},
+{
+"name": "চাটখিল",
+"alt": [
+"Chatkhil"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 23.0533,
+"lon": 90.9637
+},
+{
+"name": "সোনাইমুড়ী",
+"alt": [
+"Sonaimuri"
+],
+"district": "নোয়াখালী",
+"level": "upazila",
+"lat": 23.0263,
+"lon": 91.0778
+},
+{
+"name": "হাইমচর",
+"alt": [
+"Haimchar"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.0766,
+"lon": 90.6172
+},
+{
+"name": "কচুয়া",
+"alt": [
+"Kachua"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.3593,
+"lon": 90.8829
+},
+{
+"name": "শাহরাস্তি",
+"alt": [
+"Shahrasti"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.2059,
+"lon": 90.9569
+},
+{
+"name": "চাঁদপুর সদর",
+"alt": [
+"Chandpur Sadar"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.2318,
+"lon": 90.6514
+},
+{
+"name": "মতলব দক্ষিণ",
+"alt": [
+"Matlab Dakkhin"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.3482,
+"lon": 90.7473
+},
+{
+"name": "হাজীগঞ্জ",
+"alt": [
+"Hajiganj"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.2578,
+"lon": 90.8375
+},
+{
+"name": "মতলব উত্তর",
+"alt": [
+"Matlab Uttar"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.4101,
+"lon": 90.6411
+},
+{
+"name": "ফরিদগঞ্জ",
+"alt": [
+"Faridganj"
+],
+"district": "চাঁদপুর",
+"level": "upazila",
+"lat": 23.1442,
+"lon": 90.7619
+},
+{
+"name": "লক্ষ্মীপুর সদর",
+"alt": [
+"Lakshmipur Sadar"
+],
+"district": "লক্ষ্মীপুর",
+"level": "upazila",
+"lat": 22.9113,
+"lon": 90.8439
+},
+{
+"name": "কমলনগর",
+"alt": [
+"Kamalnagar"
+],
+"district": "লক্ষ্মীপুর",
+"level": "upazila",
+"lat": 22.7574,
+"lon": 90.8538
+},
+{
+"name": "রায়পুর",
+"alt": [
+"Raipur"
+],
+"district": "লক্ষ্মীপুর",
+"level": "upazila",
+"lat": 23.0047,
+"lon": 90.7315
+},
+{
+"name": "রামগতি",
+"alt": [
+"Ramgati"
+],
+"district": "লক্ষ্মীপুর",
+"level": "upazila",
+"lat": 22.6249,
+"lon": 90.9222
+},
+{
+"name": "রামগঞ্জ",
+"alt": [
+"Ramganj"
+],
+"district": "লক্ষ্মীপুর",
+"level": "upazila",
+"lat": 23.0968,
+"lon": 90.8727
+},
+{
+"name": "রাঙ্গুনিয়া",
+"alt": [
+"Rangunia"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.4662,
+"lon": 92.0683
+},
+{
+"name": "সীতাকুন্ড",
+"alt": [
+"Sitakunda"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.543,
+"lon": 91.6569
+},
+{
+"name": "মীরসরাই",
+"alt": [
+"Mirsarai"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.8039,
+"lon": 91.5476
+},
+{
+"name": "পটিয়া",
+"alt": [
+"Patiya"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.2931,
+"lon": 91.9874
+},
+{
+"name": "সন্দ্বীপ",
+"alt": [
+"Sandwip"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.5106,
+"lon": 91.4579
+},
+{
+"name": "বাঁশখালী",
+"alt": [
+"Banshkhali"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.0173,
+"lon": 91.9381
+},
+{
+"name": "বোয়ালখালী",
+"alt": [
+"Boalkhali"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.3773,
+"lon": 91.9662
+},
+{
+"name": "আনোয়ারা",
+"alt": [
+"Anwara"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.1976,
+"lon": 91.8787
+},
+{
+"name": "চন্দনাইশ",
+"alt": [
+"Chandanaish"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.2124,
+"lon": 92.0645
+},
+{
+"name": "সাতকানিয়া",
+"alt": [
+"Satkania"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.1059,
+"lon": 92.0595
+},
+{
+"name": "লোহাগাড়া",
+"alt": [
+"Lohagara"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 21.9861,
+"lon": 92.112
+},
+{
+"name": "হাটহাজারী",
+"alt": [
+"Hathazari"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.5262,
+"lon": 91.7978
+},
+{
+"name": "ফটিকছড়ি",
+"alt": [
+"Fatikchhari"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.7555,
+"lon": 91.7489
+},
+{
+"name": "রাউজান",
+"alt": [
+"Raozan"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.5197,
+"lon": 91.9173
+},
+{
+"name": "কর্ণফুলী",
+"alt": [
+"Karnaphuli"
+],
+"district": "চট্টগ্রাম",
+"level": "upazila",
+"lat": 22.2872,
+"lon": 91.846
+},
+{
+"name": "কক্সবাজার সদর",
+"alt": [
+"Coxs Bazar Sadar"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.4661,
+"lon": 92.0156
+},
+{
+"name": "চকরিয়া",
+"alt": [
+"Chakaria"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.7411,
+"lon": 92.0517
+},
+{
+"name": "কুতুবদিয়া",
+"alt": [
+"Kutubdia"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.838,
+"lon": 91.8625
+},
+{
+"name": "উখিয়া",
+"alt": [
+"Ukhia"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.2281,
+"lon": 92.1153
+},
+{
+"name": "মহেশখালী",
+"alt": [
+"Maheshkhali"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.6072,
+"lon": 91.9196
+},
+{
+"name": "পেকুয়া",
+"alt": [
+"Pekua"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.8159,
+"lon": 91.9447
+},
+{
+"name": "রামু",
+"alt": [
+"Ramu"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.4388,
+"lon": 92.1204
+},
+{
+"name": "টেকনাফ",
+"alt": [
+"Teknaf"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 20.9693,
+"lon": 92.2371
+},
+{
+"name": "খাগড়াছড়ি সদর",
+"alt": [
+"Khagrachhari Sadar"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 23.1584,
+"lon": 91.9983
+},
+{
+"name": "দিঘীনালা",
+"alt": [
+"Dighinala"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 23.4158,
+"lon": 92.059
+},
+{
+"name": "পানছড়ি",
+"alt": [
+"Panchhari"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 23.3422,
+"lon": 91.9246
+},
+{
+"name": "লক্ষীছড়ি",
+"alt": [
+"Lakkhichhari"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 22.7836,
+"lon": 91.9311
+},
+{
+"name": "মহালছড়ি",
+"alt": [
+"Mahalchhari"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 22.9835,
+"lon": 92.0495
+},
+{
+"name": "মানিকছড়ি",
+"alt": [
+"Manikchhari"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 22.8519,
+"lon": 91.8268
+},
+{
+"name": "রামগড়",
+"alt": [
+"Ramgarh"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 22.954,
+"lon": 91.7761
+},
+{
+"name": "মাটিরাঙ্গা",
+"alt": [
+"Matiranga"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 23.1627,
+"lon": 91.8549
+},
+{
+"name": "গুইমারা",
+"alt": [
+"Guimara"
+],
+"district": "খাগড়াছড়ি",
+"level": "upazila",
+"lat": 22.9582,
+"lon": 91.9226
+},
+{
+"name": "বান্দরবান সদর",
+"alt": [
+"Bandarban Sadar"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 22.0655,
+"lon": 92.2327
+},
+{
+"name": "আলীকদম",
+"alt": [
+"Alikadam"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 21.5962,
+"lon": 92.4034
+},
+{
+"name": "নাইক্ষ্যংছড়ি",
+"alt": [
+"Naikkhongchhari"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 21.4714,
+"lon": 92.243
+},
+{
+"name": "রোয়াংছড়ি",
+"alt": [
+"Rowangchhari"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 22.1994,
+"lon": 92.3519
+},
+{
+"name": "লামা",
+"alt": [
+"Lama"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 21.8103,
+"lon": 92.2116
+},
+{
+"name": "রুমা",
+"alt": [
+"Ruma"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 22.0078,
+"lon": 92.4486
+},
+{
+"name": "থানচি",
+"alt": [
+"Thanchi"
+],
+"district": "বান্দরবান",
+"level": "upazila",
+"lat": 21.6426,
+"lon": 92.5333
+},
+{
+"name": "বেলকুচি",
+"alt": [
+"Belkuchi"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.2979,
+"lon": 89.7015
+},
+{
+"name": "চৌহালি",
+"alt": [
+"Chouhali"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.1394,
+"lon": 89.7574
+},
+{
+"name": "কামারখন্দ",
+"alt": [
+"Kamarkhanda"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.3775,
+"lon": 89.6423
+},
+{
+"name": "কাজীপুর",
+"alt": [
+"Kazipur"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.6716,
+"lon": 89.6889
+},
+{
+"name": "রায়গঞ্জ",
+"alt": [
+"Rayganj"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.4922,
+"lon": 89.5153
+},
+{
+"name": "শাহজাদপুর",
+"alt": [
+"Shahjadpur"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.163,
+"lon": 89.6307
+},
+{
+"name": "সিরাজগঞ্জ সদর",
+"alt": [
+"Sirajganj Sadar"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.4943,
+"lon": 89.6896
+},
+{
+"name": "তাড়াশ",
+"alt": [
+"Tarash"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.4454,
+"lon": 89.3578
+},
+{
+"name": "উল্লাপাড়া",
+"alt": [
+"Ullapara"
+],
+"district": "সিরাজগঞ্জ",
+"level": "upazila",
+"lat": 24.3278,
+"lon": 89.5182
+},
+{
+"name": "সুজানগর",
+"alt": [
+"Sujanagar"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 23.8978,
+"lon": 89.514
+},
+{
+"name": "ঈশ্বরদী",
+"alt": [
+"Ishwardi"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.0802,
+"lon": 89.0943
+},
+{
+"name": "ভাঙ্গুড়া",
+"alt": [
+"Bhangura"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.2389,
+"lon": 89.3964
+},
+{
+"name": "পাবনা সদর",
+"alt": [
+"Pabna Sadar"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 23.9949,
+"lon": 89.2811
+},
+{
+"name": "বেড়া",
+"alt": [
+"Bera"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 23.9425,
+"lon": 89.6572
+},
+{
+"name": "আটঘরিয়া",
+"alt": [
+"Atgharia"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.1074,
+"lon": 89.2827
+},
+{
+"name": "চাটমোহর",
+"alt": [
+"Chatmohar"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.2241,
+"lon": 89.3032
+},
+{
+"name": "সাঁথিয়া",
+"alt": [
+"Santhia"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.0434,
+"lon": 89.5159
+},
+{
+"name": "ফরিদপুর",
+"alt": [
+"Faridpur"
+],
+"district": "পাবনা",
+"level": "upazila",
+"lat": 24.1581,
+"lon": 89.4495
+},
+{
+"name": "কাহালু",
+"alt": [
+"Kahaloo"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8325,
+"lon": 89.2514
+},
+{
+"name": "বগুড়া সদর",
+"alt": [
+"Bogura Sadar"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8954,
+"lon": 89.3561
+},
+{
+"name": "সারিয়াকান্দি",
+"alt": [
+"Sariakandi"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8789,
+"lon": 89.6166
+},
+{
+"name": "শাজাহানপুর",
+"alt": [
+"Shajahanpur"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.7602,
+"lon": 89.3756
+},
+{
+"name": "দুপচাচিঁয়া",
+"alt": [
+"Dupchachia"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8824,
+"lon": 89.1398
+},
+{
+"name": "আদমদিঘি",
+"alt": [
+"Adamdighi"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8001,
+"lon": 89.0597
+},
+{
+"name": "নন্দিগ্রাম",
+"alt": [
+"Nandigram"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.6812,
+"lon": 89.2272
+},
+{
+"name": "সোনাতলা",
+"alt": [
+"Sonatala"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.9974,
+"lon": 89.5142
+},
+{
+"name": "ধুনট",
+"alt": [
+"Dhunat"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.6826,
+"lon": 89.5502
+},
+{
+"name": "গাবতলী",
+"alt": [
+"Gabtali"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.8872,
+"lon": 89.4648
+},
+{
+"name": "শেরপুর",
+"alt": [
+"Sherpur"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 24.6287,
+"lon": 89.4226
+},
+{
+"name": "শিবগঞ্জ",
+"alt": [
+"Shibganj"
+],
+"district": "বগুড়া",
+"level": "upazila",
+"lat": 25.0168,
+"lon": 89.3065
+},
+{
+"name": "পবা",
+"alt": [
+"Paba"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.3381,
+"lon": 88.5907
+},
+{
+"name": "দুর্গাপুর",
+"alt": [
+"Durgapur"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.4683,
+"lon": 88.7609
+},
+{
+"name": "মোহনপুর",
+"alt": [
+"Mohanpur"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.5548,
+"lon": 88.6408
+},
+{
+"name": "চারঘাট",
+"alt": [
+"Charghat"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.3012,
+"lon": 88.7751
+},
+{
+"name": "পুঠিয়া",
+"alt": [
+"Puthia"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.4115,
+"lon": 88.8274
+},
+{
+"name": "বাঘা",
+"alt": [
+"Bagha"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.2059,
+"lon": 88.834
+},
+{
+"name": "গোদাগাড়ী",
+"alt": [
+"Godagari"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.4831,
+"lon": 88.4149
+},
+{
+"name": "তানোর",
+"alt": [
+"Tanore"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.6199,
+"lon": 88.5309
+},
+{
+"name": "বাগমারা",
+"alt": [
+"Bagmara"
+],
+"district": "রাজশাহী",
+"level": "upazila",
+"lat": 24.5936,
+"lon": 88.8092
+},
+{
+"name": "নাটোর সদর",
+"alt": [
+"Natore Sadar"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.3971,
+"lon": 88.99
+},
+{
+"name": "সিংড়া",
+"alt": [
+"Singra"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.5244,
+"lon": 89.1843
+},
+{
+"name": "বড়াইগ্রাম",
+"alt": [
+"Baraigram"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.2732,
+"lon": 89.15
+},
+{
+"name": "বাগাতিপাড়া",
+"alt": [
+"Bagatipara"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.3133,
+"lon": 88.9479
+},
+{
+"name": "লালপুর",
+"alt": [
+"Lalpur"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.1998,
+"lon": 88.9857
+},
+{
+"name": "গুরুদাসপুর",
+"alt": [
+"Gurudaspur"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.3737,
+"lon": 89.2054
+},
+{
+"name": "নলডাঙ্গা",
+"alt": [
+"Naldanga"
+],
+"district": "নাটোর",
+"level": "upazila",
+"lat": 24.506,
+"lon": 88.9756
+},
+{
+"name": "আক্কেলপুর",
+"alt": [
+"Akkelpur"
+],
+"district": "জয়পুরহাট",
+"level": "upazila",
+"lat": 24.9335,
+"lon": 89.042
+},
+{
+"name": "কালাই",
+"alt": [
+"Kalai"
+],
+"district": "জয়পুরহাট",
+"level": "upazila",
+"lat": 25.0781,
+"lon": 89.1988
+},
+{
+"name": "ক্ষেতলাল",
+"alt": [
+"Khetlal"
+],
+"district": "জয়পুরহাট",
+"level": "upazila",
+"lat": 25.0234,
+"lon": 89.1177
+},
+{
+"name": "পাঁচবিবি",
+"alt": [
+"Panchbibi"
+],
+"district": "জয়পুরহাট",
+"level": "upazila",
+"lat": 25.205,
+"lon": 89.0719
+},
+{
+"name": "জয়পুরহাট সদর",
+"alt": [
+"Joypurhat Sadar"
+],
+"district": "জয়পুরহাট",
+"level": "upazila",
+"lat": 25.1077,
+"lon": 89.0215
+},
+{
+"name": "চাঁপাইনবাবগঞ্জ সদর",
+"alt": [
+"Chapainawabganj Sadar"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "upazila",
+"lat": 24.5653,
+"lon": 88.2581
+},
+{
+"name": "গোমস্তাপুর",
+"alt": [
+"Gomastapur"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "upazila",
+"lat": 24.8586,
+"lon": 88.3554
+},
+{
+"name": "নাচোল",
+"alt": [
+"Nachole"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "upazila",
+"lat": 24.7271,
+"lon": 88.3963
+},
+{
+"name": "ভোলাহাট",
+"alt": [
+"Bholahat"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "upazila",
+"lat": 24.8972,
+"lon": 88.2095
+},
+{
+"name": "শিবগঞ্জ",
+"alt": [
+"Shibganj"
+],
+"district": "চাঁপাইনবাবগঞ্জ",
+"level": "upazila",
+"lat": 24.705,
+"lon": 88.1549
+},
+{
+"name": "মহাদেবপুর",
+"alt": [
+"Mahadebpur"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.9218,
+"lon": 88.7637
+},
+{
+"name": "বদলগাছী",
+"alt": [
+"Badalgachhi"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.9675,
+"lon": 88.9425
+},
+{
+"name": "পত্নিতলা",
+"alt": [
+"Patnitala"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 25.0775,
+"lon": 88.7146
+},
+{
+"name": "ধামইরহাট",
+"alt": [
+"Dhamoirhat"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 25.1305,
+"lon": 88.8242
+},
+{
+"name": "নিয়ামতপুর",
+"alt": [
+"Niamatpur"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.8305,
+"lon": 88.5502
+},
+{
+"name": "মান্দা",
+"alt": [
+"Manda"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.7463,
+"lon": 88.712
+},
+{
+"name": "আত্রাই",
+"alt": [
+"Atrai"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.6248,
+"lon": 88.9891
+},
+{
+"name": "রাণীনগর",
+"alt": [
+"Raninagar"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.7117,
+"lon": 89.0201
+},
+{
+"name": "নওগাঁ সদর",
+"alt": [
+"Naogaon Sadar"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.812,
+"lon": 88.898
+},
+{
+"name": "পোরশা",
+"alt": [
+"Porsha"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 24.995,
+"lon": 88.5174
+},
+{
+"name": "সাপাহার",
+"alt": [
+"Sapahar"
+],
+"district": "নওগাঁ",
+"level": "upazila",
+"lat": 25.1194,
+"lon": 88.5307
+},
+{
+"name": "মণিরামপুর",
+"alt": [
+"Manirampur"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.0065,
+"lon": 89.2199
+},
+{
+"name": "অভয়নগর",
+"alt": [
+"Abhaynagar"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.0177,
+"lon": 89.4197
+},
+{
+"name": "বাঘারপাড়া",
+"alt": [
+"Bagharpara"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.2425,
+"lon": 89.3354
+},
+{
+"name": "চৌগাছা",
+"alt": [
+"Chaugachha"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.2633,
+"lon": 89.0233
+},
+{
+"name": "ঝিকরগাছা",
+"alt": [
+"Jhikargachha"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.0687,
+"lon": 89.0543
+},
+{
+"name": "কেশবপুর",
+"alt": [
+"Keshabpur"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 22.8804,
+"lon": 89.2315
+},
+{
+"name": "যশোর সদর",
+"alt": [
+"Jashore Sadar"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.1825,
+"lon": 89.2189
+},
+{
+"name": "শার্শা",
+"alt": [
+"Sharsha"
+],
+"district": "যশোর",
+"level": "upazila",
+"lat": 23.0448,
+"lon": 88.9411
+},
+{
+"name": "আশাশুনি",
+"alt": [
+"Ashashuni"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.5192,
+"lon": 89.1874
+},
+{
+"name": "দেবহাটা",
+"alt": [
+"Debhata"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.5965,
+"lon": 89.0135
+},
+{
+"name": "কলারোয়া",
+"alt": [
+"Kalaroa"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.8803,
+"lon": 89.0302
+},
+{
+"name": "সাতক্ষীরা সদর",
+"alt": [
+"Satkhira Sadar"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.7203,
+"lon": 89.0383
+},
+{
+"name": "শ্যামনগর",
+"alt": [
+"Shyamnagar"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.0122,
+"lon": 89.1806
+},
+{
+"name": "তালা",
+"alt": [
+"Tala"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.7399,
+"lon": 89.2106
+},
+{
+"name": "কালিগঞ্জ",
+"alt": [
+"Kaliganj"
+],
+"district": "সাতক্ষীরা",
+"level": "upazila",
+"lat": 22.4474,
+"lon": 89.0624
+},
+{
+"name": "মুজিবনগর",
+"alt": [
+"Mujibnagar"
+],
+"district": "মেহেরপুর",
+"level": "upazila",
+"lat": 23.668,
+"lon": 88.6207
+},
+{
+"name": "মেহেরপুর সদর",
+"alt": [
+"Meherpur Sadar"
+],
+"district": "মেহেরপুর",
+"level": "upazila",
+"lat": 23.7653,
+"lon": 88.6614
+},
+{
+"name": "গাংনী",
+"alt": [
+"Gangni"
+],
+"district": "মেহেরপুর",
+"level": "upazila",
+"lat": 23.8574,
+"lon": 88.7707
+},
+{
+"name": "নড়াইল সদর",
+"alt": [
+"Narail Sadar"
+],
+"district": "নড়াইল",
+"level": "upazila",
+"lat": 23.1549,
+"lon": 89.4951
+},
+{
+"name": "লোহাগড়া",
+"alt": [
+"Lohagara"
+],
+"district": "নড়াইল",
+"level": "upazila",
+"lat": 23.2042,
+"lon": 89.6242
+},
+{
+"name": "কালিয়া",
+"alt": [
+"Kalia"
+],
+"district": "নড়াইল",
+"level": "upazila",
+"lat": 23.0292,
+"lon": 89.6416
+},
+{
+"name": "চুয়াডাঙ্গা সদর",
+"alt": [
+"Chuadanga Sadar"
+],
+"district": "চুয়াডাঙ্গা",
+"level": "upazila",
+"lat": 23.5895,
+"lon": 88.8854
+},
+{
+"name": "আলমডাঙ্গা",
+"alt": [
+"Alamdanga"
+],
+"district": "চুয়াডাঙ্গা",
+"level": "upazila",
+"lat": 23.7295,
+"lon": 88.9082
+},
+{
+"name": "দামুড়হুদা",
+"alt": [
+"Damurhuda"
+],
+"district": "চুয়াডাঙ্গা",
+"level": "upazila",
+"lat": 23.592,
+"lon": 88.7398
+},
+{
+"name": "জীবননগর",
+"alt": [
+"Jibannagar"
+],
+"district": "চুয়াডাঙ্গা",
+"level": "upazila",
+"lat": 23.443,
+"lon": 88.8503
+},
+{
+"name": "কুষ্টিয়া সদর",
+"alt": [
+"Kushtia Sadar"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 23.8245,
+"lon": 89.0898
+},
+{
+"name": "কুমারখালী",
+"alt": [
+"Kumarkhali"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 23.8582,
+"lon": 89.2103
+},
+{
+"name": "খোকসা",
+"alt": [
+"Khoksa"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 23.8108,
+"lon": 89.3004
+},
+{
+"name": "মিরপুর",
+"alt": [
+"Mirpur"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 23.8972,
+"lon": 88.9862
+},
+{
+"name": "দৌলতপুর",
+"alt": [
+"Daulatpur"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 24.0343,
+"lon": 88.8355
+},
+{
+"name": "ভেড়ামারা",
+"alt": [
+"Bheramara"
+],
+"district": "কুষ্টিয়া",
+"level": "upazila",
+"lat": 24.0563,
+"lon": 88.9812
+},
+{
+"name": "শালিখা",
+"alt": [
+"Shalikha"
+],
+"district": "মাগুরা",
+"level": "upazila",
+"lat": 23.3477,
+"lon": 89.3593
+},
+{
+"name": "শ্রীপুর",
+"alt": [
+"Sreepur"
+],
+"district": "মাগুরা",
+"level": "upazila",
+"lat": 23.5977,
+"lon": 89.4241
+},
+{
+"name": "মাগুরা সদর",
+"alt": [
+"Magura Sadar"
+],
+"district": "মাগুরা",
+"level": "upazila",
+"lat": 23.4519,
+"lon": 89.4124
+},
+{
+"name": "মহম্মদপুর",
+"alt": [
+"Mohammadpur"
+],
+"district": "মাগুরা",
+"level": "upazila",
+"lat": 23.4001,
+"lon": 89.5507
+},
+{
+"name": "পাইকগাছা",
+"alt": [
+"Paikgachha"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.5901,
+"lon": 89.3402
+},
+{
+"name": "ফুলতলা",
+"alt": [
+"Phultala"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.9483,
+"lon": 89.4542
+},
+{
+"name": "দিঘলিয়া",
+"alt": [
+"Dighalia"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.9215,
+"lon": 89.5538
+},
+{
+"name": "রূপসা",
+"alt": [
+"Rupsa"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.8192,
+"lon": 89.6362
+},
+{
+"name": "তেরখাদা",
+"alt": [
+"Terokhada"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.914,
+"lon": 89.6551
+},
+{
+"name": "ডুমুরিয়া",
+"alt": [
+"Dumuria"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.8058,
+"lon": 89.398
+},
+{
+"name": "বটিয়াঘাটা",
+"alt": [
+"Batiaghata"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.7133,
+"lon": 89.5149
+},
+{
+"name": "দাকোপ",
+"alt": [
+"Dacope"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.242,
+"lon": 89.5264
+},
+{
+"name": "কয়রা",
+"alt": [
+"Koyra"
+],
+"district": "খুলনা",
+"level": "upazila",
+"lat": 22.0779,
+"lon": 89.3951
+},
+{
+"name": "ফকিরহাট",
+"alt": [
+"Fakirhat"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.7426,
+"lon": 89.6661
+},
+{
+"name": "বাগেরহাট সদর",
+"alt": [
+"Bagerhat Sadar"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.6761,
+"lon": 89.7627
+},
+{
+"name": "মোল্লাহাট",
+"alt": [
+"Mollahat"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.8842,
+"lon": 89.773
+},
+{
+"name": "শরণখোলা",
+"alt": [
+"Sharankhola"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.0631,
+"lon": 89.8217
+},
+{
+"name": "রামপাল",
+"alt": [
+"Rampal"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.5903,
+"lon": 89.6514
+},
+{
+"name": "মোড়েলগঞ্জ",
+"alt": [
+"Morelganj"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.4833,
+"lon": 89.8342
+},
+{
+"name": "কচুয়া",
+"alt": [
+"Kachua"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.6521,
+"lon": 89.8739
+},
+{
+"name": "মোংলা",
+"alt": [
+"Mongla"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.1165,
+"lon": 89.6597
+},
+{
+"name": "চিতলমারী",
+"alt": [
+"Chitalmari"
+],
+"district": "বাগেরহাট",
+"level": "upazila",
+"lat": 22.8111,
+"lon": 89.8653
+},
+{
+"name": "ঝিনাইদহ সদর",
+"alt": [
+"Jhenaidah Sadar"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.5164,
+"lon": 89.1575
+},
+{
+"name": "শৈলকুপা",
+"alt": [
+"Shailkupa"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.6636,
+"lon": 89.2426
+},
+{
+"name": "হরিণাকুন্ডু",
+"alt": [
+"Harinakundu"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.6435,
+"lon": 89.0769
+},
+{
+"name": "কালীগঞ্জ",
+"alt": [
+"Kaliganj"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.3696,
+"lon": 89.1523
+},
+{
+"name": "কোটচাঁদপুর",
+"alt": [
+"Kotchandpur"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.445,
+"lon": 89.0014
+},
+{
+"name": "মহেশপুর",
+"alt": [
+"Maheshpur"
+],
+"district": "ঝিনাইদহ",
+"level": "upazila",
+"lat": 23.3202,
+"lon": 88.8597
+},
+{
+"name": "ঝালকাঠি সদর",
+"alt": [
+"Jhalokathi Sadar"
+],
+"district": "ঝালকাঠি",
+"level": "upazila",
+"lat": 22.6798,
+"lon": 90.1928
+},
+{
+"name": "কাঠালিয়া",
+"alt": [
+"Kanthalia"
+],
+"district": "ঝালকাঠি",
+"level": "upazila",
+"lat": 22.4194,
+"lon": 90.1021
+},
+{
+"name": "নলছিটি",
+"alt": [
+"Nalchhity"
+],
+"district": "ঝালকাঠি",
+"level": "upazila",
+"lat": 22.601,
+"lon": 90.2715
+},
+{
+"name": "রাজাপুর",
+"alt": [
+"Rajapur"
+],
+"district": "ঝালকাঠি",
+"level": "upazila",
+"lat": 22.5497,
+"lon": 90.1309
+},
+{
+"name": "বাউফল",
+"alt": [
+"Bauphal"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.4373,
+"lon": 90.5465
+},
+{
+"name": "পটুয়াখালী সদর",
+"alt": [
+"Patuakhali Sadar"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.3345,
+"lon": 90.3293
+},
+{
+"name": "দুমকি",
+"alt": [
+"Dumki"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.4483,
+"lon": 90.3731
+},
+{
+"name": "দশমিনা",
+"alt": [
+"Dashmina"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.2508,
+"lon": 90.5543
+},
+{
+"name": "কলাপাড়া",
+"alt": [
+"Kalapara"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 21.9337,
+"lon": 90.2217
+},
+{
+"name": "মির্জাগঞ্জ",
+"alt": [
+"Mirzaganj"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.3555,
+"lon": 90.2174
+},
+{
+"name": "গলাচিপা",
+"alt": [
+"Galachipa"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 22.1478,
+"lon": 90.4605
+},
+{
+"name": "রাঙ্গাবালী",
+"alt": [
+"Rangabali"
+],
+"district": "পটুয়াখালী",
+"level": "upazila",
+"lat": 21.9316,
+"lon": 90.4305
+},
+{
+"name": "পিরোজপুর সদর",
+"alt": [
+"Pirojpur Sadar"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.6092,
+"lon": 89.9793
+},
+{
+"name": "নাজিরপুর",
+"alt": [
+"Nazirpur"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.7699,
+"lon": 89.9748
+},
+{
+"name": "কাউখালী",
+"alt": [
+"Kawkhali"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.6063,
+"lon": 90.0573
+},
+{
+"name": "ইন্দুরকানী",
+"alt": [
+"Indurkani"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.4662,
+"lon": 89.9652
+},
+{
+"name": "ভান্ডারিয়া",
+"alt": [
+"Bhandaria"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.4518,
+"lon": 90.0197
+},
+{
+"name": "মঠবাড়ীয়া",
+"alt": [
+"Mathbaria"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.2829,
+"lon": 89.9493
+},
+{
+"name": "নেছারাবাদ",
+"alt": [
+"Nesarabad (Swarupkathi)"
+],
+"district": "পিরোজপুর",
+"level": "upazila",
+"lat": 22.7214,
+"lon": 90.0856
+},
+{
+"name": "বরিশাল সদর",
+"alt": [
+"Barishal Sadar (Kotwali)"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.7148,
+"lon": 90.4096
+},
+{
+"name": "বাকেরগঞ্জ",
+"alt": [
+"Bakerganj"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.5548,
+"lon": 90.3901
+},
+{
+"name": "বাবুগঞ্জ",
+"alt": [
+"Babuganj"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.8246,
+"lon": 90.3127
+},
+{
+"name": "উজিরপুর",
+"alt": [
+"Ujirpur"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.8657,
+"lon": 90.165
+},
+{
+"name": "বানারীপাড়া",
+"alt": [
+"Banaripara"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.8112,
+"lon": 90.1292
+},
+{
+"name": "গৌরনদী",
+"alt": [
+"Gaurnadi"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.9698,
+"lon": 90.2429
+},
+{
+"name": "আগৈলঝাড়া",
+"alt": [
+"Agailjhara"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.9676,
+"lon": 90.1405
+},
+{
+"name": "মেহেন্দিগঞ্জ",
+"alt": [
+"Mehendiganj"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.816,
+"lon": 90.519
+},
+{
+"name": "মুলাদী",
+"alt": [
+"Muladi"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.9551,
+"lon": 90.376
+},
+{
+"name": "হিজলা",
+"alt": [
+"Hijla"
+],
+"district": "বরিশাল",
+"level": "upazila",
+"lat": 22.9628,
+"lon": 90.5518
+},
+{
+"name": "ভোলা সদর",
+"alt": [
+"Bhola Sadar"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.7072,
+"lon": 90.6305
+},
+{
+"name": "বোরহান উদ্দিন",
+"alt": [
+"Borhanuddin"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.4854,
+"lon": 90.7154
+},
+{
+"name": "চরফ্যাশন",
+"alt": [
+"Charfasson"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.0449,
+"lon": 90.7246
+},
+{
+"name": "দৌলতখান",
+"alt": [
+"Daulatkhan"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.6421,
+"lon": 90.7455
+},
+{
+"name": "মনপুরা",
+"alt": [
+"Monpura"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.2222,
+"lon": 90.9431
+},
+{
+"name": "তজুমদ্দিন",
+"alt": [
+"Tazumuddin"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.4525,
+"lon": 90.8598
+},
+{
+"name": "লালমোহন",
+"alt": [
+"Lalmohan"
+],
+"district": "ভোলা",
+"level": "upazila",
+"lat": 22.3023,
+"lon": 90.7714
+},
+{
+"name": "আমতলী",
+"alt": [
+"Amtali"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 22.1465,
+"lon": 90.27
+},
+{
+"name": "বরগুনা সদর",
+"alt": [
+"Barguna Sadar"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 22.1269,
+"lon": 90.1017
+},
+{
+"name": "বেতাগী",
+"alt": [
+"Betagi"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 22.3482,
+"lon": 90.1494
+},
+{
+"name": "বামনা",
+"alt": [
+"Bamna"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 22.2723,
+"lon": 90.0573
+},
+{
+"name": "পাথরঘাটা",
+"alt": [
+"Patharghata"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 22.0897,
+"lon": 89.9594
+},
+{
+"name": "তালতলি",
+"alt": [
+"Taltali"
+],
+"district": "বরগুনা",
+"level": "upazila",
+"lat": 21.9676,
+"lon": 90.1006
+},
+{
+"name": "বালাগঞ্জ",
+"alt": [
+"Balaganj"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.6887,
+"lon": 91.8299
+},
+{
+"name": "বিয়ানীবাজার",
+"alt": [
+"Beanibazar"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.8493,
+"lon": 92.1596
+},
+{
+"name": "বিশ্বনাথ",
+"alt": [
+"Bishwanath"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.8347,
+"lon": 91.7281
+},
+{
+"name": "কোম্পানীগঞ্জ",
+"alt": [
+"Companiganj"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 25.0799,
+"lon": 91.7731
+},
+{
+"name": "ফেঞ্চুগঞ্জ",
+"alt": [
+"Fenchuganj"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.6936,
+"lon": 91.963
+},
+{
+"name": "গোলাপগঞ্জ",
+"alt": [
+"Golapganj"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.8105,
+"lon": 92.0184
+},
+{
+"name": "গোয়াইনঘাট",
+"alt": [
+"Gowainghat"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 25.0815,
+"lon": 91.959
+},
+{
+"name": "জৈন্তাপুর",
+"alt": [
+"Jaintapur"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 25.058,
+"lon": 92.1045
+},
+{
+"name": "কানাইঘাট",
+"alt": [
+"Kanaighat"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.9932,
+"lon": 92.2191
+},
+{
+"name": "সিলেট সদর",
+"alt": [
+"Sylhet Sadar"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.9443,
+"lon": 91.8459
+},
+{
+"name": "জকিগঞ্জ",
+"alt": [
+"Zakiganj"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.9253,
+"lon": 92.3679
+},
+{
+"name": "দক্ষিণ সুরমা",
+"alt": [
+"Dakkhin Surma"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.8171,
+"lon": 91.8771
+},
+{
+"name": "ওসমানী নগর",
+"alt": [
+"Osmaninagar"
+],
+"district": "সিলেট",
+"level": "upazila",
+"lat": 24.7034,
+"lon": 91.7319
+},
+{
+"name": "বড়লেখা",
+"alt": [
+"Baralekha"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.7085,
+"lon": 92.1764
+},
+{
+"name": "কমলগঞ্জ",
+"alt": [
+"Kamalganj"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.3169,
+"lon": 91.8602
+},
+{
+"name": "কুলাউড়া",
+"alt": [
+"Kulaura"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.49,
+"lon": 92.0151
+},
+{
+"name": "মৌলভীবাজার সদর",
+"alt": [
+"Moulvibazar Sadar"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.4994,
+"lon": 91.7132
+},
+{
+"name": "রাজনগর",
+"alt": [
+"Rajnagar"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.5652,
+"lon": 91.8635
+},
+{
+"name": "শ্রীমঙ্গল",
+"alt": [
+"Sreemangal"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.3022,
+"lon": 91.699
+},
+{
+"name": "জুড়ী",
+"alt": [
+"Juri"
+],
+"district": "মৌলভীবাজার",
+"level": "upazila",
+"lat": 24.5539,
+"lon": 92.1452
+},
+{
+"name": "নবীগঞ্জ",
+"alt": [
+"Nabiganj"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.5707,
+"lon": 91.5482
+},
+{
+"name": "বাহুবল",
+"alt": [
+"Bahubal"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.3614,
+"lon": 91.5446
+},
+{
+"name": "আজমিরীগঞ্জ",
+"alt": [
+"Ajmiriganj"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.5535,
+"lon": 91.2814
+},
+{
+"name": "বানিয়াচং",
+"alt": [
+"Baniachong"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.4988,
+"lon": 91.3669
+},
+{
+"name": "লাখাই",
+"alt": [
+"Lakhai"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.2985,
+"lon": 91.2609
+},
+{
+"name": "চুনারুঘাট",
+"alt": [
+"Chunarughat"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.18,
+"lon": 91.5158
+},
+{
+"name": "হবিগঞ্জ সদর",
+"alt": [
+"Habiganj Sadar"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.3509,
+"lon": 91.4158
+},
+{
+"name": "মাধবপুর",
+"alt": [
+"Madhabpur"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.1204,
+"lon": 91.3374
+},
+{
+"name": "সুনামগঞ্জ সদর",
+"alt": [
+"Sunamganj Sadar"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 25.0539,
+"lon": 91.4
+},
+{
+"name": "শান্তিগঞ্জ",
+"alt": [
+"Shantiganj"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.9124,
+"lon": 91.4078
+},
+{
+"name": "বিশ্বম্ভরপুর",
+"alt": [
+"Bishwambharpur"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 25.1089,
+"lon": 91.3152
+},
+{
+"name": "ছাতক",
+"alt": [
+"Chhatak"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.9489,
+"lon": 91.6145
+},
+{
+"name": "জগন্নাথপুর",
+"alt": [
+"Jagannathpur"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.7502,
+"lon": 91.5567
+},
+{
+"name": "দোয়ারাবাজার",
+"alt": [
+"Dowarabazar"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 25.0716,
+"lon": 91.5612
+},
+{
+"name": "তাহিরপুর",
+"alt": [
+"Tahirpur"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 25.129,
+"lon": 91.1637
+},
+{
+"name": "ধর্মপাশা",
+"alt": [
+"Dharmapasha"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.9443,
+"lon": 91.0638
+},
+{
+"name": "জামালগঞ্জ",
+"alt": [
+"Jamalganj"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.9559,
+"lon": 91.2033
+},
+{
+"name": "শাল্লা",
+"alt": [
+"Shalla"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.6875,
+"lon": 91.2589
+},
+{
+"name": "দিরাই",
+"alt": [
+"Derai"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 24.7874,
+"lon": 91.3361
+},
+{
+"name": "বেলাবো",
+"alt": [
+"Belabo"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 24.1015,
+"lon": 90.8487
+},
+{
+"name": "মনোহরদী",
+"alt": [
+"Manohardi"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 24.1608,
+"lon": 90.7308
+},
+{
+"name": "নরসিংদী সদর",
+"alt": [
+"Narsingdi Sadar"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 23.8691,
+"lon": 90.708
+},
+{
+"name": "পলাশ",
+"alt": [
+"Palash"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 23.9564,
+"lon": 90.6499
+},
+{
+"name": "রায়পুরা",
+"alt": [
+"Raipura"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 23.9619,
+"lon": 90.8721
+},
+{
+"name": "শিবপুর",
+"alt": [
+"Shibpur"
+],
+"district": "নরসিংদী",
+"level": "upazila",
+"lat": 24.0276,
+"lon": 90.747
+},
+{
+"name": "কালীগঞ্জ",
+"alt": [
+"Kaliganj"
+],
+"district": "গাজীপুর",
+"level": "upazila",
+"lat": 23.9648,
+"lon": 90.5552
+},
+{
+"name": "কালিয়াকৈর",
+"alt": [
+"Kaliakair"
+],
+"district": "গাজীপুর",
+"level": "upazila",
+"lat": 24.1022,
+"lon": 90.2656
+},
+{
+"name": "কাপাসিয়া",
+"alt": [
+"Kapasia"
+],
+"district": "গাজীপুর",
+"level": "upazila",
+"lat": 24.1478,
+"lon": 90.6005
+},
+{
+"name": "গাজীপুর সদর",
+"alt": [
+"Gazipur Sadar"
+],
+"district": "গাজীপুর",
+"level": "upazila",
+"lat": 24.0849,
+"lon": 90.4248
+},
+{
+"name": "শ্রীপুর",
+"alt": [
+"Sreepur"
+],
+"district": "গাজীপুর",
+"level": "upazila",
+"lat": 24.2058,
+"lon": 90.4436
+},
+{
+"name": "শরিয়তপুর সদর",
+"alt": [
+"Shariatpur Sadar"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.2188,
+"lon": 90.3167
+},
+{
+"name": "নড়িয়া",
+"alt": [
+"Naria"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.3058,
+"lon": 90.4277
+},
+{
+"name": "জাজিরা",
+"alt": [
+"Zajira"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.3656,
+"lon": 90.3237
+},
+{
+"name": "গোসাইরহাট",
+"alt": [
+"Gosairhat"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.0817,
+"lon": 90.4569
+},
+{
+"name": "ভেদরগঞ্জ",
+"alt": [
+"Bhedarganj"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.2477,
+"lon": 90.5136
+},
+{
+"name": "ডামুড্যা",
+"alt": [
+"Damudya"
+],
+"district": "শরীয়তপুর",
+"level": "upazila",
+"lat": 23.1399,
+"lon": 90.4226
+},
+{
+"name": "আড়াইহাজার",
+"alt": [
+"Araihazar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "upazila",
+"lat": 23.7643,
+"lon": 90.6694
+},
+{
+"name": "বন্দর",
+"alt": [
+"Bandar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "upazila",
+"lat": 23.6409,
+"lon": 90.5455
+},
+{
+"name": "নারায়নগঞ্জ সদর",
+"alt": [
+"Narayanganj Sadar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "upazila",
+"lat": 23.6127,
+"lon": 90.4697
+},
+{
+"name": "রূপগঞ্জ",
+"alt": [
+"Rupganj"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "upazila",
+"lat": 23.8124,
+"lon": 90.54
+},
+{
+"name": "সোনারগাঁ",
+"alt": [
+"Sonargaon"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "upazila",
+"lat": 23.6747,
+"lon": 90.5943
+},
+{
+"name": "বাসাইল",
+"alt": [
+"Basail"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.2338,
+"lon": 90.0402
+},
+{
+"name": "ভুয়াপুর",
+"alt": [
+"Bhuanpur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.4772,
+"lon": 89.8159
+},
+{
+"name": "দেলদুয়ার",
+"alt": [
+"Delduar"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.1475,
+"lon": 89.939
+},
+{
+"name": "ঘাটাইল",
+"alt": [
+"Ghatail"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.4737,
+"lon": 90.053
+},
+{
+"name": "গোপালপুর",
+"alt": [
+"Gopalpur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.5724,
+"lon": 89.9018
+},
+{
+"name": "মধুপুর",
+"alt": [
+"Madhupur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.6501,
+"lon": 90.0623
+},
+{
+"name": "মির্জাপুর",
+"alt": [
+"Mirzapur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.1181,
+"lon": 90.1072
+},
+{
+"name": "নাগরপুর",
+"alt": [
+"Nagarpur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.0506,
+"lon": 89.8755
+},
+{
+"name": "সখিপুর",
+"alt": [
+"Sakhipur"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.3063,
+"lon": 90.1749
+},
+{
+"name": "টাঙ্গাইল সদর",
+"alt": [
+"Tangail Sadar"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.2596,
+"lon": 89.8671
+},
+{
+"name": "কালিহাতী",
+"alt": [
+"Kalihati"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.3597,
+"lon": 89.9467
+},
+{
+"name": "ধনবাড়ী",
+"alt": [
+"Dhanbari"
+],
+"district": "টাঙ্গাইল",
+"level": "upazila",
+"lat": 24.6875,
+"lon": 89.9335
+},
+{
+"name": "ইটনা",
+"alt": [
+"Itna"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.5509,
+"lon": 91.0841
+},
+{
+"name": "কটিয়াদী",
+"alt": [
+"Katiadi"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.2952,
+"lon": 90.8208
+},
+{
+"name": "ভৈরব",
+"alt": [
+"Bhairab"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.1022,
+"lon": 90.9812
+},
+{
+"name": "তাড়াইল",
+"alt": [
+"Tarail"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.5509,
+"lon": 90.8905
+},
+{
+"name": "হোসেনপুর",
+"alt": [
+"Hossainpur"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.4483,
+"lon": 90.6634
+},
+{
+"name": "পাকুন্দিয়া",
+"alt": [
+"Pakundia"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.3215,
+"lon": 90.6937
+},
+{
+"name": "কুলিয়ারচর",
+"alt": [
+"Kuliarchar"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.1531,
+"lon": 90.8866
+},
+{
+"name": "কিশোরগঞ্জ সদর",
+"alt": [
+"Kishoreganj Sadar"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.426,
+"lon": 90.7833
+},
+{
+"name": "করিমগঞ্জ",
+"alt": [
+"Karimganj"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.4543,
+"lon": 90.8964
+},
+{
+"name": "বাজিতপুর",
+"alt": [
+"Bajitpur"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.2266,
+"lon": 90.9485
+},
+{
+"name": "অষ্টগ্রাম",
+"alt": [
+"Austagram"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.3236,
+"lon": 91.1225
+},
+{
+"name": "মিঠামইন",
+"alt": [
+"Mithamain"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.4331,
+"lon": 91.1109
+},
+{
+"name": "নিকলী",
+"alt": [
+"Nikli"
+],
+"district": "কিশোরগঞ্জ",
+"level": "upazila",
+"lat": 24.3383,
+"lon": 90.9609
+},
+{
+"name": "হরিরামপুর",
+"alt": [
+"Harirampur"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.7207,
+"lon": 89.9459
+},
+{
+"name": "সাটুরিয়া",
+"alt": [
+"Saturia"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.9585,
+"lon": 90.001
+},
+{
+"name": "মানিকগঞ্জ সদর",
+"alt": [
+"Manikganj Sadar"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.8367,
+"lon": 90.03
+},
+{
+"name": "ঘিওর",
+"alt": [
+"Ghior"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.8744,
+"lon": 89.9039
+},
+{
+"name": "শিবালয়",
+"alt": [
+"Shibalay"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.8384,
+"lon": 89.8108
+},
+{
+"name": "দৌলতপুর",
+"alt": [
+"Daulatpur"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.9562,
+"lon": 89.7986
+},
+{
+"name": "সিংগাইর",
+"alt": [
+"Singair"
+],
+"district": "মানিকগঞ্জ",
+"level": "upazila",
+"lat": 23.7834,
+"lon": 90.154
+},
+{
+"name": "সাভার",
+"alt": [
+"Savar"
+],
+"district": "ঢাকা",
+"level": "upazila",
+"lat": 23.88,
+"lon": 90.2806
+},
+{
+"name": "ধামরাই",
+"alt": [
+"Dhamrai"
+],
+"district": "ঢাকা",
+"level": "upazila",
+"lat": 23.939,
+"lon": 90.1408
+},
+{
+"name": "কেরাণীগঞ্জ",
+"alt": [
+"Keraniganj"
+],
+"district": "ঢাকা",
+"level": "upazila",
+"lat": 23.6943,
+"lon": 90.3437
+},
+{
+"name": "নবাবগঞ্জ",
+"alt": [
+"Nawabganj"
+],
+"district": "ঢাকা",
+"level": "upazila",
+"lat": 23.6724,
+"lon": 90.1608
+},
+{
+"name": "দোহার",
+"alt": [
+"Dohar"
+],
+"district": "ঢাকা",
+"level": "upazila",
+"lat": 23.6016,
+"lon": 90.1084
+},
+{
+"name": "মুন্সিগঞ্জ সদর",
+"alt": [
+"Munshiganj Sadar"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.4875,
+"lon": 90.5261
+},
+{
+"name": "শ্রীনগর",
+"alt": [
+"Sreenagar"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.5464,
+"lon": 90.2636
+},
+{
+"name": "সিরাজদিখান",
+"alt": [
+"Sirajdikhan"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.5976,
+"lon": 90.358
+},
+{
+"name": "লৌহজং",
+"alt": [
+"Louhajang"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.4692,
+"lon": 90.3435
+},
+{
+"name": "গজারিয়া",
+"alt": [
+"Gazaria"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.5472,
+"lon": 90.629
+},
+{
+"name": "টংগীবাড়ি",
+"alt": [
+"Tongibari"
+],
+"district": "মুন্সিগঞ্জ",
+"level": "upazila",
+"lat": 23.4748,
+"lon": 90.4528
+},
+{
+"name": "রাজবাড়ী সদর",
+"alt": [
+"Rajbari Sadar"
+],
+"district": "রাজবাড়ী",
+"level": "upazila",
+"lat": 23.7172,
+"lon": 89.6561
+},
+{
+"name": "গোয়ালন্দ",
+"alt": [
+"Goalanda"
+],
+"district": "রাজবাড়ী",
+"level": "upazila",
+"lat": 23.7558,
+"lon": 89.7652
+},
+{
+"name": "পাংশা",
+"alt": [
+"Pangsha"
+],
+"district": "রাজবাড়ী",
+"level": "upazila",
+"lat": 23.789,
+"lon": 89.3878
+},
+{
+"name": "বালিয়াকান্দি",
+"alt": [
+"Baliakandi"
+],
+"district": "রাজবাড়ী",
+"level": "upazila",
+"lat": 23.6506,
+"lon": 89.5517
+},
+{
+"name": "কালুখালী",
+"alt": [
+"Kalukhali"
+],
+"district": "রাজবাড়ী",
+"level": "upazila",
+"lat": 23.7419,
+"lon": 89.4753
+},
+{
+"name": "মাদারীপুর সদর",
+"alt": [
+"Madaripur Sadar"
+],
+"district": "মাদারীপুর",
+"level": "upazila",
+"lat": 23.1912,
+"lon": 90.1784
+},
+{
+"name": "শিবচর",
+"alt": [
+"Shibchar"
+],
+"district": "মাদারীপুর",
+"level": "upazila",
+"lat": 23.3732,
+"lon": 90.176
+},
+{
+"name": "কালকিনি",
+"alt": [
+"Kalkini"
+],
+"district": "মাদারীপুর",
+"level": "upazila",
+"lat": 23.067,
+"lon": 90.2807
+},
+{
+"name": "রাজৈর",
+"alt": [
+"Rajoir"
+],
+"district": "মাদারীপুর",
+"level": "upazila",
+"lat": 23.2021,
+"lon": 90.0386
+},
+{
+"name": "গোপালগঞ্জ সদর",
+"alt": [
+"Gopalganj Sadar"
+],
+"district": "গোপালগঞ্জ",
+"level": "upazila",
+"lat": 23.0606,
+"lon": 89.8477
+},
+{
+"name": "কাশিয়ানী",
+"alt": [
+"Kashiani"
+],
+"district": "গোপালগঞ্জ",
+"level": "upazila",
+"lat": 23.1913,
+"lon": 89.7952
+},
+{
+"name": "টুংগীপাড়া",
+"alt": [
+"Tungipara"
+],
+"district": "গোপালগঞ্জ",
+"level": "upazila",
+"lat": 22.9236,
+"lon": 89.9022
+},
+{
+"name": "কোটালীপাড়া",
+"alt": [
+"Kotalipara"
+],
+"district": "গোপালগঞ্জ",
+"level": "upazila",
+"lat": 23.0105,
+"lon": 90.0202
+},
+{
+"name": "মুকসুদপুর",
+"alt": [
+"Muksudpur"
+],
+"district": "গোপালগঞ্জ",
+"level": "upazila",
+"lat": 23.2661,
+"lon": 89.9158
+},
+{
+"name": "ফরিদপুর সদর",
+"alt": [
+"Faridpur Sadar"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.5974,
+"lon": 89.8127
+},
+{
+"name": "আলফাডাঙ্গা",
+"alt": [
+"Alfadanga"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.2951,
+"lon": 89.6703
+},
+{
+"name": "বোয়ালমারী",
+"alt": [
+"Boalmari"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.3987,
+"lon": 89.6924
+},
+{
+"name": "সদরপুর",
+"alt": [
+"Sadarpur"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.4984,
+"lon": 90.0509
+},
+{
+"name": "নগরকান্দা",
+"alt": [
+"Nagarkanda"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.4343,
+"lon": 89.8956
+},
+{
+"name": "ভাঙ্গা",
+"alt": [
+"Bhanga"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.3891,
+"lon": 90.01
+},
+{
+"name": "চরভদ্রাসন",
+"alt": [
+"Char Bhadrasan"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.5901,
+"lon": 89.9801
+},
+{
+"name": "মধুখালী",
+"alt": [
+"Madhukhali"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.5411,
+"lon": 89.6111
+},
+{
+"name": "সালথা",
+"alt": [
+"Saltha"
+],
+"district": "ফরিদপুর",
+"level": "upazila",
+"lat": 23.418,
+"lon": 89.8008
+},
+{
+"name": "পঞ্চগড় সদর",
+"alt": [
+"Panchagarh Sadar"
+],
+"district": "পঞ্চগড়",
+"level": "upazila",
+"lat": 26.3648,
+"lon": 88.5911
+},
+{
+"name": "দেবীগঞ্জ",
+"alt": [
+"Debiganj"
+],
+"district": "পঞ্চগড়",
+"level": "upazila",
+"lat": 26.127,
+"lon": 88.7174
+},
+{
+"name": "বোদা",
+"alt": [
+"Boda"
+],
+"district": "পঞ্চগড়",
+"level": "upazila",
+"lat": 26.235,
+"lon": 88.6188
+},
+{
+"name": "আটোয়ারী",
+"alt": [
+"Atowari"
+],
+"district": "পঞ্চগড়",
+"level": "upazila",
+"lat": 26.2508,
+"lon": 88.4246
+},
+{
+"name": "তেতুলিয়া",
+"alt": [
+"Tentulia"
+],
+"district": "পঞ্চগড়",
+"level": "upazila",
+"lat": 26.5125,
+"lon": 88.4306
+},
+{
+"name": "নবাবগঞ্জ",
+"alt": [
+"Nababganj"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.4209,
+"lon": 89.0906
+},
+{
+"name": "বীরগঞ্জ",
+"alt": [
+"Birganj"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.9294,
+"lon": 88.6258
+},
+{
+"name": "ঘোড়াঘাট",
+"alt": [
+"Ghoraghat"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.2873,
+"lon": 89.2148
+},
+{
+"name": "বিরামপুর",
+"alt": [
+"Birampur"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.3799,
+"lon": 88.9634
+},
+{
+"name": "পার্বতীপুর",
+"alt": [
+"Parbatipur"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.6198,
+"lon": 88.923
+},
+{
+"name": "বোচাগঞ্জ",
+"alt": [
+"Bochaganj"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.7862,
+"lon": 88.4533
+},
+{
+"name": "কাহারোল",
+"alt": [
+"Kaharole"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.8025,
+"lon": 88.5985
+},
+{
+"name": "ফুলবাড়ী",
+"alt": [
+"Fulbari"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.4714,
+"lon": 88.9007
+},
+{
+"name": "দিনাজপুর সদর",
+"alt": [
+"Dinajpur Sadar"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.6082,
+"lon": 88.6757
+},
+{
+"name": "হাকিমপুর",
+"alt": [
+"Hakimpur"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.2928,
+"lon": 89.0612
+},
+{
+"name": "খানসামা",
+"alt": [
+"Khansama"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.8717,
+"lon": 88.7646
+},
+{
+"name": "বিরল",
+"alt": [
+"Birol"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.6469,
+"lon": 88.5472
+},
+{
+"name": "চিরিরবন্দর",
+"alt": [
+"Chirirbandar"
+],
+"district": "দিনাজপুর",
+"level": "upazila",
+"lat": 25.6667,
+"lon": 88.7833
+},
+{
+"name": "লালমনিরহাট সদর",
+"alt": [
+"Lalmonirhat Sadar"
+],
+"district": "লালমনিরহাট",
+"level": "upazila",
+"lat": 25.8787,
+"lon": 89.4534
+},
+{
+"name": "কালীগঞ্জ",
+"alt": [
+"Kaliganj"
+],
+"district": "লালমনিরহাট",
+"level": "upazila",
+"lat": 25.9856,
+"lon": 89.2417
+},
+{
+"name": "হাতীবান্ধা",
+"alt": [
+"Hatibandha"
+],
+"district": "লালমনিরহাট",
+"level": "upazila",
+"lat": 26.1203,
+"lon": 89.1436
+},
+{
+"name": "পাটগ্রাম",
+"alt": [
+"Patgram"
+],
+"district": "লালমনিরহাট",
+"level": "upazila",
+"lat": 26.3434,
+"lon": 89.0195
+},
+{
+"name": "আদিতমারী",
+"alt": [
+"Aditmari"
+],
+"district": "লালমনিরহাট",
+"level": "upazila",
+"lat": 25.943,
+"lon": 89.3682
+},
+{
+"name": "সৈয়দপুর",
+"alt": [
+"Saidpur"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 25.8037,
+"lon": 88.9205
+},
+{
+"name": "ডোমার",
+"alt": [
+"Domar"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 26.1596,
+"lon": 88.8254
+},
+{
+"name": "ডিমলা",
+"alt": [
+"Dimla"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 26.1731,
+"lon": 88.9739
+},
+{
+"name": "জলঢাকা",
+"alt": [
+"Jaldhaka"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 26.0312,
+"lon": 88.9936
+},
+{
+"name": "কিশোরগঞ্জ",
+"alt": [
+"Kishoreganj"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 25.898,
+"lon": 89.0331
+},
+{
+"name": "নীলফামারী সদর",
+"alt": [
+"Nilphamari Sadar"
+],
+"district": "নীলফামারী",
+"level": "upazila",
+"lat": 25.942,
+"lon": 88.8547
+},
+{
+"name": "সাদুল্লাপুর",
+"alt": [
+"Sadullapur"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.3949,
+"lon": 89.4257
+},
+{
+"name": "গাইবান্ধা সদর",
+"alt": [
+"Gaibandha Sadar"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.35,
+"lon": 89.5656
+},
+{
+"name": "পলাশবাড়ী",
+"alt": [
+"Palashbari"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.2651,
+"lon": 89.3918
+},
+{
+"name": "সাঘাটা",
+"alt": [
+"Saghata"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.1252,
+"lon": 89.5635
+},
+{
+"name": "গোবিন্দগঞ্জ",
+"alt": [
+"Gobindaganj"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.1577,
+"lon": 89.3697
+},
+{
+"name": "সুন্দরগঞ্জ",
+"alt": [
+"Sundarganj"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.5102,
+"lon": 89.5618
+},
+{
+"name": "ফুলছড়ি",
+"alt": [
+"Fulchhari"
+],
+"district": "গাইবান্ধা",
+"level": "upazila",
+"lat": 25.2538,
+"lon": 89.6533
+},
+{
+"name": "ঠাকুরগাঁও সদর",
+"alt": [
+"Thakurgaon Sadar"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 26.0717,
+"lon": 88.4638
+},
+{
+"name": "পীরগঞ্জ",
+"alt": [
+"Pirganj"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 25.8425,
+"lon": 88.3679
+},
+{
+"name": "রাণীশংকৈল",
+"alt": [
+"Ranishankail"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 25.9408,
+"lon": 88.2459
+},
+{
+"name": "হরিপুর",
+"alt": [
+"Haripur"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 25.8788,
+"lon": 88.1545
+},
+{
+"name": "বালিয়াডাঙ্গী",
+"alt": [
+"Baliadangi"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 26.1082,
+"lon": 88.2635
+},
+{
+"name": "রংপুর সদর",
+"alt": [
+"Rangpur Sadar"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.7512,
+"lon": 89.1506
+},
+{
+"name": "গংগাচড়া",
+"alt": [
+"Gangachara"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.8802,
+"lon": 89.201
+},
+{
+"name": "তারাগঞ্জ",
+"alt": [
+"Taraganj"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.7834,
+"lon": 89.0333
+},
+{
+"name": "বদরগঞ্জ",
+"alt": [
+"Badarganj"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.6678,
+"lon": 89.0549
+},
+{
+"name": "মিঠাপুকুর",
+"alt": [
+"Mithapukur"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.5721,
+"lon": 89.2609
+},
+{
+"name": "পীরগঞ্জ",
+"alt": [
+"Pirganj"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.4258,
+"lon": 89.2747
+},
+{
+"name": "কাউনিয়া",
+"alt": [
+"Kaunia"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.7664,
+"lon": 89.3937
+},
+{
+"name": "পীরগাছা",
+"alt": [
+"Pirgachha"
+],
+"district": "রংপুর",
+"level": "upazila",
+"lat": 25.665,
+"lon": 89.4223
+},
+{
+"name": "কুড়িগ্রাম সদর",
+"alt": [
+"Kurigram Sadar"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.8273,
+"lon": 89.6915
+},
+{
+"name": "নাগেশ্বরী",
+"alt": [
+"Nageshwari"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.9599,
+"lon": 89.7395
+},
+{
+"name": "ভুরুঙ্গামারী",
+"alt": [
+"Bhurungamari"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 26.1155,
+"lon": 89.6934
+},
+{
+"name": "ফুলবাড়ী",
+"alt": [
+"Phulbari"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.9477,
+"lon": 89.5717
+},
+{
+"name": "রাজারহাট",
+"alt": [
+"Rajarhat"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.7874,
+"lon": 89.5416
+},
+{
+"name": "উলিপুর",
+"alt": [
+"Ulipur"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.6897,
+"lon": 89.6687
+},
+{
+"name": "চিলমারী",
+"alt": [
+"Chilmari"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.5639,
+"lon": 89.7182
+},
+{
+"name": "রৌমারী",
+"alt": [
+"Roumari"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.5931,
+"lon": 89.8281
+},
+{
+"name": "চর রাজিবপুর",
+"alt": [
+"Rajibpur"
+],
+"district": "কুড়িগ্রাম",
+"level": "upazila",
+"lat": 25.4443,
+"lon": 89.7642
+},
+{
+"name": "শেরপুর সদর",
+"alt": [
+"Sherpur Sadar"
+],
+"district": "শেরপুর",
+"level": "upazila",
+"lat": 24.9908,
+"lon": 90.0216
+},
+{
+"name": "নালিতাবাড়ী",
+"alt": [
+"Nalitabari"
+],
+"district": "শেরপুর",
+"level": "upazila",
+"lat": 25.1173,
+"lon": 90.1844
+},
+{
+"name": "শ্রীবরদী",
+"alt": [
+"Sreebardi"
+],
+"district": "শেরপুর",
+"level": "upazila",
+"lat": 25.1648,
+"lon": 89.9571
+},
+{
+"name": "নকলা",
+"alt": [
+"Nakla"
+],
+"district": "শেরপুর",
+"level": "upazila",
+"lat": 24.958,
+"lon": 90.1848
+},
+{
+"name": "ঝিনাইগাতী",
+"alt": [
+"Jhenaigati"
+],
+"district": "শেরপুর",
+"level": "upazila",
+"lat": 25.1824,
+"lon": 90.0541
+},
+{
+"name": "ফুলবাড়ীয়া",
+"alt": [
+"Fulbaria"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.5868,
+"lon": 90.2562
+},
+{
+"name": "ত্রিশাল",
+"alt": [
+"Trishal"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.5637,
+"lon": 90.4104
+},
+{
+"name": "ভালুকা",
+"alt": [
+"Bhaluka"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.3816,
+"lon": 90.3539
+},
+{
+"name": "মুক্তাগাছা",
+"alt": [
+"Muktagachha"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.7443,
+"lon": 90.2055
+},
+{
+"name": "ময়মনসিংহ সদর",
+"alt": [
+"Mymensingh Sadar"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.8461,
+"lon": 90.2642
+},
+{
+"name": "ধোবাউড়া",
+"alt": [
+"Dhobaura"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 25.1012,
+"lon": 90.5256
+},
+{
+"name": "ফুলপুর",
+"alt": [
+"Fulpur"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.9529,
+"lon": 90.3529
+},
+{
+"name": "হালুয়াঘাট",
+"alt": [
+"Haluaghat"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 25.0841,
+"lon": 90.3521
+},
+{
+"name": "গৌরীপুর",
+"alt": [
+"Gouripur"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.7565,
+"lon": 90.5861
+},
+{
+"name": "গফরগাঁও",
+"alt": [
+"Gafargaon"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.3937,
+"lon": 90.5499
+},
+{
+"name": "ঈশ্বরগঞ্জ",
+"alt": [
+"Ishwarganj"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.6448,
+"lon": 90.5995
+},
+{
+"name": "নান্দাইল",
+"alt": [
+"Nandail"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.5495,
+"lon": 90.6768
+},
+{
+"name": "তারাকান্দা",
+"alt": [
+"Tarakanda"
+],
+"district": "ময়মনসিংহ",
+"level": "upazila",
+"lat": 24.8641,
+"lon": 90.4634
+},
+{
+"name": "জামালপুর সদর",
+"alt": [
+"Jamalpur Sadar"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 24.8428,
+"lon": 90.0152
+},
+{
+"name": "মেলান্দহ",
+"alt": [
+"Melandaha"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 24.956,
+"lon": 89.828
+},
+{
+"name": "ইসলামপুর",
+"alt": [
+"Islampur"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 25.0756,
+"lon": 89.7631
+},
+{
+"name": "দেওয়ানগঞ্জ",
+"alt": [
+"Dewanganj"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 25.268,
+"lon": 89.7663
+},
+{
+"name": "সরিষাবাড়ী",
+"alt": [
+"Sarishabari"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 24.7216,
+"lon": 89.8306
+},
+{
+"name": "মাদারগঞ্জ",
+"alt": [
+"Madarganj"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 24.8851,
+"lon": 89.7418
+},
+{
+"name": "বকশীগঞ্জ",
+"alt": [
+"Bakshiganj"
+],
+"district": "জামালপুর",
+"level": "upazila",
+"lat": 25.2144,
+"lon": 89.8522
+},
+{
+"name": "বারহাট্টা",
+"alt": [
+"Barhatta"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.9223,
+"lon": 90.8851
+},
+{
+"name": "দুর্গাপুর",
+"alt": [
+"Durgapur"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 25.0891,
+"lon": 90.6833
+},
+{
+"name": "কেন্দুয়া",
+"alt": [
+"Kendua"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.678,
+"lon": 90.8022
+},
+{
+"name": "আটপাড়া",
+"alt": [
+"Atpara"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.794,
+"lon": 90.8771
+},
+{
+"name": "মদন",
+"alt": [
+"Madan"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.6783,
+"lon": 90.967
+},
+{
+"name": "খালিয়াজুরী",
+"alt": [
+"Khaliajuri"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.705,
+"lon": 91.1218
+},
+{
+"name": "কলমাকান্দা",
+"alt": [
+"Kalmakanda"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 25.0776,
+"lon": 90.8576
+},
+{
+"name": "মোহনগঞ্জ",
+"alt": [
+"Mohanganj"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.8279,
+"lon": 91.0234
+},
+{
+"name": "পূর্বধলা",
+"alt": [
+"Purbadhala"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.934,
+"lon": 90.6029
+},
+{
+"name": "নেত্রকোণা সদর",
+"alt": [
+"Netrakona Sadar"
+],
+"district": "নেত্রকোণা",
+"level": "upazila",
+"lat": 24.8872,
+"lon": 90.7381
+},
+{
+"name": "ঈদগাঁও",
+"alt": [
+"Eidgaon"
+],
+"district": "কক্সবাজার",
+"level": "upazila",
+"lat": 21.5558,
+"lon": 92.0592
+},
+{
+"name": "মধ্যনগর",
+"alt": [
+"Madhyanagar"
+],
+"district": "সুনামগঞ্জ",
+"level": "upazila",
+"lat": 25.0902,
+"lon": 91.0133
+},
+{
+"name": "ডাসার",
+"alt": [
+"Dasar"
+],
+"district": "মাদারীপুর",
+"level": "upazila",
+"lat": 23.092,
+"lon": 90.1607
+},
+{
+"name": "শায়েস্তাগঞ্জ",
+"alt": [
+"Shayestaganj"
+],
+"district": "হবিগঞ্জ",
+"level": "upazila",
+"lat": 24.275,
+"lon": 91.4068
+},
+{
+"name": "রূহিয়া",
+"alt": [
+"Ruhia"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 26.1675,
+"lon": 88.3946
+},
+{
+"name": "ভূল্লী",
+"alt": [
+"Bhulli"
+],
+"district": "ঠাকুরগাঁও",
+"level": "upazila",
+"lat": 26.1385,
+"lon": 88.4872
+},
+{
+"name": "মিরপুর",
+"alt": [
+"Mirpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8069,
+"lon": 90.3687
+},
+{
+"name": "উত্তরা",
+"alt": [
+"Uttara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8759,
+"lon": 90.3795
+},
+{
+"name": "ধানমন্ডি",
+"alt": [
+"Dhanmondi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7461,
+"lon": 90.3742
+},
+{
+"name": "মোহাম্মদপুর",
+"alt": [
+"Mohammadpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7662,
+"lon": 90.3589
+},
+{
+"name": "গুলশান",
+"alt": [
+"Gulshan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7925,
+"lon": 90.4078
+},
+{
+"name": "বনানী",
+"alt": [
+"Banani"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7937,
+"lon": 90.4066
+},
+{
+"name": "বাড্ডা",
+"alt": [
+"Badda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7806,
+"lon": 90.4267
+},
+{
+"name": "রামপুরা",
+"alt": [
+"Rampura"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7612,
+"lon": 90.4208
+},
+{
+"name": "খিলগাঁও",
+"alt": [
+"Khilgaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7514,
+"lon": 90.4255
+},
+{
+"name": "মতিঝিল",
+"alt": [
+"Motijheel"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.733,
+"lon": 90.4172
+},
+{
+"name": "যাত্রাবাড়ী",
+"alt": [
+"Jatrabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7104,
+"lon": 90.4349
+},
+{
+"name": "পুরান ঢাকা",
+"alt": [
+"Old Dhaka"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7104,
+"lon": 90.4074
+},
+{
+"name": "লালবাগ",
+"alt": [
+"Lalbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7189,
+"lon": 90.3882
+},
+{
+"name": "তেজগাঁও",
+"alt": [
+"Tejgaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7639,
+"lon": 90.399
+},
+{
+"name": "ফার্মগেট",
+"alt": [
+"Farmgate"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.758,
+"lon": 90.39
+},
+{
+"name": "শ্যামলী",
+"alt": [
+"Shyamoli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7747,
+"lon": 90.3654
+},
+{
+"name": "মগবাজার",
+"alt": [
+"Moghbazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.749,
+"lon": 90.403
+},
+{
+"name": "বসুন্ধরা",
+"alt": [
+"Bashundhara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8193,
+"lon": 90.4526
+}
+]
