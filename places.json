@@ -5805,5 +5805,8154 @@
 "level": "area",
 "lat": 23.8193,
 "lon": 90.4526
+},
+{
+"name": "অনুরবাগ",
+"alt": [
+"Anurbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.862,
+"lon": 90.424,
+"osm": "N9331599959",
+"needs_dhaka": true
+},
+{
+"name": "অলি মিয়ার টেক",
+"alt": [
+"Oli Miar Tek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7895,
+"lon": 90.3705,
+"osm": "N11991447441",
+"needs_dhaka": true
+},
+{
+"name": "আইনুসবাগ",
+"alt": [
+"Ainusbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8578,
+"lon": 90.4241,
+"osm": "N6904691212",
+"needs_dhaka": true
+},
+{
+"name": "আগা নগর",
+"alt": [
+"Aga Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7025,
+"lon": 90.4003,
+"osm": "N9331577204",
+"needs_dhaka": true
+},
+{
+"name": "আগারগাঁও",
+"alt": [
+"Agargaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7816,
+"lon": 90.3762,
+"osm": "N8968735495"
+},
+{
+"name": "আঙ্গারজোড়া",
+"alt": [
+"Angarjora"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.761,
+"lon": 90.4483,
+"osm": "N9331599970",
+"needs_dhaka": true
+},
+{
+"name": "আজমপুর",
+"alt": [
+"Azampur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8665,
+"lon": 90.41,
+"osm": "N9034444571",
+"needs_dhaka": true
+},
+{
+"name": "আজিজ মহল্লা",
+"alt": [
+"Aziz Moholla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7678,
+"lon": 90.3615,
+"osm": "N9024430199",
+"needs_dhaka": true
+},
+{
+"name": "আজিমপুর",
+"alt": [
+"Azimpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7253,
+"lon": 90.3835,
+"osm": "N9031543667"
+},
+{
+"name": "আটিপাড়া",
+"alt": [
+"Atipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8799,
+"lon": 90.4202,
+"osm": "N6904846589",
+"needs_dhaka": true
+},
+{
+"name": "আদাবর",
+"alt": [
+"Adabar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7736,
+"lon": 90.3575,
+"osm": "N387552183"
+},
+{
+"name": "আনন্দবাজার",
+"alt": [
+"Anandabazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7239,
+"lon": 90.4039,
+"osm": "N11109360712",
+"needs_dhaka": true
+},
+{
+"name": "আনসারবাগ",
+"alt": [
+"Ansarbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7574,
+"lon": 90.4356,
+"osm": "N9331599942",
+"needs_dhaka": true
+},
+{
+"name": "আফতাবনগর",
+"alt": [
+"Aftabnagar",
+"জহুরুল ইসলাম সিটি"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7658,
+"lon": 90.4452,
+"osm": "N9169474120"
+},
+{
+"name": "আব্দুল রফিক হাউজিং",
+"alt": [
+"Abdul Rafiq Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7683,
+"lon": 90.3517,
+"osm": "N6642896630",
+"needs_dhaka": true
+},
+{
+"name": "আব্দুল্লাহপুর",
+"alt": [
+"Abdullahpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8807,
+"lon": 90.4018,
+"osm": "N9036157076",
+"needs_dhaka": true
+},
+{
+"name": "আমলিগোলা",
+"alt": [
+"Amligola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7198,
+"lon": 90.3826,
+"osm": "N9091270283",
+"needs_dhaka": true
+},
+{
+"name": "আমিনবাগ",
+"alt": [
+"Aminbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7188,
+"lon": 90.3694,
+"osm": "N14015556374",
+"needs_dhaka": true
+},
+{
+"name": "আমিনবাজার",
+"alt": [
+"Aminbazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7865,
+"lon": 90.3302,
+"osm": "N9037214386",
+"needs_dhaka": true
+},
+{
+"name": "আমুলিয়া",
+"alt": [
+"Amulia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7367,
+"lon": 90.4788,
+"osm": "N9103089236",
+"needs_dhaka": true
+},
+{
+"name": "আরজতপাড়া",
+"alt": [
+"Arjotpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7766,
+"lon": 90.3961,
+"osm": "N11050256162",
+"needs_dhaka": true
+},
+{
+"name": "আরমানিটোলা",
+"alt": [
+"Armanitola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.714,
+"lon": 90.4016,
+"osm": "N9031452196"
+},
+{
+"name": "আরামবাগ",
+"alt": [
+"Arambag",
+"Arambagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7302,
+"lon": 90.4199,
+"osm": "N6923865801",
+"needs_dhaka": true
+},
+{
+"name": "আলমগঞ্জ",
+"alt": [
+"Alamganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6974,
+"lon": 90.4215,
+"osm": "N9160354773",
+"needs_dhaka": true
+},
+{
+"name": "আলমবাগ",
+"alt": [
+"Alambagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6882,
+"lon": 90.437,
+"osm": "N14031638301",
+"needs_dhaka": true
+},
+{
+"name": "আলী নগর",
+"alt": [
+"Ali Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7149,
+"lon": 90.3697,
+"osm": "N9105500260",
+"needs_dhaka": true
+},
+{
+"name": "আলীবহর",
+"alt": [
+"Alibohar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.687,
+"lon": 90.4335,
+"osm": "N11111043625",
+"needs_dhaka": true
+},
+{
+"name": "আলু বাজার",
+"alt": [
+"Alu Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.72,
+"lon": 90.4084,
+"osm": "N9087441016",
+"needs_dhaka": true
+},
+{
+"name": "আলুব্দি",
+"alt": [
+"Alubdi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8352,
+"lon": 90.3537,
+"osm": "N9113080725",
+"needs_dhaka": true
+},
+{
+"name": "আশকোনা",
+"alt": [
+"Ashkona"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8517,
+"lon": 90.4189,
+"osm": "N6904660707",
+"needs_dhaka": true
+},
+{
+"name": "আশরাফাবাদ",
+"alt": [
+"Ashrafabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7095,
+"lon": 90.3734,
+"osm": "N9097753259",
+"needs_dhaka": true
+},
+{
+"name": "আশিয়ান সিটি",
+"alt": [
+"Ashiyan City"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8478,
+"lon": 90.4279,
+"osm": "N6904706467",
+"needs_dhaka": true
+},
+{
+"name": "আশুলিয়া",
+"alt": [
+"Ashulia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.897,
+"lon": 90.329,
+"osm": "N141466268",
+"needs_dhaka": true
+},
+{
+"name": "আহমদবাগ",
+"alt": [
+"Ahmadbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7356,
+"lon": 90.4322,
+"osm": "N9331599944",
+"needs_dhaka": true
+},
+{
+"name": "আহমেদ নগর",
+"alt": [
+"Ahmed Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7936,
+"lon": 90.3601,
+"osm": "N6538843560",
+"needs_dhaka": true
+},
+{
+"name": "আহালিয়া",
+"alt": [
+"Ahalia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8628,
+"lon": 90.3844,
+"osm": "N9331599935",
+"needs_dhaka": true
+},
+{
+"name": "ইকুরিয়া",
+"alt": [
+"Ekuria"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6831,
+"lon": 90.4196,
+"osm": "N9057685711",
+"needs_dhaka": true
+},
+{
+"name": "ইব্রাহিমপুর",
+"alt": [
+"Ibrahimpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7954,
+"lon": 90.3843,
+"osm": "N8989423001",
+"needs_dhaka": true
+},
+{
+"name": "ইসলামপুর",
+"alt": [
+"Islampur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7103,
+"lon": 90.4068,
+"osm": "N394216065",
+"needs_dhaka": true
+},
+{
+"name": "ইসলামবাগ",
+"alt": [
+"Islambag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7137,
+"lon": 90.3893,
+"osm": "N9085812857",
+"needs_dhaka": true
+},
+{
+"name": "ইস্কাটন গার্ডেন",
+"alt": [
+"Eskaton Garden"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7453,
+"lon": 90.3996,
+"osm": "N9064090943"
+},
+{
+"name": "ইস্টার্ন হাউজিং",
+"alt": [
+"Eastern Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8306,
+"lon": 90.3508,
+"osm": "N9113080724",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর ইব্রাহিমপুর",
+"alt": [
+"North Ibrahimpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7974,
+"lon": 90.3832,
+"osm": "N14029015748",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর কাফরুল",
+"alt": [
+"North Kafrul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7913,
+"lon": 90.3843,
+"osm": "N6752955725"
+},
+{
+"name": "উত্তর খান",
+"alt": [
+"Uttar Khan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8732,
+"lon": 90.4349,
+"osm": "N6905005795"
+},
+{
+"name": "উত্তর গোড়ান",
+"alt": [
+"North Goran"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7509,
+"lon": 90.4321,
+"osm": "N9102588352",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর পীরেরবাগ",
+"alt": [
+"North Pirerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7919,
+"lon": 90.3654,
+"osm": "N8948933298",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর বাড্ডা",
+"alt": [
+"North Badda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7854,
+"lon": 90.4279,
+"osm": "N9039701572"
+},
+{
+"name": "উত্তর বাসাবো",
+"alt": [
+"North Bashabo"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7432,
+"lon": 90.4295,
+"osm": "N9102588543"
+},
+{
+"name": "উত্তর বিশিল",
+"alt": [
+"North Bishil"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7998,
+"lon": 90.3462,
+"osm": "N9227034610",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর মাদারটেক",
+"alt": [
+"North Madartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7465,
+"lon": 90.4391,
+"osm": "N6500321342",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর মানিকনগর",
+"alt": [
+"North Maniknagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7254,
+"lon": 90.4333,
+"osm": "N11195296720",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর মান্ডা",
+"alt": [
+"North Manda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7313,
+"lon": 90.4393,
+"osm": "N13989953179",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর মুগদা",
+"alt": [
+"North Mugda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7324,
+"lon": 90.4325,
+"osm": "N9102643739",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর যাত্রাবাড়ী",
+"alt": [
+"North Jatrabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7123,
+"lon": 90.4344,
+"osm": "N9093413433",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর শাহজাহানপুর",
+"alt": [
+"North Shahjahanpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7447,
+"lon": 90.4232,
+"osm": "N9088748626",
+"needs_dhaka": true
+},
+{
+"name": "উত্তর শ্যামলী",
+"alt": [
+"North Shyamoli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7784,
+"lon": 90.3654,
+"osm": "N6538882719"
+},
+{
+"name": "উলুদহ",
+"alt": [
+"Uludaha"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.857,
+"lon": 90.3743,
+"osm": "N9331599936",
+"needs_dhaka": true
+},
+{
+"name": "ঋষিপাড়া",
+"alt": [
+"Rishipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7117,
+"lon": 90.4214,
+"osm": "N9331599946",
+"needs_dhaka": true
+},
+{
+"name": "একতা হাউজিং",
+"alt": [
+"Ekota Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7662,
+"lon": 90.3444,
+"osm": "N14004600199",
+"needs_dhaka": true
+},
+{
+"name": "এনায়েতগঞ্জ",
+"alt": [
+"Enayetganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7256,
+"lon": 90.3769,
+"osm": "N9331599928",
+"needs_dhaka": true
+},
+{
+"name": "এলাহিবাগ",
+"alt": [
+"Elahibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7456,
+"lon": 90.4403,
+"osm": "N6772711306",
+"needs_dhaka": true
+},
+{
+"name": "এলেনবাড়ী",
+"alt": [
+"Elenbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7656,
+"lon": 90.3908,
+"osm": "N9031188307",
+"needs_dhaka": true
+},
+{
+"name": "ওয়ারী",
+"alt": [
+"Wari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7187,
+"lon": 90.4154,
+"osm": "N9031452195"
+},
+{
+"name": "ওয়াশপুর",
+"alt": [
+"Washpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7439,
+"lon": 90.3476,
+"osm": "N14004650387",
+"needs_dhaka": true
+},
+{
+"name": "কচুক্ষেত",
+"alt": [
+"Kochukhet"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.796,
+"lon": 90.3891,
+"osm": "N9032323757"
+},
+{
+"name": "কড়াইল",
+"alt": [
+"Korail"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7863,
+"lon": 90.4091,
+"osm": "N9044680596"
+},
+{
+"name": "কদমতলা",
+"alt": [
+"Kodomtola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7365,
+"lon": 90.4352,
+"osm": "N9102588541",
+"needs_dhaka": true
+},
+{
+"name": "কদমতলী",
+"alt": [
+"Kadamtali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6852,
+"lon": 90.449,
+"osm": "N9383689420",
+"needs_dhaka": true
+},
+{
+"name": "কবিরাজবাগ",
+"alt": [
+"Kabirajbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7032,
+"lon": 90.4398,
+"osm": "N9422604628",
+"needs_dhaka": true
+},
+{
+"name": "কমফোর্ট হাউজিং",
+"alt": [
+"Comfort Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7741,
+"lon": 90.3489,
+"osm": "N14029063935",
+"needs_dhaka": true
+},
+{
+"name": "কমলাপুর",
+"alt": [
+"Kamalapur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7304,
+"lon": 90.4248,
+"osm": "N6924452088"
+},
+{
+"name": "করাতিটোলা",
+"alt": [
+"Karatitola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7127,
+"lon": 90.4255,
+"osm": "N9167682203",
+"needs_dhaka": true
+},
+{
+"name": "করিমবাগ",
+"alt": [
+"Karimbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7108,
+"lon": 90.3834,
+"osm": "N9331599921",
+"needs_dhaka": true
+},
+{
+"name": "কলওয়ালা পাড়া",
+"alt": [
+"Kolwala Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7983,
+"lon": 90.3544,
+"osm": "N8973762525",
+"needs_dhaka": true
+},
+{
+"name": "কলতাবাজার",
+"alt": [
+"Koltabazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7119,
+"lon": 90.4134,
+"osm": "N9093739856",
+"needs_dhaka": true
+},
+{
+"name": "কলাবাগান",
+"alt": [
+"Kolabagan",
+"Kalabagan Area",
+"Kalabagan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7489,
+"lon": 90.3821,
+"osm": "N9024389540"
+},
+{
+"name": "কল্যাণপুর",
+"alt": [
+"Kallyanpur",
+"Kalyanpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7807,
+"lon": 90.3613,
+"osm": "N3808575870"
+},
+{
+"name": "কসাইটুলী",
+"alt": [
+"Koshaituli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7164,
+"lon": 90.4038,
+"osm": "N9085911452",
+"needs_dhaka": true
+},
+{
+"name": "কসাইবাড়ী",
+"alt": [
+"Koshaibari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.858,
+"lon": 90.4069,
+"osm": "N12908935536",
+"needs_dhaka": true
+},
+{
+"name": "কাঁচকুড়া",
+"alt": [
+"Kanchkura"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8628,
+"lon": 90.4564,
+"osm": "N6904982119",
+"needs_dhaka": true
+},
+{
+"name": "কাঁটাবন",
+"alt": [
+"Katabon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7376,
+"lon": 90.3889,
+"osm": "N7880933181",
+"needs_dhaka": true
+},
+{
+"name": "কাঁঠালদিয়া",
+"alt": [
+"Kathaldia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8068,
+"lon": 90.4566,
+"osm": "N6355813569",
+"needs_dhaka": true
+},
+{
+"name": "কাওরান বাজার",
+"alt": [
+"Kawran Bazar",
+"কারওয়ান বাজার",
+"Karwan Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7517,
+"lon": 90.3938,
+"osm": "N9064097554"
+},
+{
+"name": "কাওলা",
+"alt": [
+"Kawlar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8461,
+"lon": 90.4223,
+"osm": "N12908936181"
+},
+{
+"name": "কাকরাইল",
+"alt": [
+"Kakrail"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7385,
+"lon": 90.4071,
+"osm": "N9064090941"
+},
+{
+"name": "কাগজিটোলা",
+"alt": [
+"Kagojitola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7041,
+"lon": 90.417,
+"osm": "N9093896373",
+"needs_dhaka": true
+},
+{
+"name": "কাজলা",
+"alt": [
+"Kajla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7112,
+"lon": 90.4435,
+"osm": "N9093413434",
+"needs_dhaka": true
+},
+{
+"name": "কাজিবাড়ি",
+"alt": [
+"Kazibari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8628,
+"lon": 90.4191,
+"osm": "N9331599958",
+"needs_dhaka": true
+},
+{
+"name": "কাজিরবাগ",
+"alt": [
+"Kazirbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7201,
+"lon": 90.4302,
+"osm": "N11195210730",
+"needs_dhaka": true
+},
+{
+"name": "কাজীপাড়া",
+"alt": [
+"Kazipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7992,
+"lon": 90.3726,
+"osm": "N8968772336"
+},
+{
+"name": "কাজীরগাঁও",
+"alt": [
+"Kazirgaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7107,
+"lon": 90.4506,
+"osm": "N9422544252",
+"needs_dhaka": true
+},
+{
+"name": "কাটাসুর",
+"alt": [
+"Katasur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7556,
+"lon": 90.3605,
+"osm": "N9079656744",
+"needs_dhaka": true
+},
+{
+"name": "কাঠালবাগান",
+"alt": [
+"Kathalbagan",
+"কাঁঠালবাগান"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7478,
+"lon": 90.389,
+"osm": "N9024389542"
+},
+{
+"name": "কাঠুরিয়া",
+"alt": [
+"Kathuria"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7047,
+"lon": 90.4006,
+"osm": "N9331577215",
+"needs_dhaka": true
+},
+{
+"name": "কাদেরাবাদ হাউজিং",
+"alt": [
+"Kaderabad Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7536,
+"lon": 90.3598,
+"osm": "N9676683355",
+"needs_dhaka": true
+},
+{
+"name": "কাপ্তান বাজার",
+"alt": [
+"Kaptan Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7223,
+"lon": 90.4131,
+"osm": "N9087451770",
+"needs_dhaka": true
+},
+{
+"name": "কাফরুল",
+"alt": [
+"Kafrul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7892,
+"lon": 90.3856,
+"osm": "N9031306963"
+},
+{
+"name": "কামরাঙ্গীরচর",
+"alt": [
+"Kamrangirchor",
+"Kamrangirchar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7161,
+"lon": 90.3686,
+"osm": "N6348457685"
+},
+{
+"name": "কামারপাড়া",
+"alt": [
+"Kamarpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8906,
+"lon": 90.3839,
+"osm": "N9331599948",
+"needs_dhaka": true
+},
+{
+"name": "কামালবাগ",
+"alt": [
+"Kamalbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7121,
+"lon": 90.3911,
+"osm": "N9331599925",
+"needs_dhaka": true
+},
+{
+"name": "কায়েতটুলি",
+"alt": [
+"Kayettuli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7203,
+"lon": 90.4007,
+"osm": "N9161758600",
+"needs_dhaka": true
+},
+{
+"name": "কালশী",
+"alt": [
+"Kalshi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8218,
+"lon": 90.3774,
+"osm": "N9037252044"
+},
+{
+"name": "কালাচাঁদপুর",
+"alt": [
+"Kalachandpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.809,
+"lon": 90.4166,
+"osm": "N9169610777"
+},
+{
+"name": "কালিগঞ্জ",
+"alt": [
+"Kaliganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7006,
+"lon": 90.4059,
+"osm": "N9331599918",
+"needs_dhaka": true
+},
+{
+"name": "কালুনগর",
+"alt": [
+"Kalunagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7261,
+"lon": 90.3602,
+"osm": "N9331599924",
+"needs_dhaka": true
+},
+{
+"name": "কাশ্মীরিতলা",
+"alt": [
+"Kashmiritola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7233,
+"lon": 90.3814,
+"osm": "N9091309946",
+"needs_dhaka": true
+},
+{
+"name": "কুড়িল",
+"alt": [
+"Kuril"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8181,
+"lon": 90.4221,
+"osm": "N9033906917"
+},
+{
+"name": "কুতুবখালী",
+"alt": [
+"Kutubkhali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7069,
+"lon": 90.4405,
+"osm": "N9206652981",
+"needs_dhaka": true
+},
+{
+"name": "কুনীপাড়া",
+"alt": [
+"Kunipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7628,
+"lon": 90.4081,
+"osm": "N10316956589",
+"needs_dhaka": true
+},
+{
+"name": "কুমিল্লাপাড়া",
+"alt": [
+"Comillapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7116,
+"lon": 90.3791,
+"osm": "N9097904719",
+"needs_dhaka": true
+},
+{
+"name": "কুরাতলি",
+"alt": [
+"Kuratoli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8238,
+"lon": 90.4237,
+"osm": "N9331599957",
+"needs_dhaka": true
+},
+{
+"name": "কুর্মিটোলা",
+"alt": [
+"Kurmitola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8252,
+"lon": 90.4058,
+"osm": "N6904636076"
+},
+{
+"name": "কুলুটোলা",
+"alt": [
+"Kulutola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7065,
+"lon": 90.4188,
+"osm": "N396707096",
+"needs_dhaka": true
+},
+{
+"name": "কুসুমবাগ",
+"alt": [
+"Kushumbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7367,
+"lon": 90.4451,
+"osm": "N13055833631",
+"needs_dhaka": true
+},
+{
+"name": "কোটবাড়ী",
+"alt": [
+"Kotbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7847,
+"lon": 90.3393,
+"osm": "N9037174044",
+"needs_dhaka": true
+},
+{
+"name": "কোটবাড়ী বাজার",
+"alt": [
+"Kotbari Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.881,
+"lon": 90.4072,
+"osm": "N6904846587",
+"needs_dhaka": true
+},
+{
+"name": "কোনাপাড়া",
+"alt": [
+"Konapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7158,
+"lon": 90.4673,
+"osm": "N9103046907",
+"needs_dhaka": true
+},
+{
+"name": "ক্যাব কলোনি",
+"alt": [
+"CAAB Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8453,
+"lon": 90.4167,
+"osm": "N6904597258",
+"needs_dhaka": true
+},
+{
+"name": "খলিফা ঘাট",
+"alt": [
+"Khalifa Ghat"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7186,
+"lon": 90.3729,
+"osm": "N9587212532",
+"needs_dhaka": true
+},
+{
+"name": "খাজে দেওয়ান",
+"alt": [
+"Khaze Dewan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.72,
+"lon": 90.3917,
+"osm": "N9167657503",
+"needs_dhaka": true
+},
+{
+"name": "খানটেক",
+"alt": [
+"Khantek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8655,
+"lon": 90.381,
+"osm": "N13988656978",
+"needs_dhaka": true
+},
+{
+"name": "খানপাড়া",
+"alt": [
+"Khanpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8342,
+"lon": 90.4219,
+"osm": "N13990652717",
+"needs_dhaka": true
+},
+{
+"name": "খিলক্ষেত",
+"alt": [
+"Khilkhet"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8317,
+"lon": 90.4248,
+"osm": "N6356798177"
+},
+{
+"name": "খিলবাড়িরটেক",
+"alt": [
+"Khilbarirtek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7932,
+"lon": 90.4291,
+"osm": "N9040563497",
+"needs_dhaka": true
+},
+{
+"name": "খৃষ্টান পাড়া",
+"alt": [
+"Christian Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8044,
+"lon": 90.3675,
+"osm": "N13306949201",
+"needs_dhaka": true
+},
+{
+"name": "খেজুরবাগ",
+"alt": [
+"Khejurbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6958,
+"lon": 90.4097,
+"osm": "N9331577212",
+"needs_dhaka": true
+},
+{
+"name": "গজমহল",
+"alt": [
+"Gazmahal"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7344,
+"lon": 90.3644,
+"osm": "N3313941306",
+"needs_dhaka": true
+},
+{
+"name": "গাওয়াইর",
+"alt": [
+"Gawair"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8591,
+"lon": 90.4169,
+"osm": "N9034444570",
+"needs_dhaka": true
+},
+{
+"name": "গাবতলী",
+"alt": [
+"Gabtali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7828,
+"lon": 90.3437,
+"osm": "N379839732",
+"needs_dhaka": true
+},
+{
+"name": "গিরিধারা",
+"alt": [
+"Giridhara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6907,
+"lon": 90.4753,
+"osm": "N9088920879",
+"needs_dhaka": true
+},
+{
+"name": "গুপিপাড়া",
+"alt": [
+"Gupipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7864,
+"lon": 90.4243,
+"osm": "N11050265853",
+"needs_dhaka": true
+},
+{
+"name": "গুলগুলা",
+"alt": [
+"Gulgula"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8602,
+"lon": 90.4604,
+"osm": "N6905005796",
+"needs_dhaka": true
+},
+{
+"name": "গুলবাগ",
+"alt": [
+"Gulbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7477,
+"lon": 90.4177,
+"osm": "N9088714392",
+"needs_dhaka": true
+},
+{
+"name": "গুলশান ১",
+"alt": [
+"Gulshan 1"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7806,
+"lon": 90.4169,
+"osm": "N1575361828"
+},
+{
+"name": "গুলশান ২",
+"alt": [
+"Gulshan 2"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7947,
+"lon": 90.4137,
+"osm": "N9028775878"
+},
+{
+"name": "গুলিস্তান",
+"alt": [
+"Gulistan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7249,
+"lon": 90.4121,
+"osm": "N6786775142"
+},
+{
+"name": "গেন্ডারিয়া",
+"alt": [
+"Gendaria"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7029,
+"lon": 90.4241,
+"osm": "N9044627628"
+},
+{
+"name": "গৈদারটেক",
+"alt": [
+"Goidartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7784,
+"lon": 90.3473,
+"osm": "N9105159116",
+"needs_dhaka": true
+},
+{
+"name": "গোড়ান",
+"alt": [
+"Goran"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7479,
+"lon": 90.4336,
+"osm": "N9031486863"
+},
+{
+"name": "গোড়ান চটবাড়ী",
+"alt": [
+"Goran Chatbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.821,
+"lon": 90.3424,
+"osm": "N5660209443",
+"needs_dhaka": true
+},
+{
+"name": "গোপীবাগ",
+"alt": [
+"Gopibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7218,
+"lon": 90.4251,
+"osm": "N4422610156"
+},
+{
+"name": "গোয়ালটেক",
+"alt": [
+"Goaltek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8776,
+"lon": 90.4069,
+"osm": "N391701399",
+"needs_dhaka": true
+},
+{
+"name": "গোলাপবাগ",
+"alt": [
+"Golapbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7186,
+"lon": 90.429,
+"osm": "N9084115678",
+"needs_dhaka": true
+},
+{
+"name": "গোলারটেক",
+"alt": [
+"Golartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7929,
+"lon": 90.3416,
+"osm": "N9037174043",
+"needs_dhaka": true
+},
+{
+"name": "গ্রীন ভিউ হাউজিং",
+"alt": [
+"Green View Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7552,
+"lon": 90.3576,
+"osm": "N14004776558",
+"needs_dhaka": true
+},
+{
+"name": "গ্রীন মডেল টাউন",
+"alt": [
+"Green Model Town"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.728,
+"lon": 90.4513,
+"osm": "N3396191063"
+},
+{
+"name": "চকবাজার",
+"alt": [
+"Chawkbazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7153,
+"lon": 90.3954,
+"osm": "N9035013164"
+},
+{
+"name": "চনপাড়া",
+"alt": [
+"Chanpara"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7337,
+"lon": 90.4978,
+"osm": "N7404478020",
+"needs_dhaka": true
+},
+{
+"name": "চনপাড়া পুনর্বাসন",
+"alt": [
+"Chanpara Punorbasan"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7322,
+"lon": 90.5033,
+"osm": "N13989747989",
+"needs_dhaka": true
+},
+{
+"name": "চন্ডালভোগ",
+"alt": [
+"Chandalbhog"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8725,
+"lon": 90.3741,
+"osm": "N9331599947",
+"needs_dhaka": true
+},
+{
+"name": "চন্দ্রিমা মডেল টাউন",
+"alt": [
+"Chandrima Model Town"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7572,
+"lon": 90.3408,
+"osm": "N9582859133"
+},
+{
+"name": "চর ওয়াশপুর",
+"alt": [
+"Char Washpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7402,
+"lon": 90.3447,
+"osm": "N9065338881",
+"needs_dhaka": true
+},
+{
+"name": "চরকঘাটা",
+"alt": [
+"Chorokghata"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7406,
+"lon": 90.3619,
+"osm": "N14004634504",
+"needs_dhaka": true
+},
+{
+"name": "চরকালিগঞ্জ",
+"alt": [
+"Charkaliganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7,
+"lon": 90.4102,
+"osm": "N9331599917",
+"needs_dhaka": true
+},
+{
+"name": "চাঁদ উদ্যান",
+"alt": [
+"Chand Uddan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7552,
+"lon": 90.3533,
+"osm": "N9331577210",
+"needs_dhaka": true
+},
+{
+"name": "চানখারপুল",
+"alt": [
+"Chankharpul",
+"চাঁনখারপুল"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7231,
+"lon": 90.3999,
+"osm": "N9076503767"
+},
+{
+"name": "চানমিয়া হাউজিং",
+"alt": [
+"Chanmia Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7599,
+"lon": 90.3581,
+"osm": "N13990591896",
+"needs_dhaka": true
+},
+{
+"name": "চামুরখান",
+"alt": [
+"Chamurkhan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8722,
+"lon": 90.4503,
+"osm": "N14040725622",
+"needs_dhaka": true
+},
+{
+"name": "চামেলিবাগ",
+"alt": [
+"Chamelibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7418,
+"lon": 90.4134,
+"osm": "N9121826541",
+"needs_dhaka": true
+},
+{
+"name": "চালাবন",
+"alt": [
+"Chalabon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8701,
+"lon": 90.415,
+"osm": "N9331599954",
+"needs_dhaka": true
+},
+{
+"name": "চিনাদিপাড়া",
+"alt": [
+"Chinadipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7975,
+"lon": 90.4786,
+"osm": "N13990848428",
+"needs_dhaka": true
+},
+{
+"name": "চুড়িহাট্টা",
+"alt": [
+"Churihatta"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7173,
+"lon": 90.3944,
+"osm": "N9077110904",
+"needs_dhaka": true
+},
+{
+"name": "চৌধুরী বাজার",
+"alt": [
+"Chowdhury Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7216,
+"lon": 90.3815,
+"osm": "N9091309947",
+"needs_dhaka": true
+},
+{
+"name": "চৌধুরীপাড়া",
+"alt": [
+"Chowdhurypara",
+"Chowdhuripara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7545,
+"lon": 90.4158,
+"osm": "N9172080182",
+"needs_dhaka": true
+},
+{
+"name": "ছনটেক",
+"alt": [
+"Chhantek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7058,
+"lon": 90.4464,
+"osm": "N9383680784",
+"needs_dhaka": true
+},
+{
+"name": "ছায়াবিথি",
+"alt": [
+"Chhayabithi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.742,
+"lon": 90.4348,
+"osm": "N11166092115",
+"needs_dhaka": true
+},
+{
+"name": "ছোট দিয়াবাড়ী",
+"alt": [
+"Chhoto Diabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7972,
+"lon": 90.3413,
+"osm": "N9037174039",
+"needs_dhaka": true
+},
+{
+"name": "জনতা হাউজিং",
+"alt": [
+"Janata Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7995,
+"lon": 90.358,
+"osm": "N6538880412",
+"needs_dhaka": true
+},
+{
+"name": "জনতাবাগ",
+"alt": [
+"Janatabag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6986,
+"lon": 90.4549,
+"osm": "N9382042748",
+"needs_dhaka": true
+},
+{
+"name": "জলসিঁড়ি আবাসন",
+"alt": [
+"Jolshiri Abashon"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.8072,
+"lon": 90.5049,
+"osm": "W1558544888",
+"needs_dhaka": true
+},
+{
+"name": "জহুরী মহল্লা",
+"alt": [
+"Johuri Moholla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.772,
+"lon": 90.3626,
+"osm": "N9024430197",
+"needs_dhaka": true
+},
+{
+"name": "জাপান গার্ডেন সিটি",
+"alt": [
+"Japan Garden City"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7647,
+"lon": 90.3578,
+"osm": "N9597015220"
+},
+{
+"name": "জাফরাবাদ",
+"alt": [
+"Zafarabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7492,
+"lon": 90.362,
+"osm": "N9331599932",
+"needs_dhaka": true
+},
+{
+"name": "জাহানাবাদ",
+"alt": [
+"Jahanabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7915,
+"lon": 90.3406,
+"osm": "N13987905514",
+"needs_dhaka": true
+},
+{
+"name": "জিগাতলা",
+"alt": [
+"Jigatola",
+"ঝিগাতলা",
+"Jhigatola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7403,
+"lon": 90.372,
+"osm": "N9044670146"
+},
+{
+"name": "জিঞ্জিরা",
+"alt": [
+"Zinzira"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7064,
+"lon": 90.396,
+"osm": "N9057685710",
+"needs_dhaka": true
+},
+{
+"name": "জিন্দাবাহার",
+"alt": [
+"Zindabahar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.713,
+"lon": 90.4056,
+"osm": "N9084115689",
+"needs_dhaka": true
+},
+{
+"name": "জিয়া কলোনি",
+"alt": [
+"Zia Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8186,
+"lon": 90.4069,
+"osm": "N9119065717",
+"needs_dhaka": true
+},
+{
+"name": "জুরাইন",
+"alt": [
+"Jurain"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6962,
+"lon": 90.4343,
+"osm": "N9056157965"
+},
+{
+"name": "জেনেভা ক্যাম্প",
+"alt": [
+"Geneva Camp"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7684,
+"lon": 90.3655,
+"osm": "N13990609728"
+},
+{
+"name": "জোয়ার সাহারা",
+"alt": [
+"Joar Sahara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8152,
+"lon": 90.4177,
+"osm": "N9039591054"
+},
+{
+"name": "ঝাউ চর",
+"alt": [
+"Jhau Char"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7325,
+"lon": 90.3599,
+"osm": "N3313863536",
+"needs_dhaka": true
+},
+{
+"name": "ঝাউবাড়ি",
+"alt": [
+"Jhaubari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6996,
+"lon": 90.4006,
+"osm": "N9331577214",
+"needs_dhaka": true
+},
+{
+"name": "ঝিলমিল আবাসিক",
+"alt": [
+"Jhilmil Residential"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6782,
+"lon": 90.3992,
+"osm": "N9073045494",
+"needs_dhaka": true
+},
+{
+"name": "টানপাড়া",
+"alt": [
+"Tanpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8272,
+"lon": 90.4144,
+"osm": "N9331599956",
+"needs_dhaka": true
+},
+{
+"name": "টিএন্ডটি কলোনী",
+"alt": [
+"T&T Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7531,
+"lon": 90.4117,
+"osm": "N3093677117",
+"needs_dhaka": true
+},
+{
+"name": "টিকাটুলি",
+"alt": [
+"Tikatuli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.719,
+"lon": 90.424,
+"osm": "N9044656200"
+},
+{
+"name": "টিক্কাপাড়া",
+"alt": [
+"Tikkapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.77,
+"lon": 90.3598,
+"osm": "N13990609727",
+"needs_dhaka": true
+},
+{
+"name": "টিটিপাড়া",
+"alt": [
+"Titipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7247,
+"lon": 90.4278,
+"osm": "N6517497240",
+"needs_dhaka": true
+},
+{
+"name": "টিলাবাড়ী",
+"alt": [
+"Tilabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.685,
+"lon": 90.4133,
+"osm": "N14039277506",
+"needs_dhaka": true
+},
+{
+"name": "টেকেরহাটি",
+"alt": [
+"Tekerhati"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7173,
+"lon": 90.3674,
+"osm": "N14015556373",
+"needs_dhaka": true
+},
+{
+"name": "টোলারবাগ",
+"alt": [
+"Tolarbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7891,
+"lon": 90.3521,
+"osm": "N9029141717"
+},
+{
+"name": "ঠাটারী বাজার",
+"alt": [
+"Thatari Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7208,
+"lon": 90.4132,
+"osm": "N9087543553",
+"needs_dhaka": true
+},
+{
+"name": "ডগাইর",
+"alt": [
+"Dogair"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7076,
+"lon": 90.4809,
+"osm": "N9422604603",
+"needs_dhaka": true
+},
+{
+"name": "ডুমনী",
+"alt": [
+"Dumni"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8313,
+"lon": 90.4719,
+"osm": "N9722223856",
+"needs_dhaka": true
+},
+{
+"name": "ডুরি আঙ্গুল লেন",
+"alt": [
+"Duri Angul Lane"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7228,
+"lon": 90.3794,
+"osm": "W330504319",
+"needs_dhaka": true
+},
+{
+"name": "ডেমরা",
+"alt": [
+"Demra"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7285,
+"lon": 90.4974,
+"osm": "N8483986158"
+},
+{
+"name": "ঢাকা উদ্যান",
+"alt": [
+"Dhaka Uddyan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7633,
+"lon": 90.3439,
+"osm": "N9079656745"
+},
+{
+"name": "ঢাকা সেনানিবাস",
+"alt": [
+"Dhaka Cantonment"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8048,
+"lon": 90.3987,
+"osm": "N9052262819"
+},
+{
+"name": "ঢাকা হাউজিং",
+"alt": [
+"Dhaka Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7764,
+"lon": 90.3596,
+"osm": "N13990548229",
+"needs_dhaka": true
+},
+{
+"name": "তল্লাবাগ",
+"alt": [
+"Tallabag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7408,
+"lon": 90.3678,
+"osm": "N9331599931",
+"needs_dhaka": true
+},
+{
+"name": "তাঁতি বাজার",
+"alt": [
+"Tanti bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7121,
+"lon": 90.4079,
+"osm": "N393921256",
+"needs_dhaka": true
+},
+{
+"name": "তাফালিয়া",
+"alt": [
+"Tafalia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8515,
+"lon": 90.3776,
+"osm": "N9331599938",
+"needs_dhaka": true
+},
+{
+"name": "তিলপাপাড়া",
+"alt": [
+"Tilpapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7474,
+"lon": 90.4286,
+"osm": "N9024389535",
+"needs_dhaka": true
+},
+{
+"name": "তুরাগ হাউজিং",
+"alt": [
+"Turag Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7661,
+"lon": 90.3429,
+"osm": "N14004600188",
+"needs_dhaka": true
+},
+{
+"name": "তুষারধারা",
+"alt": [
+"Tushardhara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6903,
+"lon": 90.4704,
+"osm": "N9088834521",
+"needs_dhaka": true
+},
+{
+"name": "তেজকুনিপাড়া",
+"alt": [
+"Tejkunipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7618,
+"lon": 90.3924,
+"osm": "N9072733838"
+},
+{
+"name": "তেজগাঁও শিল্প এলাকা",
+"alt": [
+"Tejgaon Industrial Area"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7649,
+"lon": 90.4058,
+"osm": "N10105868844"
+},
+{
+"name": "তেজতুরী বাজার",
+"alt": [
+"Tejturi Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7571,
+"lon": 90.3925,
+"osm": "N9105114610"
+},
+{
+"name": "ত্রিমোহনী",
+"alt": [
+"Trimohani"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7558,
+"lon": 90.4555,
+"osm": "N9331599971",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ আজমপুর",
+"alt": [
+"South Azampur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8626,
+"lon": 90.4091,
+"osm": "N391700671",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ ইব্রাহিমপুর",
+"alt": [
+"South Ibrahimpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7936,
+"lon": 90.385,
+"osm": "N14029007949",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ কমলাপুর",
+"alt": [
+"South Kamalapur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7265,
+"lon": 90.4246,
+"osm": "N9327076279"
+},
+{
+"name": "দক্ষিণ কাজলা",
+"alt": [
+"South Kajla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7077,
+"lon": 90.4439,
+"osm": "N13786706820",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ কাফরুল",
+"alt": [
+"South Kafrul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7861,
+"lon": 90.3846,
+"osm": "N6752954208"
+},
+{
+"name": "দক্ষিণ কুতুবখালী",
+"alt": [
+"South Kutubkhali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7059,
+"lon": 90.44,
+"osm": "N13997357176",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ খান",
+"alt": [
+"Dokkhin Khan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8599,
+"lon": 90.4228,
+"osm": "N4954685546"
+},
+{
+"name": "দক্ষিণ গোড়ান",
+"alt": [
+"South Goran"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7436,
+"lon": 90.435,
+"osm": "N9102588353",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ পাইকপাড়া",
+"alt": [
+"South Paikpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7858,
+"lon": 90.362,
+"osm": "N6538882717",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ পীরেরবাগ",
+"alt": [
+"South Pirerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.786,
+"lon": 90.3692,
+"osm": "N6538882718",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ বনশ্রী",
+"alt": [
+"South Banasree"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7523,
+"lon": 90.4403,
+"osm": "N9088684631"
+},
+{
+"name": "দক্ষিণ বাড্ডা",
+"alt": [
+"South Badda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7751,
+"lon": 90.4218,
+"osm": "N5162877237"
+},
+{
+"name": "দক্ষিণ বাসাবো",
+"alt": [
+"South Bashabo"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7386,
+"lon": 90.4301,
+"osm": "N9102588542"
+},
+{
+"name": "দক্ষিণ বিশিল",
+"alt": [
+"South Bishil"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7951,
+"lon": 90.3516,
+"osm": "N9355050132",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ মনিপুর",
+"alt": [
+"South Monipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7954,
+"lon": 90.3674,
+"osm": "N6538907196",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ মাদারটেক",
+"alt": [
+"South Madartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7415,
+"lon": 90.4405,
+"osm": "N9331599974",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ মান্ডা",
+"alt": [
+"South Manda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7284,
+"lon": 90.4413,
+"osm": "N11209916400",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ মুগদা",
+"alt": [
+"South Mugda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7273,
+"lon": 90.4311,
+"osm": "N9102643740",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ যাত্রাবাড়ী",
+"alt": [
+"South Jatrabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.706,
+"lon": 90.4353,
+"osm": "N9093413436",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণ শাহজাহানপুর",
+"alt": [
+"South Shahjahanpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7385,
+"lon": 90.4239,
+"osm": "N6517554710",
+"needs_dhaka": true
+},
+{
+"name": "দক্ষিণগাঁও",
+"alt": [
+"Dakkhingaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7424,
+"lon": 90.4484,
+"osm": "N11780294862",
+"needs_dhaka": true
+},
+{
+"name": "দনিয়া",
+"alt": [
+"Donia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7011,
+"lon": 90.4451,
+"osm": "N9070817029",
+"needs_dhaka": true
+},
+{
+"name": "দয়াগঞ্জ",
+"alt": [
+"Dayaganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7104,
+"lon": 90.4246,
+"osm": "N396686487",
+"needs_dhaka": true
+},
+{
+"name": "দারুস সালাম",
+"alt": [
+"Darus Salam"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.778,
+"lon": 90.3549,
+"osm": "N9066914331"
+},
+{
+"name": "দিয়াবাড়ি",
+"alt": [
+"Diabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8738,
+"lon": 90.3674,
+"osm": "N9065660512"
+},
+{
+"name": "দিলকুশা",
+"alt": [
+"Dilkusha"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7272,
+"lon": 90.4177,
+"osm": "N387807673"
+},
+{
+"name": "দুয়ারিপাড়া",
+"alt": [
+"Duaripara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8273,
+"lon": 90.3565,
+"osm": "N9113080723",
+"needs_dhaka": true
+},
+{
+"name": "দেওয়ানপাড়া",
+"alt": [
+"Dewanpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8726,
+"lon": 90.409,
+"osm": "N9331599951",
+"needs_dhaka": true
+},
+{
+"name": "দ্বীপনগর",
+"alt": [
+"Dipnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7762,
+"lon": 90.3391,
+"osm": "N13987866372",
+"needs_dhaka": true
+},
+{
+"name": "ধউর",
+"alt": [
+"Dhour"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8912,
+"lon": 90.3719,
+"osm": "N9116014682",
+"needs_dhaka": true
+},
+{
+"name": "ধরাংগারটেক",
+"alt": [
+"Dhorongartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8832,
+"lon": 90.3777,
+"osm": "N4881246278",
+"needs_dhaka": true
+},
+{
+"name": "ধলপুর",
+"alt": [
+"Dholpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7167,
+"lon": 90.4335,
+"osm": "N9331599945",
+"needs_dhaka": true
+},
+{
+"name": "ধলিপাড়া",
+"alt": [
+"Dholipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8605,
+"lon": 90.3878,
+"osm": "N391710839",
+"needs_dhaka": true
+},
+{
+"name": "ধামালকোট",
+"alt": [
+"Dhamalkot"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8073,
+"lon": 90.3868,
+"osm": "N13988110470",
+"needs_dhaka": true
+},
+{
+"name": "ধার্মিকপাড়া",
+"alt": [
+"Dharmikpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7212,
+"lon": 90.4699,
+"osm": "N9422576199",
+"needs_dhaka": true
+},
+{
+"name": "ধূপখোলা",
+"alt": [
+"Dhupkhola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7063,
+"lon": 90.4219,
+"osm": "N9076605422",
+"needs_dhaka": true
+},
+{
+"name": "ধোলাইখাল",
+"alt": [
+"Dholaikhal"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7103,
+"lon": 90.4173,
+"osm": "N9044656201"
+},
+{
+"name": "ধোলাইরপাড়",
+"alt": [
+"Dholairpar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7026,
+"lon": 90.4353,
+"osm": "N9044700740"
+},
+{
+"name": "নগর বেলতলী",
+"alt": [
+"Nagar Beltoli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7214,
+"lon": 90.3805,
+"osm": "N9161734199",
+"needs_dhaka": true
+},
+{
+"name": "নগরপাড়া",
+"alt": [
+"Nogorpara"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7736,
+"lon": 90.4888,
+"osm": "N9331599965",
+"needs_dhaka": true
+},
+{
+"name": "নগরিয়া বাড়ি",
+"alt": [
+"Nogoria Bari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8647,
+"lon": 90.4206,
+"osm": "N9035163552",
+"needs_dhaka": true
+},
+{
+"name": "নতুন জুরাইন",
+"alt": [
+"New Jurain"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6909,
+"lon": 90.4354,
+"osm": "N9442285744",
+"needs_dhaka": true
+},
+{
+"name": "নতুনবাগ",
+"alt": [
+"Notunbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7552,
+"lon": 90.4234,
+"osm": "N14039389453",
+"needs_dhaka": true
+},
+{
+"name": "নদ্দা",
+"alt": [
+"Nadda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8104,
+"lon": 90.4195,
+"osm": "N9169610778"
+},
+{
+"name": "নদ্দাপাড়া",
+"alt": [
+"Naddapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8568,
+"lon": 90.4278,
+"osm": "N6904689596",
+"needs_dhaka": true
+},
+{
+"name": "নন্দিপাড়া",
+"alt": [
+"Nandipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7476,
+"lon": 90.4481,
+"osm": "N9088670980",
+"needs_dhaka": true
+},
+{
+"name": "নন্দেরবাগ",
+"alt": [
+"Nonderbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7835,
+"lon": 90.3489,
+"osm": "N9168989723",
+"needs_dhaka": true
+},
+{
+"name": "নবাবপুর",
+"alt": [
+"Nawabpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7169,
+"lon": 90.4118,
+"osm": "N9031452194",
+"needs_dhaka": true
+},
+{
+"name": "নবাবেরবাগ",
+"alt": [
+"Nobaberbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.809,
+"lon": 90.3413,
+"osm": "N9037174038",
+"needs_dhaka": true
+},
+{
+"name": "নবীনগর",
+"alt": [
+"Nabinagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7158,
+"lon": 90.3654,
+"osm": "N9107365613",
+"needs_dhaka": true
+},
+{
+"name": "নবীনগর হাউজিং",
+"alt": [
+"Nabinagar Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7602,
+"lon": 90.3467,
+"osm": "N9331599934",
+"needs_dhaka": true
+},
+{
+"name": "নবীনবাগ",
+"alt": [
+"Nabinbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7517,
+"lon": 90.4372,
+"osm": "N9331599978",
+"needs_dhaka": true
+},
+{
+"name": "নবীপুর",
+"alt": [
+"Nobipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7318,
+"lon": 90.3669,
+"osm": "N3313848052",
+"needs_dhaka": true
+},
+{
+"name": "নবোদয় হাউজিং",
+"alt": [
+"Naboday Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7639,
+"lon": 90.3516,
+"osm": "N9594344609"
+},
+{
+"name": "নয়া আটি",
+"alt": [
+"Noya Ati"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7007,
+"lon": 90.504,
+"osm": "N13995039440",
+"needs_dhaka": true
+},
+{
+"name": "নয়া পল্টন",
+"alt": [
+"Noya Paltan",
+"Noya Polton",
+"Naya Paltan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7351,
+"lon": 90.4154,
+"osm": "N9021942370"
+},
+{
+"name": "নয়াখোলা",
+"alt": [
+"Noyakhola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8917,
+"lon": 90.4551,
+"osm": "N14040702742",
+"needs_dhaka": true
+},
+{
+"name": "নয়াগাঁও",
+"alt": [
+"Noyagaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7223,
+"lon": 90.3627,
+"osm": "N14015538980",
+"needs_dhaka": true
+},
+{
+"name": "নয়াটোলা",
+"alt": [
+"Noyatola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7562,
+"lon": 90.4102,
+"osm": "N11049031592",
+"needs_dhaka": true
+},
+{
+"name": "নয়াবাজার",
+"alt": [
+"Noyabazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7147,
+"lon": 90.4058,
+"osm": "N9084115688",
+"needs_dhaka": true
+},
+{
+"name": "নলগোলা",
+"alt": [
+"Nolgola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7126,
+"lon": 90.3987,
+"osm": "N9167658093",
+"needs_dhaka": true
+},
+{
+"name": "নলভোগ",
+"alt": [
+"Nalbhog"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8775,
+"lon": 90.3755,
+"osm": "N9331599949",
+"needs_dhaka": true
+},
+{
+"name": "নাখালপাড়া",
+"alt": [
+"Nakhalpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7688,
+"lon": 90.396,
+"osm": "N9031188306"
+},
+{
+"name": "নাগদারপাড়",
+"alt": [
+"Nagdarpar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7501,
+"lon": 90.4631,
+"osm": "N13989808588",
+"needs_dhaka": true
+},
+{
+"name": "নাজিরা বাজার",
+"alt": [
+"Nazira Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7192,
+"lon": 90.4074,
+"osm": "N9087435013"
+},
+{
+"name": "নাজিরাবাগ",
+"alt": [
+"Nazirabag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6938,
+"lon": 90.4019,
+"osm": "N9331577213",
+"needs_dhaka": true
+},
+{
+"name": "নারিন্দা",
+"alt": [
+"Narinda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7123,
+"lon": 90.4187,
+"osm": "N9076243667"
+},
+{
+"name": "নাসিরেরটেক",
+"alt": [
+"Nasirertek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8075,
+"lon": 90.4375,
+"osm": "N11050271795",
+"needs_dhaka": true
+},
+{
+"name": "নিউ ইস্কাটন",
+"alt": [
+"New Eskaton"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7479,
+"lon": 90.3979,
+"osm": "N9088683950"
+},
+{
+"name": "নিকুঞ্জ",
+"alt": [
+"Nikunja"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8303,
+"lon": 90.4179,
+"osm": "N9320872205"
+},
+{
+"name": "নিকুঞ্জ ১",
+"alt": [
+"Nikunja 1"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8243,
+"lon": 90.4192,
+"osm": "N6904716435"
+},
+{
+"name": "নিকুঞ্জ ২",
+"alt": [
+"Nikunja 2"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8323,
+"lon": 90.4172,
+"osm": "N6904716905"
+},
+{
+"name": "নিকেতন",
+"alt": [
+"Niketan",
+"Niketon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7733,
+"lon": 90.4098,
+"osm": "N364769764"
+},
+{
+"name": "নিজামবাগ",
+"alt": [
+"Nizambag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7092,
+"lon": 90.3823,
+"osm": "N9097753258",
+"needs_dhaka": true
+},
+{
+"name": "নিঝুম আবাসিক এলাকা",
+"alt": [
+"Nijhum Residential Area"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.737,
+"lon": 90.3701,
+"osm": "N4408556637",
+"needs_dhaka": true
+},
+{
+"name": "নিমতলা",
+"alt": [
+"Nimtola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7432,
+"lon": 90.3642,
+"osm": "N3313951250",
+"needs_dhaka": true
+},
+{
+"name": "নিমতলী",
+"alt": [
+"Nimtali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7235,
+"lon": 90.4019,
+"osm": "N9077110909",
+"needs_dhaka": true
+},
+{
+"name": "নির্ঝর আবাসিক",
+"alt": [
+"Nirjhor Residential"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8082,
+"lon": 90.3932,
+"osm": "N13988116246",
+"needs_dhaka": true
+},
+{
+"name": "নীলকমল আবাসিক এলাকা",
+"alt": [
+"Nilkomol Residential Area"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7182,
+"lon": 90.3712,
+"osm": "N9587198342",
+"needs_dhaka": true
+},
+{
+"name": "নীলক্ষেত",
+"alt": [
+"Nilkhet"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7329,
+"lon": 90.3861,
+"osm": "N9034519817"
+},
+{
+"name": "নুরপাড়া",
+"alt": [
+"Nur Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8244,
+"lon": 90.4726,
+"osm": "N6920832276",
+"needs_dhaka": true
+},
+{
+"name": "নুরের চালা",
+"alt": [
+"Nurer Chala"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7957,
+"lon": 90.4332,
+"osm": "N9033978368",
+"needs_dhaka": true
+},
+{
+"name": "নূরপুর",
+"alt": [
+"Noorpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7006,
+"lon": 90.4494,
+"osm": "N9382109172",
+"needs_dhaka": true
+},
+{
+"name": "নেওয়াজবাগ",
+"alt": [
+"Newajbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7476,
+"lon": 90.457,
+"osm": "N13989808589",
+"needs_dhaka": true
+},
+{
+"name": "নোয়াপাড়া",
+"alt": [
+"Nowapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8626,
+"lon": 90.4273,
+"osm": "N6904778869",
+"needs_dhaka": true
+},
+{
+"name": "পরিবাগ",
+"alt": [
+"Poribag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7421,
+"lon": 90.3947,
+"osm": "N9034489800"
+},
+{
+"name": "পলাশ নগর",
+"alt": [
+"Polash Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8146,
+"lon": 90.3818,
+"osm": "N9119093404",
+"needs_dhaka": true
+},
+{
+"name": "পলাশপুর",
+"alt": [
+"Polashpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7,
+"lon": 90.4519,
+"osm": "N9422011918",
+"needs_dhaka": true
+},
+{
+"name": "পলাশবাগ",
+"alt": [
+"Polashbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7627,
+"lon": 90.419,
+"osm": "N4009099573",
+"needs_dhaka": true
+},
+{
+"name": "পলাশিয়া",
+"alt": [
+"Polashia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8662,
+"lon": 90.4627,
+"osm": "N14040712342",
+"needs_dhaka": true
+},
+{
+"name": "পলাশী",
+"alt": [
+"Polashi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7271,
+"lon": 90.3893,
+"osm": "N3006696194",
+"needs_dhaka": true
+},
+{
+"name": "পল্টন",
+"alt": [
+"Paltan",
+"Polton"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7318,
+"lon": 90.4114,
+"osm": "N3396195793"
+},
+{
+"name": "পল্লবী",
+"alt": [
+"Pallabi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.825,
+"lon": 90.358,
+"osm": "N6717775240"
+},
+{
+"name": "পল্লবী ২",
+"alt": [
+"Pallabi 2"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8235,
+"lon": 90.3531,
+"osm": "N6717737216"
+},
+{
+"name": "পশ্চিম আগারগাঁও",
+"alt": [
+"West Agaragaon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7805,
+"lon": 90.3686,
+"osm": "N6548896871",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম কাজীপাড়া",
+"alt": [
+"West Kazipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7975,
+"lon": 90.37,
+"osm": "N13987973147"
+},
+{
+"name": "পশ্চিম কাফরুল",
+"alt": [
+"West Kafrul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7849,
+"lon": 90.3756,
+"osm": "N6752955724"
+},
+{
+"name": "পশ্চিম জুরাইন",
+"alt": [
+"West Jurain"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6958,
+"lon": 90.4297,
+"osm": "N9421970183",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম ধোলাইরপাড়",
+"alt": [
+"West Dholairpar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7011,
+"lon": 90.4338,
+"osm": "N9093454217",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম নন্দিপাড়া",
+"alt": [
+"West Nandipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7485,
+"lon": 90.4445,
+"osm": "N9331599982",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম নাখালপাড়া",
+"alt": [
+"West Nakhalpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7698,
+"lon": 90.3934,
+"osm": "N5219237982",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম পীরেরবাগ",
+"alt": [
+"West Pirerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7893,
+"lon": 90.3642,
+"osm": "N13990474846",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম মনিপুর",
+"alt": [
+"West Monipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.797,
+"lon": 90.3644,
+"osm": "N6538886598",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম মালিবাগ",
+"alt": [
+"West Malibagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7474,
+"lon": 90.4116,
+"osm": "N13995518003",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম যাত্রাবাড়ী",
+"alt": [
+"West Jatrabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7085,
+"lon": 90.43,
+"osm": "N9093413435",
+"needs_dhaka": true
+},
+{
+"name": "পশ্চিম রামপুরা",
+"alt": [
+"West Rampura"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7623,
+"lon": 90.4174,
+"osm": "N9118986546"
+},
+{
+"name": "পশ্চিম শেওড়াপাড়া",
+"alt": [
+"West Shewrapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7901,
+"lon": 90.3729,
+"osm": "N4421025500"
+},
+{
+"name": "পাঁচদীরটেক",
+"alt": [
+"Panchdirtek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8059,
+"lon": 90.4717,
+"osm": "N13765578281",
+"needs_dhaka": true
+},
+{
+"name": "পাইকপাড়া",
+"alt": [
+"Paikpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7884,
+"lon": 90.3611,
+"osm": "N9031188308",
+"needs_dhaka": true
+},
+{
+"name": "পাকুরিয়া",
+"alt": [
+"Pakuria"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8642,
+"lon": 90.3791,
+"osm": "N9331599955",
+"needs_dhaka": true
+},
+{
+"name": "পাটুয়াটুলি",
+"alt": [
+"Patuatuli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7075,
+"lon": 90.4089,
+"osm": "N9076402951",
+"needs_dhaka": true
+},
+{
+"name": "পাড়াডোগার",
+"alt": [
+"Paradogar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.715,
+"lon": 90.4724,
+"osm": "N9280245987",
+"needs_dhaka": true
+},
+{
+"name": "পাতিরা",
+"alt": [
+"Patira"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8263,
+"lon": 90.483,
+"osm": "N13988695221",
+"needs_dhaka": true
+},
+{
+"name": "পান্থপথ",
+"alt": [
+"Panthopath"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7507,
+"lon": 90.3865,
+"osm": "N9064097563"
+},
+{
+"name": "পিলখানা",
+"alt": [
+"Pilkhana"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7317,
+"lon": 90.3758,
+"osm": "N9072812094"
+},
+{
+"name": "পিসিকালচার হাউজিং",
+"alt": [
+"Pisciculture Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7676,
+"lon": 90.3551,
+"osm": "N9024423310",
+"needs_dhaka": true
+},
+{
+"name": "পীরেরবাগ",
+"alt": [
+"Pirerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7902,
+"lon": 90.3666,
+"osm": "N9031188309"
+},
+{
+"name": "পুরাতন ইস্কাটন",
+"alt": [
+"Old Eskaton"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7456,
+"lon": 90.3994,
+"osm": "W1581043345",
+"needs_dhaka": true
+},
+{
+"name": "পুরানা পল্টন",
+"alt": [
+"Purana Paltan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7321,
+"lon": 90.4126,
+"osm": "W1581047038"
+},
+{
+"name": "পূর্ব আরিচপুর",
+"alt": [
+"Purbo Arichpur"
+],
+"district": "গাজীপুর",
+"level": "area",
+"lat": 23.8885,
+"lon": 90.4054,
+"osm": "N3104950873",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব আর্শিপুর",
+"alt": [
+"East Arishpur"
+],
+"district": "গাজীপুর",
+"level": "area",
+"lat": 23.888,
+"lon": 90.4098,
+"osm": "N3104950872",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব কাজীপাড়া",
+"alt": [
+"East Kazipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7992,
+"lon": 90.376,
+"osm": "N4468158721"
+},
+{
+"name": "পূর্ব কাফরুল",
+"alt": [
+"East Kafrul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7875,
+"lon": 90.3874,
+"osm": "N13988017983"
+},
+{
+"name": "পূর্ব গোড়ান",
+"alt": [
+"East Goran"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7482,
+"lon": 90.4365,
+"osm": "N9331599981",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব জুরাইন",
+"alt": [
+"East Jurain"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6936,
+"lon": 90.4376,
+"osm": "N9331577211",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব ধোলাইরপাড়",
+"alt": [
+"East Dholairpar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7018,
+"lon": 90.4375,
+"osm": "N9093435016",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব নন্দিপাড়া",
+"alt": [
+"East Nandipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7449,
+"lon": 90.453,
+"osm": "N6772706913",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব নয়াটোলা",
+"alt": [
+"East Noyatola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7554,
+"lon": 90.4135,
+"osm": "N9028507254",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব নাখালপাড়া",
+"alt": [
+"East Nakhalpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7711,
+"lon": 90.3986,
+"osm": "N5219237983",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব নুরের চালা",
+"alt": [
+"East Nurer Chala"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7922,
+"lon": 90.4376,
+"osm": "N9331599941",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব বাসাবো",
+"alt": [
+"East Bashabo"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7393,
+"lon": 90.4375,
+"osm": "N9031486864"
+},
+{
+"name": "পূর্ব মনিপুর",
+"alt": [
+"East Monipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8022,
+"lon": 90.3686,
+"osm": "N13987973146",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব মাদারটেক",
+"alt": [
+"East Madartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7444,
+"lon": 90.4415,
+"osm": "N9102581508",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব মানিকনগর",
+"alt": [
+"East Maniknagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7237,
+"lon": 90.4368,
+"osm": "N11195296719",
+"needs_dhaka": true
+},
+{
+"name": "পূর্ব রামপুরা",
+"alt": [
+"East Rampura"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7618,
+"lon": 90.4222,
+"osm": "N9118986545"
+},
+{
+"name": "পূর্ব শেওড়াপাড়া",
+"alt": [
+"East Shewrapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7943,
+"lon": 90.377,
+"osm": "N13987973604"
+},
+{
+"name": "পূর্ব হাজিপাড়া",
+"alt": [
+"East Hajipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7581,
+"lon": 90.4203,
+"osm": "N9442281457",
+"needs_dhaka": true
+},
+{
+"name": "পেয়ারাবাগ",
+"alt": [
+"Peyarabag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7517,
+"lon": 90.4062,
+"osm": "N11050264539",
+"needs_dhaka": true
+},
+{
+"name": "পোড়াদিয়া",
+"alt": [
+"Poradia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8654,
+"lon": 90.4592,
+"osm": "N6904982117",
+"needs_dhaka": true
+},
+{
+"name": "পোস্তগোলা",
+"alt": [
+"Postogola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6918,
+"lon": 90.4287,
+"osm": "N9044653284"
+},
+{
+"name": "প্রভাতি হাউজিং",
+"alt": [
+"Provati Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7686,
+"lon": 90.3469,
+"osm": "N14004600200",
+"needs_dhaka": true
+},
+{
+"name": "প্রভাতিবাগ",
+"alt": [
+"Provatibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7469,
+"lon": 90.4299,
+"osm": "N9331599975",
+"needs_dhaka": true
+},
+{
+"name": "প্রমিনেন্ট হাউজিং",
+"alt": [
+"Prominent Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7665,
+"lon": 90.3536,
+"osm": "N387550966",
+"needs_dhaka": true
+},
+{
+"name": "প্রেমবাগান",
+"alt": [
+"Prembagan"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.857,
+"lon": 90.4132,
+"osm": "N12908939555",
+"needs_dhaka": true
+},
+{
+"name": "ফকিরাপুল",
+"alt": [
+"Fakirapool",
+"Fakirapul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7331,
+"lon": 90.4172,
+"osm": "N4907143421"
+},
+{
+"name": "ফরাশগঞ্জ",
+"alt": [
+"Farashganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7031,
+"lon": 90.4161,
+"osm": "N396693325"
+},
+{
+"name": "ফরিদাবাদ",
+"alt": [
+"Faridabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6967,
+"lon": 90.4239,
+"osm": "N396674646",
+"needs_dhaka": true
+},
+{
+"name": "ফায়দাবাদ",
+"alt": [
+"Faydabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8776,
+"lon": 90.4122,
+"osm": "N6904846588",
+"needs_dhaka": true
+},
+{
+"name": "ফুলবাড়ি",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8793,
+"lon": 90.3842,
+"osm": "N9116059279",
+"needs_dhaka": true
+},
+{
+"name": "ফুলবাড়িয়া",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7247,
+"lon": 90.4059,
+"osm": "N9081874794",
+"needs_dhaka": true
+},
+{
+"name": "বংশাল",
+"alt": [
+"Bongshal"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7176,
+"lon": 90.4066,
+"osm": "N9031452193"
+},
+{
+"name": "বকশীবাগ",
+"alt": [
+"Bakshibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7486,
+"lon": 90.4152,
+"osm": "N11058042557",
+"needs_dhaka": true
+},
+{
+"name": "বকশীবাজার",
+"alt": [
+"Bokshibazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7218,
+"lon": 90.395,
+"osm": "N9081884485"
+},
+{
+"name": "বক্স নগর",
+"alt": [
+"Box Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7056,
+"lon": 90.4971,
+"osm": "N13995039441",
+"needs_dhaka": true
+},
+{
+"name": "বড়গ্রাম",
+"alt": [
+"Baragram"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.716,
+"lon": 90.3749,
+"osm": "N9331599919",
+"needs_dhaka": true
+},
+{
+"name": "বনশ্রী",
+"alt": [
+"Banasree",
+"Banasri",
+"Bonosree"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7617,
+"lon": 90.4313,
+"osm": "N642560699"
+},
+{
+"name": "বরইখালী",
+"alt": [
+"Boroikhali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7427,
+"lon": 90.3552,
+"osm": "N14004650385",
+"needs_dhaka": true
+},
+{
+"name": "বরুয়া",
+"alt": [
+"Borua"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8392,
+"lon": 90.4439,
+"osm": "N9331599961",
+"needs_dhaka": true
+},
+{
+"name": "বর্ধনবাড়ী",
+"alt": [
+"Bardhanbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7909,
+"lon": 90.3444,
+"osm": "N13987905513",
+"needs_dhaka": true
+},
+{
+"name": "বর্ধিত পল্লবী",
+"alt": [
+"Extended Pallabi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8232,
+"lon": 90.3599,
+"osm": "N6717767693"
+},
+{
+"name": "বসতি হাউজিং",
+"alt": [
+"Basati Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8004,
+"lon": 90.3603,
+"osm": "N6538880411",
+"needs_dhaka": true
+},
+{
+"name": "বসিলা",
+"alt": [
+"Bosila"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7485,
+"lon": 90.3431,
+"osm": "N9065338880"
+},
+{
+"name": "বসিলা গার্ডেন সিটি",
+"alt": [
+"Bosila Garden City"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7526,
+"lon": 90.3389,
+"osm": "N9591514898",
+"needs_dhaka": true
+},
+{
+"name": "বসিলা পশ্চিম ধানমন্ডি",
+"alt": [
+"Bosila West Dhanmondi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.744,
+"lon": 90.3505,
+"osm": "N14004721487",
+"needs_dhaka": true
+},
+{
+"name": "বসিলা মডেল টাউন",
+"alt": [
+"Bosila Model Town"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7492,
+"lon": 90.3467,
+"osm": "N14004650389",
+"needs_dhaka": true
+},
+{
+"name": "বসিলা সিটি",
+"alt": [
+"Bosila City"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7482,
+"lon": 90.3492,
+"osm": "N14004650388",
+"needs_dhaka": true
+},
+{
+"name": "বসুন্ধরা রিভারভিউ",
+"alt": [
+"Basundhara Riverview"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.67,
+"lon": 90.4281,
+"osm": "N9072931227",
+"needs_dhaka": true
+},
+{
+"name": "বাঁশবাড়ি",
+"alt": [
+"Bashbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7587,
+"lon": 90.3596,
+"osm": "N9081847942",
+"needs_dhaka": true
+},
+{
+"name": "বাংলা মোটর",
+"alt": [
+"Bangla Motor",
+"বাংলামটর",
+"Banglamotor"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7458,
+"lon": 90.3949,
+"osm": "N9102552548"
+},
+{
+"name": "বাংলাদেশ ব্যাংক কলোনী",
+"alt": [
+"Bangladesh Bank Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6972,
+"lon": 90.4259,
+"osm": "N396676228",
+"needs_dhaka": true
+},
+{
+"name": "বাংলাবাজার",
+"alt": [
+"Bangla Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7063,
+"lon": 90.4122,
+"osm": "N396699842"
+},
+{
+"name": "বাইগারটেক",
+"alt": [
+"Baigertek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8367,
+"lon": 90.3835,
+"osm": "N9577459819",
+"needs_dhaka": true
+},
+{
+"name": "বাইশটেকি",
+"alt": [
+"Baishteki"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8096,
+"lon": 90.3801,
+"osm": "N13988110469",
+"needs_dhaka": true
+},
+{
+"name": "বাউনিয়া",
+"alt": [
+"Baunia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8496,
+"lon": 90.387,
+"osm": "N9035871157",
+"needs_dhaka": true
+},
+{
+"name": "বাউনিয়াবাদ",
+"alt": [
+"Bauniabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8208,
+"lon": 90.3806,
+"osm": "N13988404737"
+},
+{
+"name": "বাওথার",
+"alt": [
+"Baothar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8537,
+"lon": 90.4592,
+"osm": "N9116412063",
+"needs_dhaka": true
+},
+{
+"name": "বাগবাড়ী",
+"alt": [
+"Bagbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7842,
+"lon": 90.3422,
+"osm": "N9227024279",
+"needs_dhaka": true
+},
+{
+"name": "বাগিচারটেক",
+"alt": [
+"Bagichartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7633,
+"lon": 90.4133,
+"osm": "N13995466389",
+"needs_dhaka": true
+},
+{
+"name": "বাতেন নগর",
+"alt": [
+"Baten Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7865,
+"lon": 90.3488,
+"osm": "N9168989724",
+"needs_dhaka": true
+},
+{
+"name": "বাদলদি",
+"alt": [
+"Badaldi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8547,
+"lon": 90.3808,
+"osm": "N9331599937",
+"needs_dhaka": true
+},
+{
+"name": "বাদশারটেক",
+"alt": [
+"Badshartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.862,
+"lon": 90.3929,
+"osm": "N13988656979",
+"needs_dhaka": true
+},
+{
+"name": "বাদামতলী",
+"alt": [
+"Badamtoli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.709,
+"lon": 90.404,
+"osm": "N9076402950",
+"needs_dhaka": true
+},
+{
+"name": "বানিয়া নগর",
+"alt": [
+"Bania Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7084,
+"lon": 90.4188,
+"osm": "N9365246448",
+"needs_dhaka": true
+},
+{
+"name": "বাবু বাজার",
+"alt": [
+"Babu bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7099,
+"lon": 90.4026,
+"osm": "N393921009",
+"needs_dhaka": true
+},
+{
+"name": "বামনারটেক",
+"alt": [
+"Bamnartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8866,
+"lon": 90.3798,
+"osm": "N9116014683",
+"needs_dhaka": true
+},
+{
+"name": "বামৈল",
+"alt": [
+"Bamoil"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7155,
+"lon": 90.4841,
+"osm": "N13990007436",
+"needs_dhaka": true
+},
+{
+"name": "বারিধারা",
+"alt": [
+"Baridhara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8029,
+"lon": 90.4196,
+"osm": "N264032548"
+},
+{
+"name": "বারিধারা ডিওএইচএস",
+"alt": [
+"Baridhara DOHS"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8131,
+"lon": 90.4131,
+"osm": "N9169610779"
+},
+{
+"name": "বারুনটেক",
+"alt": [
+"Barontek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8313,
+"lon": 90.3857,
+"osm": "N9119200511",
+"needs_dhaka": true
+},
+{
+"name": "বালুঘাট",
+"alt": [
+"Balughat"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8289,
+"lon": 90.3904,
+"osm": "N9120295435",
+"needs_dhaka": true
+},
+{
+"name": "বাসাবো",
+"alt": [
+"Bashabo",
+"Basabo"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7405,
+"lon": 90.4333,
+"osm": "N9031486862"
+},
+{
+"name": "বাসুপাড়া",
+"alt": [
+"Basupara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7853,
+"lon": 90.3448,
+"osm": "N9227024280",
+"needs_dhaka": true
+},
+{
+"name": "বিজয়নগর",
+"alt": [
+"Bijoynagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.735,
+"lon": 90.4106,
+"osm": "N9907368470",
+"needs_dhaka": true
+},
+{
+"name": "বিজলি মহল্লা",
+"alt": [
+"Bijli Moholla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7701,
+"lon": 90.3611,
+"osm": "N9024430198",
+"needs_dhaka": true
+},
+{
+"name": "বিশিল",
+"alt": [
+"Bishil"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7963,
+"lon": 90.3499,
+"osm": "N9036243801",
+"needs_dhaka": true
+},
+{
+"name": "বিহারিপাড়া",
+"alt": [
+"Biharipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7905,
+"lon": 90.3563,
+"osm": "N9306398087",
+"needs_dhaka": true
+},
+{
+"name": "বুরহানপুর",
+"alt": [
+"Burhanpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7295,
+"lon": 90.3672,
+"osm": "N9331599929",
+"needs_dhaka": true
+},
+{
+"name": "বেগম বাজার",
+"alt": [
+"Begum Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.717,
+"lon": 90.3985,
+"osm": "N9076478270",
+"needs_dhaka": true
+},
+{
+"name": "বেচারাম দেউড়ি",
+"alt": [
+"Becharam Dewri"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.716,
+"lon": 90.4,
+"osm": "N9076478272",
+"needs_dhaka": true
+},
+{
+"name": "বেপারী পাড়া",
+"alt": [
+"Bepari Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.862,
+"lon": 90.4549,
+"osm": "N6904982118",
+"needs_dhaka": true
+},
+{
+"name": "বেরাইদ",
+"alt": [
+"Beraid"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8,
+"lon": 90.4757,
+"osm": "N9040804054"
+},
+{
+"name": "ভাগলপুর",
+"alt": [
+"Bhagalpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7245,
+"lon": 90.3766,
+"osm": "N9331599927",
+"needs_dhaka": true
+},
+{
+"name": "ভাটারা",
+"alt": [
+"Bhatara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7997,
+"lon": 90.4313,
+"osm": "N9029090354"
+},
+{
+"name": "ভাটুরিয়া",
+"alt": [
+"Bhaturia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.861,
+"lon": 90.4669,
+"osm": "N6904982116",
+"needs_dhaka": true
+},
+{
+"name": "ভাটুলিয়া",
+"alt": [
+"Bhatulia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8951,
+"lon": 90.3816,
+"osm": "N9116014681",
+"needs_dhaka": true
+},
+{
+"name": "ভাষানটেক",
+"alt": [
+"Bhashantek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8136,
+"lon": 90.3898,
+"osm": "N13988167539"
+},
+{
+"name": "ভুঁইগড়",
+"alt": [
+"Bhuigar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6778,
+"lon": 90.4786,
+"osm": "N9422524327",
+"needs_dhaka": true
+},
+{
+"name": "ভূঁইয়া এস্টেট",
+"alt": [
+"Bhuiyan Estate"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7301,
+"lon": 90.3618,
+"osm": "N3313809466",
+"needs_dhaka": true
+},
+{
+"name": "ভূঁইয়া পাড়া",
+"alt": [
+"Bhuiyan Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.871,
+"lon": 90.4242,
+"osm": "N6904801439",
+"needs_dhaka": true
+},
+{
+"name": "ভূইয়াপাড়া",
+"alt": [
+"Bhuiyapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7574,
+"lon": 90.4307,
+"osm": "N11218446137",
+"needs_dhaka": true
+},
+{
+"name": "ভূমি পল্লী আবাসন",
+"alt": [
+"Bhumi polly Abason",
+"Bhumi Polly Abason"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6966,
+"lon": 90.5124,
+"osm": "N10307736542",
+"needs_dhaka": true
+},
+{
+"name": "মণিপুরি পাড়া",
+"alt": [
+"Monipuri Para"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7617,
+"lon": 90.3859,
+"osm": "N9024389537"
+},
+{
+"name": "মধু সিটি",
+"alt": [
+"Modhu City"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7339,
+"lon": 90.3259,
+"osm": "N5219243567",
+"needs_dhaka": true
+},
+{
+"name": "মধুবাগ",
+"alt": [
+"Modhubag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7584,
+"lon": 90.4113,
+"osm": "N9028507253",
+"needs_dhaka": true
+},
+{
+"name": "মধুবাজার",
+"alt": [
+"Modhubazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7462,
+"lon": 90.3682,
+"osm": "N14004610608",
+"needs_dhaka": true
+},
+{
+"name": "মধ্য নন্দিপাড়া",
+"alt": [
+"Middle Nandipara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7462,
+"lon": 90.4481,
+"osm": "N9102581507",
+"needs_dhaka": true
+},
+{
+"name": "মধ্য পাইকপাড়া",
+"alt": [
+"Middle Paikpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7901,
+"lon": 90.3598,
+"osm": "N6548896383",
+"needs_dhaka": true
+},
+{
+"name": "মধ্য পীরেরবাগ",
+"alt": [
+"Middle Pirerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7889,
+"lon": 90.3667,
+"osm": "N8889587807",
+"needs_dhaka": true
+},
+{
+"name": "মধ্য বাড্ডা",
+"alt": [
+"Middle Badda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7808,
+"lon": 90.4263,
+"osm": "N5162877236"
+},
+{
+"name": "মধ্য বাসাবো",
+"alt": [
+"Middle Bashabo"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7415,
+"lon": 90.4319,
+"osm": "N6500321343"
+},
+{
+"name": "মধ্য মনিপুর",
+"alt": [
+"Middle Monipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7996,
+"lon": 90.366,
+"osm": "N13987963701",
+"needs_dhaka": true
+},
+{
+"name": "মধ্যপাড়া",
+"alt": [
+"Madhyapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8659,
+"lon": 90.4286,
+"osm": "N6904776945",
+"needs_dhaka": true
+},
+{
+"name": "মনসুরাবাদ",
+"alt": [
+"Monsurabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7757,
+"lon": 90.3525,
+"osm": "N9105185317",
+"needs_dhaka": true
+},
+{
+"name": "মনিপুর",
+"alt": [
+"Monipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8008,
+"lon": 90.3667,
+"osm": "N6538859550",
+"needs_dhaka": true
+},
+{
+"name": "মফিজবাগ হাউজিং",
+"alt": [
+"Mofizbagh Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7684,
+"lon": 90.3502,
+"osm": "N6642910891",
+"needs_dhaka": true
+},
+{
+"name": "মহাখালী",
+"alt": [
+"Mohakhali"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7795,
+"lon": 90.4046,
+"osm": "N5118172307"
+},
+{
+"name": "মাউসাইদ",
+"alt": [
+"Mausaid"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8942,
+"lon": 90.4412,
+"osm": "N6904831436",
+"needs_dhaka": true
+},
+{
+"name": "মাটিকাটা",
+"alt": [
+"Matikata"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8184,
+"lon": 90.3953,
+"osm": "N5185291301",
+"needs_dhaka": true
+},
+{
+"name": "মাতুয়াইল",
+"alt": [
+"Matuail"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7053,
+"lon": 90.4606,
+"osm": "N9044700738"
+},
+{
+"name": "মাতুয়াইল নিউটাউন",
+"alt": [
+"Matuail Newtown"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.695,
+"lon": 90.4755,
+"osm": "N6070046201",
+"needs_dhaka": true
+},
+{
+"name": "মাদবর বাজার",
+"alt": [
+"Madbor Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7097,
+"lon": 90.3776,
+"osm": "N9097996779",
+"needs_dhaka": true
+},
+{
+"name": "মাদানীনগর",
+"alt": [
+"Madaninagar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6978,
+"lon": 90.5007,
+"osm": "N13955336898",
+"needs_dhaka": true
+},
+{
+"name": "মাদারটেক",
+"alt": [
+"Madartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7431,
+"lon": 90.44,
+"osm": "N9031486865"
+},
+{
+"name": "মাদারবাড়ি",
+"alt": [
+"Madarbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8686,
+"lon": 90.4279,
+"osm": "N6904801438",
+"needs_dhaka": true
+},
+{
+"name": "মাদ্রাসাপাড়া",
+"alt": [
+"Madrasapara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7091,
+"lon": 90.3713,
+"osm": "N9722050258",
+"needs_dhaka": true
+},
+{
+"name": "মানিকদি",
+"alt": [
+"Manikdi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8262,
+"lon": 90.3918,
+"osm": "N9119048413"
+},
+{
+"name": "মানিকদিয়া",
+"alt": [
+"Manikdia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7387,
+"lon": 90.4569,
+"osm": "N9331599972",
+"needs_dhaka": true
+},
+{
+"name": "মানিকনগর",
+"alt": [
+"Maniknagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7232,
+"lon": 90.4329,
+"osm": "N9032373441",
+"needs_dhaka": true
+},
+{
+"name": "মান্ডা",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.73,
+"lon": 90.44,
+"osm": "N9087777208"
+},
+{
+"name": "মায়াকানন",
+"alt": [
+"Mayakanon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7349,
+"lon": 90.4301,
+"osm": "N10081723147",
+"needs_dhaka": true
+},
+{
+"name": "মালাকারটোলা",
+"alt": [
+"Malakartola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7018,
+"lon": 90.4183,
+"osm": "N13998044871",
+"needs_dhaka": true
+},
+{
+"name": "মালিবাগ",
+"alt": [
+"Malibagh",
+"Malibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7471,
+"lon": 90.4138,
+"osm": "N9024343174"
+},
+{
+"name": "মাস্টারটেক",
+"alt": [
+"Mastertek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8278,
+"lon": 90.3859,
+"osm": "N9119036266",
+"needs_dhaka": true
+},
+{
+"name": "মাস্টারপাড়া",
+"alt": [
+"Masterpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8793,
+"lon": 90.4279,
+"osm": "N14006490354",
+"needs_dhaka": true
+},
+{
+"name": "মাহমুদনগর",
+"alt": [
+"Mahmudnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6955,
+"lon": 90.4788,
+"osm": "N6074037576",
+"needs_dhaka": true
+},
+{
+"name": "মাহুৎটুলী",
+"alt": [
+"Mahuttuli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7172,
+"lon": 90.402,
+"osm": "N9076478271",
+"needs_dhaka": true
+},
+{
+"name": "মিজমিজি",
+"alt": [
+"Mijmiji"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6894,
+"lon": 90.492,
+"osm": "N14031658516",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ডিওএইচএস",
+"alt": [
+"Mirpur DOHS"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8372,
+"lon": 90.369,
+"osm": "N6716131866"
+},
+{
+"name": "মিরপুর সেনানিবাস",
+"alt": [
+"Mirpur Cantonment"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.839,
+"lon": 90.3596,
+"osm": "N9052262820"
+},
+{
+"name": "মিরপুর ১",
+"alt": [
+"Mirpur 1"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8019,
+"lon": 90.3523,
+"osm": "N392523377",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১০",
+"alt": [
+"Mirpur 10"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8104,
+"lon": 90.3715,
+"osm": "N9036224435",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১১",
+"alt": [
+"Mirpur 11"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8179,
+"lon": 90.3721,
+"osm": "N4310456538",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১২",
+"alt": [
+"Mirpur 12"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8254,
+"lon": 90.3697,
+"osm": "N4423517137",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১৩",
+"alt": [
+"Mirpur 13"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8064,
+"lon": 90.3776,
+"osm": "N392523363",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১৪",
+"alt": [
+"Mirpur 14"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7988,
+"lon": 90.3847,
+"osm": "N9032323756",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ১৫",
+"alt": [
+"Mirpur 15"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8055,
+"lon": 90.3832,
+"osm": "N11167038804",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ২",
+"alt": [
+"Mirpur 2"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.805,
+"lon": 90.3585,
+"osm": "N392523379",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ৩",
+"alt": [
+"Mirpur 3"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8081,
+"lon": 90.3545,
+"osm": "N9036224433",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ৬",
+"alt": [
+"Mirpur 6"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8105,
+"lon": 90.3636,
+"osm": "N9036224434",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ৭",
+"alt": [
+"Mirpur 7"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8183,
+"lon": 90.3631,
+"osm": "N392523449",
+"needs_dhaka": true
+},
+{
+"name": "মিরপুর ৯",
+"alt": [
+"Mirpur 9"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8321,
+"lon": 90.3744,
+"osm": "N9320854352",
+"needs_dhaka": true
+},
+{
+"name": "মিরাসপাড়া",
+"alt": [
+"Miraspur"
+],
+"district": "গাজীপুর",
+"level": "area",
+"lat": 23.892,
+"lon": 90.4184,
+"osm": "N3104950871",
+"needs_dhaka": true
+},
+{
+"name": "মিল ব্যারাক",
+"alt": [
+"Mill Barrack"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7005,
+"lon": 90.42,
+"osm": "N9093373503",
+"needs_dhaka": true
+},
+{
+"name": "মীর হাজিরবাগ",
+"alt": [
+"Mir Hajirbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.704,
+"lon": 90.4304,
+"osm": "N9076605430",
+"needs_dhaka": true
+},
+{
+"name": "মীরবাগ",
+"alt": [
+"Mirbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7591,
+"lon": 90.4134,
+"osm": "N9118931640",
+"needs_dhaka": true
+},
+{
+"name": "মুকিম কাটরা",
+"alt": [
+"Muqim Katra"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.716,
+"lon": 90.3972,
+"osm": "N9076503768",
+"needs_dhaka": true
+},
+{
+"name": "মুক্তি হাউজিং",
+"alt": [
+"Mukti Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7858,
+"lon": 90.3717,
+"osm": "N6784312557",
+"needs_dhaka": true
+},
+{
+"name": "মুগদা",
+"alt": [
+"Mugda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7291,
+"lon": 90.4336,
+"osm": "N9026037312"
+},
+{
+"name": "মুজাহিদ নগর",
+"alt": [
+"Mujahid Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6965,
+"lon": 90.4592,
+"osm": "N9363852600",
+"needs_dhaka": true
+},
+{
+"name": "মুন্সিবাগ",
+"alt": [
+"Munshibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6867,
+"lon": 90.4604,
+"osm": "N9383707160",
+"needs_dhaka": true
+},
+{
+"name": "মুন্সিহাটি",
+"alt": [
+"Munshihati"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7201,
+"lon": 90.3637,
+"osm": "N9331599923",
+"needs_dhaka": true
+},
+{
+"name": "মুরাদপুর",
+"alt": [
+"Muradpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6957,
+"lon": 90.4393,
+"osm": "N13997357177",
+"needs_dhaka": true
+},
+{
+"name": "মুসলিমনগর",
+"alt": [
+"Muslimnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.698,
+"lon": 90.4708,
+"osm": "N14031656285",
+"needs_dhaka": true
+},
+{
+"name": "মুসলিমবাগ",
+"alt": [
+"Muslimbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7101,
+"lon": 90.3869,
+"osm": "N9097727697",
+"needs_dhaka": true
+},
+{
+"name": "মৃধাবাড়ী",
+"alt": [
+"Mridhabari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7126,
+"lon": 90.4534,
+"osm": "N11527435475",
+"needs_dhaka": true
+},
+{
+"name": "মেট্রো হাউজিং",
+"alt": [
+"Metro Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7446,
+"lon": 90.354,
+"osm": "N14004650386",
+"needs_dhaka": true
+},
+{
+"name": "মেট্রোপলিটন কোঅপারেটিভ হাউজিং",
+"alt": [
+"Metropolitan Cooperative Housing Society"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7698,
+"lon": 90.363,
+"osm": "W456166262",
+"needs_dhaka": true
+},
+{
+"name": "মেরাজনগর",
+"alt": [
+"Merajnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6919,
+"lon": 90.4579,
+"osm": "N9383507264",
+"needs_dhaka": true
+},
+{
+"name": "মেরাদিয়া",
+"alt": [
+"Meradia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7557,
+"lon": 90.4365,
+"osm": "N9102581509"
+},
+{
+"name": "মেরুল বাড্ডা",
+"alt": [
+"Merul Badda"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7722,
+"lon": 90.4261,
+"osm": "N9028978730"
+},
+{
+"name": "মৈনারটেক",
+"alt": [
+"Moinartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8814,
+"lon": 90.4425,
+"osm": "N6904801437",
+"needs_dhaka": true
+},
+{
+"name": "মোকামপাড়া",
+"alt": [
+"Mokampara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6863,
+"lon": 90.4237,
+"osm": "N14039277505",
+"needs_dhaka": true
+},
+{
+"name": "মোমিনবাগ",
+"alt": [
+"Mominbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7112,
+"lon": 90.3736,
+"osm": "N9097727698",
+"needs_dhaka": true
+},
+{
+"name": "মোল্লারটেক",
+"alt": [
+"Mollartek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8589,
+"lon": 90.4113,
+"osm": "N11799830383",
+"needs_dhaka": true
+},
+{
+"name": "মোহাম্মদবাগ",
+"alt": [
+"Mohammadbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6863,
+"lon": 90.4559,
+"osm": "N9383707159",
+"needs_dhaka": true
+},
+{
+"name": "মোহাম্মদিয়া হাউজিং লি:",
+"alt": [
+"Mohammadia Housing Ltd."
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7602,
+"lon": 90.3546,
+"osm": "N12692064068",
+"needs_dhaka": true
+},
+{
+"name": "মোহাম্মদিয়া হাউজিং সোসাইটি",
+"alt": [
+"Mohammadia Housing Society"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7632,
+"lon": 90.3557,
+"osm": "N9597015219"
+},
+{
+"name": "মৌচাক",
+"alt": [
+"Mouchak"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6947,
+"lon": 90.4952,
+"osm": "N13957211984",
+"needs_dhaka": true
+},
+{
+"name": "মৌলভীবাজার",
+"alt": [
+"Moulovibazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7152,
+"lon": 90.3978,
+"osm": "N9085812858",
+"needs_dhaka": true
+},
+{
+"name": "রঘুনাথপুর",
+"alt": [
+"Raghunathpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.711,
+"lon": 90.3854,
+"osm": "N9331599920",
+"needs_dhaka": true
+},
+{
+"name": "রমনা",
+"alt": [
+"Ramna"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7399,
+"lon": 90.4023,
+"osm": "N9064090942"
+},
+{
+"name": "রশিদবাগ",
+"alt": [
+"Rashidbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.701,
+"lon": 90.4578,
+"osm": "N14031647047",
+"needs_dhaka": true
+},
+{
+"name": "রসুলবাগ",
+"alt": [
+"Rasulbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7542,
+"lon": 90.4473,
+"osm": "N13989947346",
+"needs_dhaka": true
+},
+{
+"name": "রহমতগঞ্জ",
+"alt": [
+"Rahmatganj"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7141,
+"lon": 90.393,
+"osm": "N9160274267",
+"needs_dhaka": true
+},
+{
+"name": "রহমতবাগ",
+"alt": [
+"Rahmatbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7129,
+"lon": 90.3795,
+"osm": "N9113902970",
+"needs_dhaka": true
+},
+{
+"name": "রাজাবাজার",
+"alt": [
+"Rajabazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.755,
+"lon": 90.3848,
+"osm": "N9024389538",
+"needs_dhaka": true
+},
+{
+"name": "রাজারবাগ",
+"alt": [
+"Rajarbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7396,
+"lon": 90.4171,
+"osm": "N9024389534"
+},
+{
+"name": "রানাভোলা",
+"alt": [
+"Ranabhola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.884,
+"lon": 90.3843,
+"osm": "N9331599950",
+"needs_dhaka": true
+},
+{
+"name": "রায় সাহেব বাজার",
+"alt": [
+"Ray Shaheb Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.713,
+"lon": 90.4103,
+"osm": "N393920339",
+"needs_dhaka": true
+},
+{
+"name": "রায়ের বাজার",
+"alt": [
+"Rayer Bazar",
+"Rayerbazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.745,
+"lon": 90.363,
+"osm": "N9044670144"
+},
+{
+"name": "রায়েরবাগ",
+"alt": [
+"Rayerbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.698,
+"lon": 90.4571,
+"osm": "N9070791839"
+},
+{
+"name": "রিয়াজবাগ",
+"alt": [
+"Riazbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7542,
+"lon": 90.4259,
+"osm": "N9207103762",
+"needs_dhaka": true
+},
+{
+"name": "রূপনগর",
+"alt": [
+"Rupnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8147,
+"lon": 90.3546,
+"osm": "N9040791346"
+},
+{
+"name": "লক্ষ্মীবাজার",
+"alt": [
+"Lakshmibazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7082,
+"lon": 90.4155,
+"osm": "N396703556"
+},
+{
+"name": "লালকুঠি",
+"alt": [
+"Lalkuthi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7895,
+"lon": 90.3465,
+"osm": "N9037174042",
+"needs_dhaka": true
+},
+{
+"name": "লালমাটি",
+"alt": [
+"Lalmati"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8183,
+"lon": 90.3777,
+"osm": "N9037252045",
+"needs_dhaka": true
+},
+{
+"name": "লালমাটিয়া",
+"alt": [
+"Lalmatia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7567,
+"lon": 90.3692,
+"osm": "N387552378"
+},
+{
+"name": "লালসরাই",
+"alt": [
+"Lalsorai"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8031,
+"lon": 90.3898,
+"osm": "N13988110471",
+"needs_dhaka": true
+},
+{
+"name": "লেক সার্কাস",
+"alt": [
+"Lake Circus"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7509,
+"lon": 90.3811,
+"osm": "N9024389541",
+"needs_dhaka": true
+},
+{
+"name": "শংকর",
+"alt": [
+"Shankar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7496,
+"lon": 90.3661,
+"osm": "N9331599933",
+"needs_dhaka": true
+},
+{
+"name": "শহীদনগর",
+"alt": [
+"Shahidnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7175,
+"lon": 90.3817,
+"osm": "N9331599926",
+"needs_dhaka": true
+},
+{
+"name": "শহীদবাগ",
+"alt": [
+"Shahidbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7426,
+"lon": 90.4195,
+"osm": "N9024343176",
+"needs_dhaka": true
+},
+{
+"name": "শাঁখারিবাজার",
+"alt": [
+"Shakhari Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7102,
+"lon": 90.4088,
+"osm": "N393920647"
+},
+{
+"name": "শান্তিধারা সোসাইটি",
+"alt": [
+"Shantidhara Society"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7258,
+"lon": 90.4331,
+"osm": "N11663604531",
+"needs_dhaka": true
+},
+{
+"name": "শান্তিনগর",
+"alt": [
+"Shantinagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7385,
+"lon": 90.4139,
+"osm": "N9024389533",
+"needs_dhaka": true
+},
+{
+"name": "শান্তিপুর",
+"alt": [
+"Shantipur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7457,
+"lon": 90.4314,
+"osm": "N9331599976",
+"needs_dhaka": true
+},
+{
+"name": "শান্তিবাগ",
+"alt": [
+"Shantibagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7445,
+"lon": 90.4183,
+"osm": "N9024343175",
+"needs_dhaka": true
+},
+{
+"name": "শাহ আলী বাগ",
+"alt": [
+"Shah Ali Bagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7975,
+"lon": 90.3564,
+"osm": "N6538843561",
+"needs_dhaka": true
+},
+{
+"name": "শাহ সাহেব নগর",
+"alt": [
+"Shah Shaheb Nogor"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7893,
+"lon": 90.3567,
+"osm": "N8973762526",
+"needs_dhaka": true
+},
+{
+"name": "শাহজাদপুর",
+"alt": [
+"Shahjadpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7919,
+"lon": 90.4243,
+"osm": "N9028978729",
+"needs_dhaka": true
+},
+{
+"name": "শাহজাহানপুর",
+"alt": [
+"Shahjahanpur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7407,
+"lon": 90.424,
+"osm": "N6834351428"
+},
+{
+"name": "শাহজাহানপুর রেলওয়ে কলোনি",
+"alt": [
+"Shahjahanpur Railway Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7419,
+"lon": 90.424,
+"osm": "N6517559026",
+"needs_dhaka": true
+},
+{
+"name": "শাহবাগ",
+"alt": [
+"Shahbag",
+"Shahbagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7373,
+"lon": 90.3962,
+"osm": "N9031839911"
+},
+{
+"name": "শাহীনবাগ",
+"alt": [
+"Shaheenbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7728,
+"lon": 90.3929,
+"osm": "N9079691945",
+"needs_dhaka": true
+},
+{
+"name": "শাহীবাগ",
+"alt": [
+"Shahibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7385,
+"lon": 90.4509,
+"osm": "N13989953181",
+"needs_dhaka": true
+},
+{
+"name": "শিংটোলা",
+"alt": [
+"Shingtola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7068,
+"lon": 90.4167,
+"osm": "N396706056",
+"needs_dhaka": true
+},
+{
+"name": "শিকদার এস্টেট",
+"alt": [
+"Sikdar Estate"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7403,
+"lon": 90.3576,
+"osm": "N3313941307",
+"needs_dhaka": true
+},
+{
+"name": "শিকারিতলা বস্তি",
+"alt": [
+"Shikaritola Slum"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7354,
+"lon": 90.3636,
+"osm": "N3332768487",
+"needs_dhaka": true
+},
+{
+"name": "শিমরাইল",
+"alt": [
+"Shimrail"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7025,
+"lon": 90.5106,
+"osm": "N9331577209",
+"needs_dhaka": true
+},
+{
+"name": "শিমুলতলা",
+"alt": [
+"Shimultola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7886,
+"lon": 90.3655,
+"osm": "N8889514796",
+"needs_dhaka": true
+},
+{
+"name": "শিয়ালবাড়ী",
+"alt": [
+"Shialbari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8099,
+"lon": 90.3579,
+"osm": "N9161780408",
+"needs_dhaka": true
+},
+{
+"name": "শুক্রাবাদ",
+"alt": [
+"Shukrabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7537,
+"lon": 90.3798,
+"osm": "N9034042879"
+},
+{
+"name": "শেওড়াপাড়া",
+"alt": [
+"Shewrapara",
+"শ্যাওড়াপাড়া"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7924,
+"lon": 90.3752,
+"osm": "N8968799603"
+},
+{
+"name": "শেখ সাহেব বাজার",
+"alt": [
+"Sheikh Shaheb Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7222,
+"lon": 90.3832,
+"osm": "N9091240738",
+"needs_dhaka": true
+},
+{
+"name": "শেখদি",
+"alt": [
+"Sheikhdi"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7064,
+"lon": 90.4497,
+"osm": "N9383680785",
+"needs_dhaka": true
+},
+{
+"name": "শেখের জায়গা",
+"alt": [
+"Sheikher Jayga"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.747,
+"lon": 90.4632,
+"osm": "N9102581506",
+"needs_dhaka": true
+},
+{
+"name": "শেখেরটেক",
+"alt": [
+"Shekhertek"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7705,
+"lon": 90.3515,
+"osm": "N9065167441"
+},
+{
+"name": "শের-এ-বাংলা নগর",
+"alt": [
+"Sher-E-Bangla Nagar",
+"শেরে বাংলা নগর",
+"শেরেবাংলা নগর"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7728,
+"lon": 90.3757,
+"osm": "N6548910409"
+},
+{
+"name": "শ্যামপুর",
+"alt": [
+"Shyampur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6862,
+"lon": 90.4391,
+"osm": "N9044700736",
+"needs_dhaka": true
+},
+{
+"name": "শ্যামবাজার",
+"alt": [
+"Shayam Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.704,
+"lon": 90.4136,
+"osm": "N396698366",
+"needs_dhaka": true
+},
+{
+"name": "শ্যামলী হাউজিং",
+"alt": [
+"Shyamoli Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7663,
+"lon": 90.3497,
+"osm": "N14004809812",
+"needs_dhaka": true
+},
+{
+"name": "সনাতনগড়",
+"alt": [
+"Sonatangor"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.739,
+"lon": 90.364,
+"osm": "N3298693542",
+"needs_dhaka": true
+},
+{
+"name": "সবুজকানন",
+"alt": [
+"Sabujkanon"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7332,
+"lon": 90.4291,
+"osm": "N10081723148",
+"needs_dhaka": true
+},
+{
+"name": "সবুজবাগ",
+"alt": [
+"Sabujbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7372,
+"lon": 90.4294,
+"osm": "N9088618494"
+},
+{
+"name": "সাত মসজিদ হাউজিং",
+"alt": [
+"Sat Masjid Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7577,
+"lon": 90.351,
+"osm": "N9591512989",
+"needs_dhaka": true
+},
+{
+"name": "সাত রওজা",
+"alt": [
+"Sat Rawza"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7197,
+"lon": 90.3994,
+"osm": "N9167665920",
+"needs_dhaka": true
+},
+{
+"name": "সাতারকুল",
+"alt": [
+"Satarkul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7861,
+"lon": 90.446,
+"osm": "N9029057082"
+},
+{
+"name": "সানারপাড়",
+"alt": [
+"Sanarpar"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6969,
+"lon": 90.4903,
+"osm": "N13955363716",
+"needs_dhaka": true
+},
+{
+"name": "সামাদনগর",
+"alt": [
+"Samadnagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7142,
+"lon": 90.4475,
+"osm": "N11525788767",
+"needs_dhaka": true
+},
+{
+"name": "সায়দাবাদ",
+"alt": [
+"Saydabad",
+"সায়েদাবাদ",
+"Sayedabad"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7135,
+"lon": 90.428,
+"osm": "N9032373442"
+},
+{
+"name": "সারুলিয়া",
+"alt": [
+"Sarulia"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7129,
+"lon": 90.4958,
+"osm": "N9103046908",
+"needs_dhaka": true
+},
+{
+"name": "সিক্কাটুলি",
+"alt": [
+"Shikkatuli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7188,
+"lon": 90.4052,
+"osm": "N9085911453",
+"needs_dhaka": true
+},
+{
+"name": "সিদ্দিক বাজার",
+"alt": [
+"Siddik Bazar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7218,
+"lon": 90.4082,
+"osm": "N401838006",
+"needs_dhaka": true
+},
+{
+"name": "সিদ্ধিরগঞ্জ",
+"alt": [
+"Shiddhirganj"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.6887,
+"lon": 90.5101,
+"osm": "N9147243616"
+},
+{
+"name": "সিদ্ধেশ্বরী",
+"alt": [
+"Shiddheswari"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7444,
+"lon": 90.4105,
+"osm": "N9024316832"
+},
+{
+"name": "সিপাহীবাগ",
+"alt": [
+"Sipahibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7523,
+"lon": 90.4318,
+"osm": "N9102588351",
+"needs_dhaka": true
+},
+{
+"name": "সুনিবিড় হাউজিং",
+"alt": [
+"Sunibir Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7718,
+"lon": 90.3468,
+"osm": "N14004819269",
+"needs_dhaka": true
+},
+{
+"name": "সুরুজবাগ",
+"alt": [
+"Surujbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7458,
+"lon": 90.4548,
+"osm": "N9088670979",
+"needs_dhaka": true
+},
+{
+"name": "সূত্রাপুর",
+"alt": [
+"Sutrapur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7064,
+"lon": 90.4169,
+"osm": "N9076402952"
+},
+{
+"name": "সেগুনবাগিচা",
+"alt": [
+"Segunbagicha",
+"Segun Bagicha"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.734,
+"lon": 90.4077,
+"osm": "N9021942369"
+},
+{
+"name": "সেনপাড়া",
+"alt": [
+"Senpara"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.7038,
+"lon": 90.5198,
+"osm": "N13994129061"
+},
+{
+"name": "সেনপাড়া পর্বতা",
+"alt": [
+"Senpara Porbota"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8042,
+"lon": 90.3719,
+"osm": "N6758638999"
+},
+{
+"name": "সেনাপল্লী",
+"alt": [
+"Senapolli"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7981,
+"lon": 90.3894,
+"osm": "N13988110468",
+"needs_dhaka": true
+},
+{
+"name": "সোনাকাটরা",
+"alt": [
+"Sonakatra"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7751,
+"lon": 90.436,
+"osm": "N9331599963",
+"needs_dhaka": true
+},
+{
+"name": "সোনাখোলা",
+"alt": [
+"Sonakhola"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8593,
+"lon": 90.4328,
+"osm": "N6904706450",
+"needs_dhaka": true
+},
+{
+"name": "সোনালি নগর",
+"alt": [
+"Sonali Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7874,
+"lon": 90.3638,
+"osm": "N9333465941",
+"needs_dhaka": true
+},
+{
+"name": "সোনালীবাগ",
+"alt": [
+"Sonalibagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7511,
+"lon": 90.4108,
+"osm": "N13995518002",
+"needs_dhaka": true
+},
+{
+"name": "সোবহানবাগ",
+"alt": [
+"Sobhanbag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.756,
+"lon": 90.3775,
+"osm": "N9024389539"
+},
+{
+"name": "সোলমাইদ",
+"alt": [
+"Solmaid"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.8057,
+"lon": 90.4334,
+"osm": "N9169606176",
+"needs_dhaka": true
+},
+{
+"name": "স্বপ্ননীড় হাউজিং",
+"alt": [
+"Swapnoneer Housing"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7576,
+"lon": 90.3567,
+"osm": "N14004718044",
+"needs_dhaka": true
+},
+{
+"name": "স্বামীবাগ",
+"alt": [
+"Swamibag"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7134,
+"lon": 90.4236,
+"osm": "N9076243668"
+},
+{
+"name": "হরিরামপুর",
+"alt": [
+"Harirampur"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7896,
+"lon": 90.3409,
+"osm": "N9037174041",
+"needs_dhaka": true
+},
+{
+"name": "হাজারীবাগ",
+"alt": [
+"Hazaribagh"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.732,
+"lon": 90.3684,
+"osm": "N3374308396"
+},
+{
+"name": "হাজারীবাগ ট্যানারি এলাকা",
+"alt": [
+"Hazaribagh Tannery Area"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7355,
+"lon": 90.3677,
+"osm": "N3313961085",
+"needs_dhaka": true
+},
+{
+"name": "হাজীনগর",
+"alt": [
+"Hajinagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7173,
+"lon": 90.4909,
+"osm": "N13990007437",
+"needs_dhaka": true
+},
+{
+"name": "হাতিরপুল",
+"alt": [
+"Hatirpul"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.741,
+"lon": 90.391,
+"osm": "N9072760927"
+},
+{
+"name": "হাবিব নগর",
+"alt": [
+"Habib Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.6938,
+"lon": 90.4613,
+"osm": "N9363852601",
+"needs_dhaka": true
+},
+{
+"name": "হাবুলের পুকুরপাড়",
+"alt": [
+"Habuler Pukurpar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7929,
+"lon": 90.3603,
+"osm": "N8982494282",
+"needs_dhaka": true
+},
+{
+"name": "হাসান নগর",
+"alt": [
+"Hasan Nagar"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7207,
+"lon": 90.3665,
+"osm": "N9110012025",
+"needs_dhaka": true
+},
+{
+"name": "হিজলা",
+"alt": [
+"Hijla"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7866,
+"lon": 90.3333,
+"osm": "N9057721417",
+"needs_dhaka": true
+},
+{
+"name": "হুজুরপাড়া",
+"alt": [
+"Huzurpara"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7125,
+"lon": 90.3656,
+"osm": "N9112550956",
+"needs_dhaka": true
+},
+{
+"name": "১ম কলোনী",
+"alt": [
+"1st Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7862,
+"lon": 90.3469,
+"osm": "N9169004934",
+"needs_dhaka": true
+},
+{
+"name": "২য় কলোনী",
+"alt": [
+"2nd Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7924,
+"lon": 90.3484,
+"osm": "N9227024282",
+"needs_dhaka": true
+},
+{
+"name": "৩য় কলোনী",
+"alt": [
+"3rd Colony"
+],
+"district": "ঢাকা",
+"level": "area",
+"lat": 23.7888,
+"lon": 90.3449,
+"osm": "N9227024281",
+"needs_dhaka": true
+},
+{
+"name": "উত্তরা সেক্টর ১",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 1,
+"lat": 23.8581,
+"lon": 90.4011,
+"osm": "N391709102"
+},
+{
+"name": "উত্তরা সেক্টর ২",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 2,
+"lat": 23.8597,
+"lon": 90.4035,
+"osm": "N266875778"
+},
+{
+"name": "উত্তরা সেক্টর ৩",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 3,
+"lat": 23.8642,
+"lon": 90.3962,
+"osm": "N391707225"
+},
+{
+"name": "উত্তরা সেক্টর ৪",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 4,
+"lat": 23.8642,
+"lon": 90.4028,
+"osm": "N391708467"
+},
+{
+"name": "উত্তরা সেক্টর ৫",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 5,
+"lat": 23.8635,
+"lon": 90.3903,
+"osm": "N391705481"
+},
+{
+"name": "উত্তরা সেক্টর ৬",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 6,
+"lat": 23.8729,
+"lon": 90.403,
+"osm": "N9036184831"
+},
+{
+"name": "উত্তরা সেক্টর ৭",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 7,
+"lat": 23.87,
+"lon": 90.3973,
+"osm": "N391706301"
+},
+{
+"name": "উত্তরা সেক্টর ৮",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 8,
+"lat": 23.8777,
+"lon": 90.4038,
+"osm": "N391702460"
+},
+{
+"name": "উত্তরা সেক্টর ৯",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 9,
+"lat": 23.8774,
+"lon": 90.3982,
+"osm": "N391703052"
+},
+{
+"name": "উত্তরা সেক্টর ১০",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 10,
+"lat": 23.8823,
+"lon": 90.3894,
+"osm": "N9039547459"
+},
+{
+"name": "উত্তরা সেক্টর ১১",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 11,
+"lat": 23.8774,
+"lon": 90.3905,
+"osm": "N391703509"
+},
+{
+"name": "উত্তরা সেক্টর ১২",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 12,
+"lat": 23.8717,
+"lon": 90.3816,
+"osm": "N391704335"
+},
+{
+"name": "উত্তরা সেক্টর ১৩",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 13,
+"lat": 23.8713,
+"lon": 90.3876,
+"osm": "N391703977"
+},
+{
+"name": "উত্তরা সেক্টর ১৪",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 14,
+"lat": 23.8672,
+"lon": 90.3895,
+"osm": "N391704900"
+},
+{
+"name": "উত্তরা সেক্টর ১৫",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 15,
+"lat": 23.8662,
+"lon": 90.3683,
+"osm": "N9039547460"
+},
+{
+"name": "উত্তরা সেক্টর ১৬",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 16,
+"lat": 23.8667,
+"lon": 90.3559,
+"osm": "N9065660511"
+},
+{
+"name": "উত্তরা সেক্টর ১৭",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 17,
+"lat": 23.8476,
+"lon": 90.3719,
+"osm": "N9065660514"
+},
+{
+"name": "উত্তরা সেক্টর ১৮",
+"alt": [],
+"district": "ঢাকা",
+"level": "area",
+"area": "উত্তরা",
+"sector": 18,
+"lat": 23.8541,
+"lon": 90.3588,
+"osm": "N9622950372"
+},
+{
+"name": "পূর্বাচল সেক্টর ১",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 1,
+"lat": 23.8348,
+"lon": 90.4882,
+"osm": "N9047414730"
+},
+{
+"name": "পূর্বাচল সেক্টর ২",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 2,
+"lat": 23.8352,
+"lon": 90.5059,
+"osm": "N9050738706"
+},
+{
+"name": "পূর্বাচল সেক্টর ৯",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 9,
+"lat": 23.8422,
+"lon": 90.5105,
+"osm": "N9050738710"
+},
+{
+"name": "পূর্বাচল সেক্টর ১০",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 10,
+"lat": 23.8423,
+"lon": 90.501,
+"osm": "N9050738711"
+},
+{
+"name": "পূর্বাচল সেক্টর ১১",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 11,
+"lat": 23.8414,
+"lon": 90.4934,
+"osm": "N9050738714"
+},
+{
+"name": "পূর্বাচল সেক্টর ১২",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 12,
+"lat": 23.8444,
+"lon": 90.4856,
+"osm": "N9050738713"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৩",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 13,
+"lat": 23.8422,
+"lon": 90.4807,
+"osm": "N9050748719"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৪",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 14,
+"lat": 23.8447,
+"lon": 90.4753,
+"osm": "N9050748718"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৫",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 15,
+"lat": 23.8525,
+"lon": 90.4785,
+"osm": "N9050748717"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৬",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 16,
+"lat": 23.8517,
+"lon": 90.4862,
+"osm": "N9050738716"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৭",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 17,
+"lat": 23.8499,
+"lon": 90.4924,
+"osm": "N9050738715"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৮",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 18,
+"lat": 23.8521,
+"lon": 90.4997,
+"osm": "N9050428999"
+},
+{
+"name": "পূর্বাচল সেক্টর ১৯",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 19,
+"lat": 23.8502,
+"lon": 90.5101,
+"osm": "N9050738712"
+},
+{
+"name": "পূর্বাচল সেক্টর ২০",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 20,
+"lat": 23.8515,
+"lon": 90.5195,
+"osm": "N9051147512"
+},
+{
+"name": "পূর্বাচল সেক্টর ২২",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 22,
+"lat": 23.8598,
+"lon": 90.515,
+"osm": "N9051184098"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৩",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 23,
+"lat": 23.8585,
+"lon": 90.5098,
+"osm": "N9051184099"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৪",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 24,
+"lat": 23.8598,
+"lon": 90.4989,
+"osm": "N9050743378"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৫",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 25,
+"lat": 23.86,
+"lon": 90.4886,
+"osm": "N9050743377"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৬",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 26,
+"lat": 23.8597,
+"lon": 90.4806,
+"osm": "N9050743376"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৭",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 27,
+"lat": 23.8671,
+"lon": 90.4886,
+"osm": "N9051184103"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৮",
+"alt": [],
+"district": "গাজীপুর",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 28,
+"lat": 23.8676,
+"lon": 90.4989,
+"osm": "N9051184102"
+},
+{
+"name": "পূর্বাচল সেক্টর ২৯",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 29,
+"lat": 23.8664,
+"lon": 90.5095,
+"osm": "N9051184100"
+},
+{
+"name": "পূর্বাচল সেক্টর ৩০",
+"alt": [],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"area": "পূর্বাচল",
+"sector": 30,
+"lat": 23.8722,
+"lon": 90.509,
+"osm": "N9051184101"
+},
+{
+"name": "পূর্বাচল",
+"alt": [
+"Purbachal"
+],
+"district": "নারায়ণগঞ্জ",
+"level": "area",
+"lat": 23.8524,
+"lon": 90.4968,
+"osm": "sectors"
+},
+{
+"name": "বসুন্ধরা ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "A",
+"lat": 23.8111,
+"lon": 90.4283,
+"osm": "N11052926788"
+},
+{
+"name": "বসুন্ধরা ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "B",
+"lat": 23.8144,
+"lon": 90.4282,
+"osm": "N11052926789"
+},
+{
+"name": "বসুন্ধরা ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "C",
+"lat": 23.8184,
+"lon": 90.4278,
+"osm": "N11052926790"
+},
+{
+"name": "বসুন্ধরা ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "D",
+"lat": 23.816,
+"lon": 90.4333,
+"osm": "N11052926792"
+},
+{
+"name": "বসুন্ধরা ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "E",
+"lat": 23.8112,
+"lon": 90.4327,
+"osm": "N11052926793"
+},
+{
+"name": "বসুন্ধরা ব্লক এফ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "F",
+"lat": 23.8203,
+"lon": 90.4336,
+"osm": "N11052926791"
+},
+{
+"name": "বসুন্ধরা ব্লক জি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "G",
+"lat": 23.8245,
+"lon": 90.4335,
+"osm": "N11052926795"
+},
+{
+"name": "বসুন্ধরা ব্লক এইচ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "H",
+"lat": 23.8247,
+"lon": 90.4395,
+"osm": "N11052926796"
+},
+{
+"name": "বসুন্ধরা ব্লক আই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "I",
+"lat": 23.8174,
+"lon": 90.44,
+"osm": "N11052926797"
+},
+{
+"name": "বসুন্ধরা ব্লক জে",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "J",
+"lat": 23.8228,
+"lon": 90.4426,
+"osm": "N11054174462"
+},
+{
+"name": "বসুন্ধরা ব্লক কে",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "K",
+"lat": 23.8231,
+"lon": 90.4461,
+"osm": "N11052955049"
+},
+{
+"name": "বসুন্ধরা ব্লক এল",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "L",
+"lat": 23.8216,
+"lon": 90.4506,
+"osm": "N11054176954"
+},
+{
+"name": "বসুন্ধরা ব্লক এম",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "M",
+"lat": 23.8219,
+"lon": 90.4556,
+"osm": "N11054176953"
+},
+{
+"name": "বসুন্ধরা ব্লক এন",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "N",
+"lat": 23.8225,
+"lon": 90.4624,
+"osm": "N11054176952"
+},
+{
+"name": "বসুন্ধরা ব্লক পি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বসুন্ধরা",
+"block": "P",
+"lat": 23.8156,
+"lon": 90.4728,
+"osm": "N11054174469"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "A",
+"lat": 23.7276,
+"lon": 90.448,
+"osm": "N11054840012"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "B",
+"lat": 23.7295,
+"lon": 90.4506,
+"osm": "N11054840013"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "C",
+"lat": 23.7261,
+"lon": 90.4507,
+"osm": "N11054840014"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "D",
+"lat": 23.7271,
+"lon": 90.4544,
+"osm": "N11054840015"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "E",
+"lat": 23.731,
+"lon": 90.454,
+"osm": "N11054840016"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক এফ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "F",
+"lat": 23.729,
+"lon": 90.454,
+"osm": "N11056029505"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক জি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "G",
+"lat": 23.7297,
+"lon": 90.4565,
+"osm": "N11054840018"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক এইচ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "H",
+"lat": 23.7313,
+"lon": 90.4583,
+"osm": "N11054840017"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক এম",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "M",
+"lat": 23.734,
+"lon": 90.4544,
+"osm": "N11054840020"
+},
+{
+"name": "গ্রীন মডেল টাউন ব্লক এন",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "গ্রীন মডেল টাউন",
+"block": "N",
+"lat": 23.7341,
+"lon": 90.4569,
+"osm": "N11054840019"
+},
+{
+"name": "লালমাটিয়া ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "A",
+"lat": 23.757,
+"lon": 90.3732,
+"osm": "N14029092218"
+},
+{
+"name": "লালমাটিয়া ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "B",
+"lat": 23.757,
+"lon": 90.3701,
+"osm": "N14029092221"
+},
+{
+"name": "লালমাটিয়া ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "C",
+"lat": 23.7553,
+"lon": 90.3706,
+"osm": "N14029092219"
+},
+{
+"name": "লালমাটিয়া ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "D",
+"lat": 23.7539,
+"lon": 90.3682,
+"osm": "N14029092220"
+},
+{
+"name": "লালমাটিয়া ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "E",
+"lat": 23.7542,
+"lon": 90.3664,
+"osm": "N14029092222"
+},
+{
+"name": "লালমাটিয়া ব্লক এফ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "F",
+"lat": 23.756,
+"lon": 90.3658,
+"osm": "N14029092223"
+},
+{
+"name": "লালমাটিয়া ব্লক জি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "লালমাটিয়া",
+"block": "G",
+"lat": 23.7574,
+"lon": 90.3647,
+"osm": "N14029092224"
+},
+{
+"name": "বনশ্রী ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "A",
+"lat": 23.7648,
+"lon": 90.4259,
+"osm": "W1079210534"
+},
+{
+"name": "বনশ্রী ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "B",
+"lat": 23.7633,
+"lon": 90.4275,
+"osm": "W1079210533"
+},
+{
+"name": "বনশ্রী ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "C",
+"lat": 23.7618,
+"lon": 90.4294,
+"osm": "W1079209908"
+},
+{
+"name": "বনশ্রী ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "D",
+"lat": 23.7614,
+"lon": 90.4315,
+"osm": "W1079210532"
+},
+{
+"name": "বনশ্রী ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "E",
+"lat": 23.7613,
+"lon": 90.4349,
+"osm": "W505581448"
+},
+{
+"name": "বনশ্রী ব্লক এফ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বনশ্রী",
+"block": "F",
+"lat": 23.7611,
+"lon": 90.4373,
+"osm": "W505581447"
+},
+{
+"name": "চন্দ্রিমা মডেল টাউন ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "চন্দ্রিমা মডেল টাউন",
+"block": "A",
+"lat": 23.7582,
+"lon": 90.3432,
+"osm": "N13748364984"
+},
+{
+"name": "চন্দ্রিমা মডেল টাউন ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "চন্দ্রিমা মডেল টাউন",
+"block": "B",
+"lat": 23.758,
+"lon": 90.3415,
+"osm": "N13748364985"
+},
+{
+"name": "চন্দ্রিমা মডেল টাউন ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "চন্দ্রিমা মডেল টাউন",
+"block": "C",
+"lat": 23.7577,
+"lon": 90.3397,
+"osm": "N13748364986"
+},
+{
+"name": "চন্দ্রিমা মডেল টাউন ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "চন্দ্রিমা মডেল টাউন",
+"block": "E",
+"lat": 23.7559,
+"lon": 90.3363,
+"osm": "W1306325288"
+},
+{
+"name": "মিরপুর ১০ ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ১০",
+"block": "C",
+"lat": 23.809,
+"lon": 90.3748,
+"osm": "N13987647155"
+},
+{
+"name": "মিরপুর ২ ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ২",
+"block": "C",
+"lat": 23.8064,
+"lon": 90.3569,
+"osm": "W1322819819"
+},
+{
+"name": "মিরপুর ২ ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ২",
+"block": "D",
+"lat": 23.802,
+"lon": 90.3556,
+"osm": "N4556198675"
+},
+{
+"name": "মিরপুর ২ ব্লক এফ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ২",
+"block": "F",
+"lat": 23.8044,
+"lon": 90.3564,
+"osm": "N1736192865"
+},
+{
+"name": "উত্তরা সেক্টর ১৮ ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "উত্তরা সেক্টর ১৮",
+"block": "A",
+"lat": 23.8565,
+"lon": 90.3537,
+"osm": "N9065660515"
+},
+{
+"name": "উত্তরা সেক্টর ১৮ ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "উত্তরা সেক্টর ১৮",
+"block": "B",
+"lat": 23.8538,
+"lon": 90.3611,
+"osm": "N9065660516"
+},
+{
+"name": "উত্তরা সেক্টর ১৮ ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "উত্তরা সেক্টর ১৮",
+"block": "C",
+"lat": 23.8509,
+"lon": 90.3669,
+"osm": "N9065685817"
+},
+{
+"name": "নিকেতন ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "নিকেতন",
+"block": "A",
+"lat": 23.7764,
+"lon": 90.412,
+"osm": "addresses"
+},
+{
+"name": "নিকেতন ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "নিকেতন",
+"block": "B",
+"lat": 23.7736,
+"lon": 90.4123,
+"osm": "addresses"
+},
+{
+"name": "নবোদয় হাউজিং ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "নবোদয় হাউজিং",
+"block": "B",
+"lat": 23.7637,
+"lon": 90.3514,
+"osm": "addresses"
+},
+{
+"name": "আফতাবনগর ব্লক জি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "আফতাবনগর",
+"block": "G",
+"lat": 23.7636,
+"lon": 90.4451,
+"osm": "addresses"
+},
+{
+"name": "বাউনিয়াবাদ ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বাউনিয়াবাদ",
+"block": "A",
+"lat": 23.8191,
+"lon": 90.3794,
+"osm": "addresses"
+},
+{
+"name": "বাউনিয়াবাদ ব্লক সি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বাউনিয়াবাদ",
+"block": "C",
+"lat": 23.8224,
+"lon": 90.3789,
+"osm": "addresses"
+},
+{
+"name": "বাউনিয়াবাদ ব্লক ডি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বাউনিয়াবাদ",
+"block": "D",
+"lat": 23.8174,
+"lon": 90.3809,
+"osm": "addresses"
+},
+{
+"name": "বাউনিয়াবাদ ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "বাউনিয়াবাদ",
+"block": "E",
+"lat": 23.8201,
+"lon": 90.3808,
+"osm": "addresses"
+},
+{
+"name": "মিরপুর ১৩ ব্লক বি",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ১৩",
+"block": "B",
+"lat": 23.8098,
+"lon": 90.3776,
+"osm": "addresses"
+},
+{
+"name": "মিরপুর ২ ব্লক এইচ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মিরপুর ২",
+"block": "H",
+"lat": 23.8066,
+"lon": 90.3609,
+"osm": "addresses"
+},
+{
+"name": "মোহাম্মদপুর ব্লক এ",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মোহাম্মদপুর",
+"block": "A",
+"lat": 23.7624,
+"lon": 90.3682,
+"osm": "addresses"
+},
+{
+"name": "মোহাম্মদপুর ব্লক ই",
+"alt": [],
+"district": "ঢাকা",
+"level": "block",
+"area": "মোহাম্মদপুর",
+"block": "E",
+"lat": 23.7582,
+"lon": 90.366,
+"osm": "addresses"
 }
 ]
